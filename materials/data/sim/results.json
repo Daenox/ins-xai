@@ -1,0 +1,329 @@
+{
+  "config_hash": "68d595f4",
+  "content": {
+    "file": "curriculum.json",
+    "min_tasks_recommended": 4,
+    "sha256": "084fd336231ae750b9458ea7aa2237413b1c1f731b3aab6883adc3cd76dff990",
+    "tasks_per_concept": {
+      "accumulators": 5,
+      "elif-chains": 5,
+      "for-range": 5,
+      "if-else": 5,
+      "input-types": 5,
+      "list-filter-sum": 5,
+      "list-iteration": 5,
+      "list-search": 5,
+      "logic-ops": 5,
+      "output-and-vars": 5,
+      "while-loop": 5
+    }
+  },
+  "contrastive_every": 1,
+  "extras": {
+    "label": "описово, синтетично",
+    "policy_comparison": {
+      "adaptive": {
+        "end_r3_first_concept": 132,
+        "end_reasons": {
+          "R-3": 132,
+          "R-END": 68
+        },
+        "learners": 200,
+        "learners_one_concept_only": 145,
+        "mean_attempts": 14.645,
+        "mean_share_mastered_by_estimate": 0.0491,
+        "mean_share_truly_known": 0.2755,
+        "mean_visits": 7.175,
+        "mean_visits_to_already_mastered_concept": 1.04
+      },
+      "fixed": {
+        "end_r3_first_concept": 0,
+        "end_reasons": {
+          "all_mastered": 1,
+          "all_tasks": 199
+        },
+        "learners": 200,
+        "learners_one_concept_only": 0,
+        "mean_attempts": 135.145,
+        "mean_share_mastered_by_estimate": 0.3745,
+        "mean_share_truly_known": 0.6282,
+        "mean_visits": 62.435,
+        "mean_visits_to_already_mastered_concept": 5.36
+      }
+    },
+    "sensitivity": {
+      "full_grid": {
+        "almost_width_max": 0.337755,
+        "almost_width_min": 0.108879,
+        "cells": 192,
+        "invalid": 48,
+        "k_prior_max": 4,
+        "k_prior_min": 2,
+        "valid": 144
+      },
+      "one_at_a_time": [
+        {
+          "cells": [
+            {
+              "valid": false,
+              "value": 0.1
+            },
+            {
+              "almost_from": 0.790698,
+              "almost_width": 0.159302,
+              "k_prior": 3,
+              "valid": true,
+              "value": 0.2
+            },
+            {
+              "almost_from": 0.790698,
+              "almost_width": 0.159302,
+              "k_prior": 3,
+              "valid": true,
+              "value": 0.3
+            },
+            {
+              "almost_from": 0.790698,
+              "almost_width": 0.159302,
+              "k_prior": 3,
+              "valid": true,
+              "value": 0.4
+            }
+          ],
+          "parameter": "p_l0"
+        },
+        {
+          "cells": [
+            {
+              "almost_from": 0.8,
+              "almost_width": 0.15,
+              "k_prior": 3,
+              "valid": true,
+              "value": 0.05
+            },
+            {
+              "almost_from": 0.790698,
+              "almost_width": 0.159302,
+              "k_prior": 3,
+              "valid": true,
+              "value": 0.1
+            },
+            {
+              "almost_from": 0.780488,
+              "almost_width": 0.169512,
+              "k_prior": 3,
+              "valid": true,
+              "value": 0.15
+            },
+            {
+              "valid": false,
+              "value": 0.2
+            }
+          ],
+          "parameter": "p_t"
+        },
+        {
+          "cells": [
+            {
+              "almost_from": 0.653846,
+              "almost_width": 0.296154,
+              "k_prior": 2,
+              "valid": true,
+              "value": 0.1
+            },
+            {
+              "almost_from": 0.73913,
+              "almost_width": 0.21087,
+              "k_prior": 3,
+              "valid": true,
+              "value": 0.15
+            },
+            {
+              "almost_from": 0.790698,
+              "almost_width": 0.159302,
+              "k_prior": 3,
+              "valid": true,
+              "value": 0.2
+            },
+            {
+              "almost_from": 0.825243,
+              "almost_width": 0.124757,
+              "k_prior": 4,
+              "valid": true,
+              "value": 0.25
+            }
+          ],
+          "parameter": "p_g"
+        },
+        {
+          "cells": [
+            {
+              "almost_from": 0.781609,
+              "almost_width": 0.168391,
+              "k_prior": 3,
+              "valid": true,
+              "value": 0.05
+            },
+            {
+              "almost_from": 0.790698,
+              "almost_width": 0.159302,
+              "k_prior": 3,
+              "valid": true,
+              "value": 0.1
+            },
+            {
+              "almost_from": 0.8,
+              "almost_width": 0.15,
+              "k_prior": 3,
+              "valid": true,
+              "value": 0.15
+            }
+          ],
+          "parameter": "p_s"
+        }
+      ]
+    }
+  },
+  "generator": {
+    "a_priori": {
+      "p_g": 0.2,
+      "p_l0": 0.2,
+      "p_s": 0.1,
+      "p_t": 0.1
+    },
+    "concept_states": "незалежні; передумови на поведінку учня не впливають",
+    "fails_before_pass": [
+      0.6,
+      0.25,
+      0.15
+    ],
+    "k_tries": 3,
+    "p_abandon": 0.1,
+    "p_after_resolved": 0.05,
+    "p_duplicate": 0.08,
+    "q_range": [
+      0.6,
+      1.0
+    ],
+    "theta": 0.95,
+    "true_ranges": {
+      "p_g": [
+        0.05,
+        0.25
+      ],
+      "p_l0": [
+        0.05,
+        0.4
+      ],
+      "p_s": [
+        0.02,
+        0.18
+      ],
+      "p_t": [
+        0.03,
+        0.25
+      ]
+    }
+  },
+  "label": "синтетичні учні; жодних тверджень про реальних учнів чи приріст навчання",
+  "learners": 200,
+  "metrics": {
+    "contrastive": {
+      "by_reason": {
+        "another_in_progress": {
+          "checked": 0,
+          "holds": 0,
+          "seen": 10134
+        },
+        "concept_locked": {
+          "checked": 253851,
+          "holds": 253851,
+          "seen": 253851
+        },
+        "concept_mastered": {
+          "checked": 16889,
+          "holds": 16889,
+          "seen": 16889
+        },
+        "later_concept": {
+          "checked": 0,
+          "holds": 0,
+          "seen": 3227
+        },
+        "later_in_concept": {
+          "checked": 0,
+          "holds": 0,
+          "seen": 10665
+        },
+        "not_current_concept": {
+          "checked": 21149,
+          "holds": 21149,
+          "seen": 21149
+        },
+        "resolved_correct": {
+          "checked": 66652,
+          "holds": 66652,
+          "seen": 66652
+        },
+        "resolved_incorrect": {
+          "checked": 66145,
+          "holds": 66145,
+          "seen": 66145
+        },
+        "stuck_review": {
+          "checked": 13751,
+          "holds": 13751,
+          "seen": 13751
+        }
+      },
+      "checked": 438437,
+      "failures": [],
+      "holds": 438437
+    },
+    "decisions": 8558,
+    "e1_largest_change": {
+      "checked": 47067,
+      "correct": 47067,
+      "failures": []
+    },
+    "e1_next_wrong": {
+      "checked": 14408,
+      "correct": 14408,
+      "failures": []
+    },
+    "e3_counterfactual": {
+      "checked": 94138,
+      "checked_reachable": 94138,
+      "correct": 94138,
+      "failures": [],
+      "minimal": 94138,
+      "unreachable": 0
+    },
+    "label_stability": {
+      "changes": 800,
+      "downgrades": 56,
+      "downgrades_per_observed_learner_concept": 0.0593,
+      "learner_concepts": 2200,
+      "learner_concepts_observed": 945,
+      "learner_concepts_with_downgrade": 51,
+      "learners": 200,
+      "share_with_downgrade": 0.054
+    },
+    "partition": {
+      "ok": 8558,
+      "total": 8558
+    },
+    "replay_equality": {
+      "equal": 8558,
+      "failures": [],
+      "total": 8558
+    },
+    "student_text": {
+      "examples": [],
+      "texts_checked": 968289,
+      "violations": 0
+    }
+  },
+  "schema": "sim/1",
+  "seed": 42
+}

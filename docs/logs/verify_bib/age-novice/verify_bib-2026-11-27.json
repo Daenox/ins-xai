@@ -1,0 +1,207 @@
+{
+  "date": "2026-11-27",
+  "verified": [
+    "keuning2018",
+    "sorva2013",
+    "steinberg2005"
+  ],
+  "failed": [
+    "altadmri2015",
+    "becker2019",
+    "denny2012",
+    "duboulay1986",
+    "kohn2019",
+    "qian2017"
+  ],
+  "results": {
+    "altadmri2015": {
+      "checked_at": "2026-11-27T19:04:31+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [
+        {
+          "field": "title",
+          "source": "openalex",
+          "meta": "37 Million Compilations",
+          "found": "37 Million Compilations: Investigating Novice Programming Mistakes in Large-Scale Student Data"
+        },
+        {
+          "field": "container",
+          "source": "openalex",
+          "meta": "Proceedings of the 46th ACM Technical Symposium on Computer Science Education",
+          "found": "ACM Technical Symposium on Computer Science Education (SIGCSE)"
+        }
+      ],
+      "flags": []
+    },
+    "becker2019": {
+      "checked_at": "2026-11-27T19:04:32+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [
+        {
+          "field": "title",
+          "source": "openalex",
+          "meta": "Compiler Error Messages Considered Unhelpful",
+          "found": "Compiler Error Messages Considered Unhelpful: The Landscape of Text-Based Programming Error Message Research"
+        },
+        {
+          "field": "container",
+          "source": "openalex",
+          "meta": "Proceedings of the Working Group Reports on Innovation and Technology in Computer Science Education",
+          "found": "ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE)"
+        }
+      ],
+      "flags": []
+    },
+    "denny2012": {
+      "checked_at": "2026-11-27T19:04:33+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [
+        {
+          "field": "container",
+          "source": "openalex",
+          "meta": "Proceedings of the 17th ACM annual conference on Innovation and technology in computer science education",
+          "found": "ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE)"
+        }
+      ],
+      "flags": []
+    },
+    "duboulay1986": {
+      "checked_at": "2026-11-27T19:04:34+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [
+        {
+          "field": "first_author",
+          "source": "openalex",
+          "meta": "du boulay",
+          "found": "boulay"
+        }
+      ],
+      "flags": []
+    },
+    "keuning2018": {
+      "checked_at": "2026-11-27T19:04:35+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "kohn2019": {
+      "checked_at": "2026-11-27T19:04:36+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [
+        {
+          "field": "title",
+          "source": "openalex",
+          "meta": "The Error Behind The Message",
+          "found": "The Error Behind The Message: Finding the Cause of Error Messages in Python"
+        },
+        {
+          "field": "container",
+          "source": "openalex",
+          "meta": "Proceedings of the 50th ACM Technical Symposium on Computer Science Education",
+          "found": "ACM Technical Symposium on Computer Science Education (SIGCSE)"
+        }
+      ],
+      "flags": []
+    },
+    "qian2017": {
+      "checked_at": "2026-11-27T19:04:37+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [
+        {
+          "field": "title",
+          "source": "openalex",
+          "meta": "Students’ Misconceptions and Other Difficulties in Introductory Programming",
+          "found": "Students’ Misconceptions and Other Difficulties in Introductory Programming: A Literature Review"
+        }
+      ],
+      "flags": []
+    },
+    "sorva2013": {
+      "checked_at": "2026-11-27T19:04:38+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "steinberg2005": {
+      "checked_at": "2026-11-27T19:04:39+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "year differs by 1 (openalex: 2004, meta: 2005); online vs print?"
+      ]
+    }
+  }
+}

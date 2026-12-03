@@ -1,0 +1,51 @@
+{
+  "key": "corbett1995",
+  "type": "article",
+  "title": "Knowledge tracing: Modeling the acquisition of procedural knowledge",
+  "authors": [
+    {
+      "family": "Corbett",
+      "given": "Albert T."
+    },
+    {
+      "family": "Anderson",
+      "given": "John R."
+    }
+  ],
+  "year": 1995,
+  "container": "User Modelling and User-Adapted Interaction",
+  "volume": "4",
+  "issue": "4",
+  "pages": "253-278",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/BF01099821",
+  "url": "https://doi.org/10.1007/BF01099821",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "its-sm",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; local file corbett.ocr.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "cdf1fc2cb2c9bd6a0a9d0b96d2028318a63f9de2c3f2b50c5cc064c72a339342",
+      "size": 3242283
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:44+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

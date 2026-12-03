@@ -1,0 +1,68 @@
+{
+  "key": "liffiton2023",
+  "type": "inproceedings",
+  "title": "CodeHelp: Using Large Language Models with Guardrails for Scalable Support in Programming Classes",
+  "authors": [
+    {
+      "family": "Liffiton",
+      "given": "Mark"
+    },
+    {
+      "family": "Sheese",
+      "given": "Brad"
+    },
+    {
+      "family": "Savelka",
+      "given": "Jaromir"
+    },
+    {
+      "family": "Denny",
+      "given": "Paul"
+    }
+  ],
+  "year": 2023,
+  "container": "Proceedings of the 23rd Koli Calling International Conference on Computing Education Research",
+  "volume": "",
+  "issue": "",
+  "pages": "1-11",
+  "publisher": "ACM",
+  "doi": "10.1145/3631802.3631830",
+  "url": "https://doi.org/10.1145/3631802.3631830",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "llm-cs",
+  "accessed": "2026-11-29",
+  "how_obtained": "копія, надана автором роботи (VoR, PDF видавця); попередній запис: arXiv 2308.06921v1 (online)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "8229f1eecf27d0ac82606206f994cbb4e864dcf833b6bbc15bde10bfb8c9e451",
+      "size": 1358891
+    },
+    {
+      "name": "arxiv-preprint.pdf",
+      "sha256": "bbdece914babadae51447d4bbb6207c07d0b4043d892632cd509810c2cfc2d0a",
+      "size": 1409307
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:14+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'Koli Calling International Conference on Computing Education Research' (venue/series name, not checked)"
+    ]
+  },
+  "arxiv_preprint": "2308.06921",
+  "arxiv_preprint_version": "v1",
+  "arxiv_preprint_note": "Раніше запис описував препринт arXiv:2308.06921v1 (файл arxiv-preprint.pdf).",
+  "version_read": "VoR"
+}

@@ -1,0 +1,67 @@
+{
+  "key": "kendall1939",
+  "type": "article",
+  "title": "The Problem of $m$ Rankings",
+  "authors": [
+    {
+      "family": "Kendall",
+      "given": "M. G."
+    },
+    {
+      "family": "Smith",
+      "given": "B. Babington"
+    }
+  ],
+  "year": 1939,
+  "container": "The Annals of Mathematical Statistics",
+  "volume": "10",
+  "issue": "3",
+  "pages": "275-287",
+  "publisher": "Institute of Mathematical Statistics",
+  "doi": "10.1214/aoms/1177732186",
+  "url": "https://doi.org/10.1214/aoms/1177732186",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1214/aoms/1177732186 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "c7a98a7292a56fbe44892b4553ea05ac886d922bbb18c6b7747adbb497aa03df",
+      "size": 1201
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "a0cf1d60f73c84f431b252781c7a47dce720e3c4de8c7eb1c388917ec1b01ab4",
+      "size": 27492
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:06+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "delphi",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): notes.md has no claim rows (paper not read, hCaptcha). s3-2:87 (Kendall's W) would be the natural target if the PDF is obtained and rows added; W currently cited via okoli2004.; restore the cluster if a sentence that the notes support cites it"
+  }
+}

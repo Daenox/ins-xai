@@ -1,0 +1,71 @@
+{
+  "key": "phillips2021",
+  "type": "report",
+  "title": "Four principles of explainable artificial intelligence",
+  "authors": [
+    {
+      "family": "Phillips",
+      "given": "P Jonathon"
+    },
+    {
+      "family": "Hahn",
+      "given": "Carina A"
+    },
+    {
+      "family": "Fontana",
+      "given": "Peter C"
+    },
+    {
+      "family": "Yates",
+      "given": "Amy N"
+    },
+    {
+      "family": "Greene",
+      "given": "Kristen"
+    },
+    {
+      "family": "Broniatowski",
+      "given": "David A"
+    },
+    {
+      "family": "Przybocki",
+      "given": "Mark A"
+    }
+  ],
+  "year": 2021,
+  "container": "",
+  "volume": "",
+  "issue": "NISTIR 8312",
+  "pages": "",
+  "publisher": "National Institute of Standards and Technology (U.S.)",
+  "doi": "10.6028/nist.ir.8312",
+  "url": "https://doi.org/10.6028/nist.ir.8312",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; oa-pdf https://doi.org/10.6028/nist.ir.8312 (publishedVersion, title confirmed on first pages); 2026-12-02 (bib-r1, R1-038): report number «NISTIR 8312» from the cover of file.pdf; «Natl. Inst. Stand. Technol. Interag. Intern. Rep. 8312, 43 pages (September 2021)» on PDF p. 3 (pagetotal 43); place «Gaithersburg, MD» from Crossref publisher-location",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "cbfd3f8cd92a3dd01affdab036e9c30aa878588b336c6cba0938a9892a564546",
+      "size": 1601942
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:31+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year"
+    ],
+    "mismatches": [],
+    "flags": [
+      "issue 'NISTIR 8312' not confirmed by crossref"
+    ]
+  },
+  "place": "Gaithersburg, MD",
+  "pagetotal": "43"
+}

@@ -1,0 +1,674 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 1,
+    "db_response_time_ms": 409,
+    "page": 1,
+    "per_page": 25,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works since 2016-01-01 with (навчання програмування в основній школі 7-9 класи) in the title, abstract, or full text in (S2764551091) or (S4210178283) or (S4210209118) or (S4306540546) or (S4387282930) or (S7407088024)",
+      "x_new_oql": "get works since 2016-01-01 with (навчання програмування в основній школі 7-9 класи) in the title, abstract, or full text in (S2764551091) or (S4210178283) or (S4210209118) or (S4306540546) or (S4387282930) or (S7407088024)",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "from_publication_date",
+            "value": "2016-01-01"
+          },
+          {
+            "column_id": "fulltext.search",
+            "value": "навчання програмування в основній школі 7-9 класи",
+            "operator": "has"
+          },
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "primary_location.source.id",
+                "value": "S2764551091"
+              },
+              {
+                "column_id": "primary_location.source.id",
+                "value": "S4210178283"
+              },
+              {
+                "column_id": "primary_location.source.id",
+                "value": "S4210209118"
+              },
+              {
+                "column_id": "primary_location.source.id",
+                "value": "S4306540546"
+              },
+              {
+                "column_id": "primary_location.source.id",
+                "value": "S4387282930"
+              },
+              {
+                "column_id": "primary_location.source.id",
+                "value": "S7407088024"
+              }
+            ]
+          }
+        ]
+      },
+      "url": "/works?filter=from_publication_date:2016-01-01,fulltext.search:%D0%BD%D0%B0%D0%B2%D1%87%D0%B0%D0%BD%D0%BD%D1%8F %D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D1%83%D0%B2%D0%B0%D0%BD%D0%BD%D1%8F %D0%B2 %D0%BE%D1%81%D0%BD%D0%BE%D0%B2%D0%BD%D1%96%D0%B9 %D1%88%D0%BA%D0%BE%D0%BB%D1%96 7-9 %D0%BA%D0%BB%D0%B0%D1%81%D0%B8,primary_location.source.id:S2764551091|S4210178283|S4210209118|S4306540546|S4387282930|S7407088024&per_page=25",
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [
+    {
+      "id": "https://openalex.org/W2738235686",
+      "doi": "https://doi.org/10.33407/itlt.v59i3.1601",
+      "title": "СЕРЕДОВИЩА ПРОГРАМУВАННЯ ЯК ЗАСІБ НАВЧАННЯ УЧНІВ ОСНОВ ПРОГРАМУВАННЯ",
+      "display_name": "СЕРЕДОВИЩА ПРОГРАМУВАННЯ ЯК ЗАСІБ НАВЧАННЯ УЧНІВ ОСНОВ ПРОГРАМУВАННЯ",
+      "alternate_titles": [
+        "PROGRAMMING ENVIRONMENTS AS A MEANS OF TEACHING PUPILS TO PROGRAMMING BASICS",
+        "СРЕДЫ ПРОГРАММИРОВАНИЯ КАК СРЕДСТВО ОБУЧЕНИЯ УЧАЩИХСЯ ОСНОВАМ ПРОГРАММИРОВАНИЯ"
+      ],
+      "relevance_score": 36.062267,
+      "publication_year": 2017,
+      "publication_date": "2017-06-30",
+      "ids": {
+        "openalex": "https://openalex.org/W2738235686",
+        "doi": "https://doi.org/10.33407/itlt.v59i3.1601",
+        "mag": "2738235686"
+      },
+      "language": "uk",
+      "primary_location": {
+        "id": "doi:10.33407/itlt.v59i3.1601",
+        "doi": "https://doi.org/10.33407/itlt.v59i3.1601",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.33407/itlt.v59i3.1601",
+        "pdf_url": "https://journal.iitta.gov.ua/index.php/itlt/article/download/1601/1187",
+        "source": {
+          "id": "https://openalex.org/S2764551091",
+          "display_name": "Information Technologies and Learning Tools",
+          "issn_l": "2076-8184",
+          "issn": [
+            "2076-8184"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": false,
+          "listed_in": [
+            "doaj",
+            "erih-plus",
+            "poland-20",
+            "russia-white-list-3"
+          ],
+          "host_organization": "https://openalex.org/P4310321511",
+          "host_organization_name": "Institute for Digitalisation of Education of the NAES of Ukraine",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310321511"
+          ],
+          "host_organization_lineage_names": [
+            "Institute for Digitalisation of Education of the NAES of Ukraine"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc-sa",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Information Technologies and Learning Tools",
+        "raw_type": "journal-article"
+      },
+      "parent_works": [],
+      "lineage": [
+        "https://openalex.org/W2738235686"
+      ],
+      "child_works_count": 0,
+      "pull_notice_works": [],
+      "type": "article",
+      "is_traditional": true,
+      "indexed_in": [
+        "crossref",
+        "doaj"
+      ],
+      "open_access": {
+        "is_oa": true,
+        "oa_status": "diamond",
+        "oa_url": "https://journal.iitta.gov.ua/index.php/itlt/article/download/1601/1187",
+        "any_repository_has_fulltext": false
+      },
+      "authorships": [
+        {
+          "author_position": "first",
+          "author": {
+            "id": "https://openalex.org/A5007236667",
+            "display_name": "Vitalii M. Bazurin",
+            "type": null,
+            "orcid": "https://orcid.org/0000-0002-6614-4889",
+            "observed_orcids": [
+              "https://orcid.org/0000-0002-6614-4889"
+            ]
+          },
+          "acted_on_behalf_of": [],
+          "institutions": [
+            {
+              "id": "https://openalex.org/I4210124634",
+              "display_name": "Oleksandr Dovzhenko Hlukhiv National Pedagogical University",
+              "ror": "https://ror.org/039akp542",
+              "country_code": "UA",
+              "type": "education",
+              "lineage": [
+                "https://openalex.org/I4210124634"
+              ]
+            }
+          ],
+          "countries": [
+            "UA"
+          ],
+          "is_corresponding": true,
+          "contributor_roles": [],
+          "raw_author_name": "Vitalii M. Bazurin",
+          "raw_affiliation_strings": [
+            "Глухівський національний педагогічний університет імені Олександра Довженка, м. Глухів"
+          ],
+          "raw_orcid": "https://orcid.org/0000-0002-6614-4889",
+          "affiliations": [
+            {
+              "raw_affiliation_string": "Глухівський національний педагогічний університет імені Олександра Довженка, м. Глухів",
+              "institution_ids": [
+                "https://openalex.org/I4210124634"
+              ]
+            }
+          ]
+        }
+      ],
+      "institutions": [],
+      "countries_distinct_count": 1,
+      "institutions_distinct_count": 1,
+      "corresponding_author_ids": [
+        "https://openalex.org/A5007236667"
+      ],
+      "corresponding_institution_ids": [
+        "https://openalex.org/I4210124634"
+      ],
+      "apc_list": null,
+      "apc_paid": null,
+      "fwci": 0.6214,
+      "is_authors_truncated": false,
+      "has_fulltext": true,
+      "cited_by_count": 24,
+      "reviewed_by_count": 0,
+      "citation_normalized_percentile": {
+        "value": 0.7387719,
+        "is_in_top_1_percent": false,
+        "is_in_top_10_percent": false
+      },
+      "cited_by_percentile_year": {
+        "min": 86,
+        "max": 98
+      },
+      "biblio": {
+        "volume": "59",
+        "issue": "3",
+        "first_page": "13",
+        "last_page": "27"
+      },
+      "is_retracted": false,
+      "is_pulled": false,
+      "is_paratext": false,
+      "is_xpac": false,
+      "primary_topic": {
+        "id": "https://openalex.org/T10533",
+        "display_name": "Teaching and Learning Programming",
+        "score": 1.0,
+        "subfield": {
+          "id": "https://openalex.org/subfields/1706",
+          "display_name": "Computer Science Applications"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/17",
+          "display_name": "Computer Science"
+        },
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "display_name": "Physical Sciences"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T10533",
+          "display_name": "Teaching and Learning Programming",
+          "score": 1.0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1706",
+            "display_name": "Computer Science Applications"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T14335",
+          "display_name": "Educational Robotics and Engineering",
+          "score": 0.0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/3304",
+            "display_name": "Education"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/33",
+            "display_name": "Social Sciences"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/2",
+            "display_name": "Social Sciences"
+          }
+        },
+        {
+          "id": "https://openalex.org/T13681",
+          "display_name": "Engineering and Information Technology",
+          "score": 0.0,
+          "subfield": {
+            "id": "https://openalex.org/subfields/1712",
+            "display_name": "Software"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/17",
+            "display_name": "Computer Science"
+          },
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "display_name": "Physical Sciences"
+          }
+        }
+      ],
+      "keywords": [
+        {
+          "id": "https://openalex.org/keywords/programming-environment",
+          "display_name": "programming environment",
+          "score": 0.968999981880188
+        },
+        {
+          "id": "https://openalex.org/keywords/programming-education",
+          "display_name": "programming education",
+          "score": 0.8209999799728394
+        },
+        {
+          "id": "https://openalex.org/keywords/general-education-schools",
+          "display_name": "mainstream schools",
+          "score": 0.48899999260902405
+        },
+        {
+          "id": "https://openalex.org/keywords/programming-language-selection",
+          "display_name": "programming language selection",
+          "score": 0.6480000019073486
+        },
+        {
+          "id": "https://openalex.org/keywords/c-c",
+          "display_name": "C/C++",
+          "score": 0.8539999723434448
+        },
+        {
+          "id": "https://openalex.org/keywords/c",
+          "display_name": "C++",
+          "score": 0.9929999709129333
+        },
+        {
+          "id": "https://openalex.org/keywords/java",
+          "display_name": "Java",
+          "score": 1.0
+        },
+        {
+          "id": "https://openalex.org/keywords/teacher-competence",
+          "display_name": "teacher competence",
+          "score": 0.6449999809265137
+        },
+        {
+          "id": "https://openalex.org/keywords/educational-and-methodological-support",
+          "display_name": "educational and methodological support",
+          "score": 0.7250000238418579
+        },
+        {
+          "id": "https://openalex.org/keywords/novice-programmers",
+          "display_name": "novice programmers",
+          "score": 0.4180000126361847
+        }
+      ],
+      "concepts": [
+        {
+          "id": "https://openalex.org/C41008148",
+          "wikidata": "https://www.wikidata.org/wiki/Q21198",
+          "display_name": "Computer science",
+          "level": 0,
+          "score": 0.7137436866760254
+        },
+        {
+          "id": "https://openalex.org/C131531359",
+          "wikidata": "https://www.wikidata.org/wiki/Q5421926",
+          "display_name": "Extensible programming",
+          "level": 5,
+          "score": 0.6847866773605347
+        },
+        {
+          "id": "https://openalex.org/C50033165",
+          "wikidata": "https://www.wikidata.org/wiki/Q15712089",
+          "display_name": "Inductive programming",
+          "level": 3,
+          "score": 0.6343933343887329
+        },
+        {
+          "id": "https://openalex.org/C199360897",
+          "wikidata": "https://www.wikidata.org/wiki/Q9143",
+          "display_name": "Programming language",
+          "level": 1,
+          "score": 0.5498249530792236
+        },
+        {
+          "id": "https://openalex.org/C34165917",
+          "wikidata": "https://www.wikidata.org/wiki/Q188267",
+          "display_name": "Programming paradigm",
+          "level": 2,
+          "score": 0.5356051325798035
+        },
+        {
+          "id": "https://openalex.org/C119489759",
+          "wikidata": "https://www.wikidata.org/wiki/Q5508843",
+          "display_name": "Functional reactive programming",
+          "level": 5,
+          "score": 0.5272036194801331
+        },
+        {
+          "id": "https://openalex.org/C56666940",
+          "wikidata": "https://www.wikidata.org/wiki/Q788790",
+          "display_name": "Documentation",
+          "level": 2,
+          "score": 0.5264763832092285
+        },
+        {
+          "id": "https://openalex.org/C100521375",
+          "wikidata": "https://www.wikidata.org/wiki/Q2015382",
+          "display_name": "Competence (human resources)",
+          "level": 2,
+          "score": 0.4851577877998352
+        },
+        {
+          "id": "https://openalex.org/C33857546",
+          "wikidata": "https://www.wikidata.org/wiki/Q80006",
+          "display_name": "Computer programming",
+          "level": 2,
+          "score": 0.4740806818008423
+        },
+        {
+          "id": "https://openalex.org/C548217200",
+          "wikidata": "https://www.wikidata.org/wiki/Q251",
+          "display_name": "Java",
+          "level": 2,
+          "score": 0.46750152111053467
+        },
+        {
+          "id": "https://openalex.org/C120558287",
+          "wikidata": "https://www.wikidata.org/wiki/Q1418502",
+          "display_name": "Procedural programming",
+          "level": 4,
+          "score": 0.45233604311943054
+        },
+        {
+          "id": "https://openalex.org/C150762246",
+          "wikidata": "https://www.wikidata.org/wiki/Q4354073",
+          "display_name": "Reactive programming",
+          "level": 4,
+          "score": 0.45092225074768066
+        },
+        {
+          "id": "https://openalex.org/C115903868",
+          "wikidata": "https://www.wikidata.org/wiki/Q80993",
+          "display_name": "Software engineering",
+          "level": 1,
+          "score": 0.4271131753921509
+        },
+        {
+          "id": "https://openalex.org/C113843644",
+          "wikidata": "https://www.wikidata.org/wiki/Q901882",
+          "display_name": "Interface (matter)",
+          "level": 4,
+          "score": 0.4196946620941162
+        },
+        {
+          "id": "https://openalex.org/C111919701",
+          "wikidata": "https://www.wikidata.org/wiki/Q9135",
+          "display_name": "Operating system",
+          "level": 1,
+          "score": 0.12779629230499268
+        },
+        {
+          "id": "https://openalex.org/C15744967",
+          "wikidata": "https://www.wikidata.org/wiki/Q9418",
+          "display_name": "Psychology",
+          "level": 0,
+          "score": 0.07822439074516296
+        },
+        {
+          "id": "https://openalex.org/C129307140",
+          "wikidata": "https://www.wikidata.org/wiki/Q6795880",
+          "display_name": "Maximum bubble pressure method",
+          "level": 3,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C77805123",
+          "wikidata": "https://www.wikidata.org/wiki/Q161272",
+          "display_name": "Social psychology",
+          "level": 1,
+          "score": 0.0
+        },
+        {
+          "id": "https://openalex.org/C157915830",
+          "wikidata": "https://www.wikidata.org/wiki/Q2928001",
+          "display_name": "Bubble",
+          "level": 2,
+          "score": 0.0
+        }
+      ],
+      "mesh": [],
+      "locations_count": 2,
+      "locations": [
+        {
+          "id": "doi:10.33407/itlt.v59i3.1601",
+          "doi": "https://doi.org/10.33407/itlt.v59i3.1601",
+          "is_oa": true,
+          "landing_page_url": "https://doi.org/10.33407/itlt.v59i3.1601",
+          "pdf_url": "https://journal.iitta.gov.ua/index.php/itlt/article/download/1601/1187",
+          "source": {
+            "id": "https://openalex.org/S2764551091",
+            "display_name": "Information Technologies and Learning Tools",
+            "issn_l": "2076-8184",
+            "issn": [
+              "2076-8184"
+            ],
+            "is_oa": true,
+            "is_in_doaj": true,
+            "is_core": false,
+            "listed_in": [
+              "doaj",
+              "erih-plus",
+              "poland-20",
+              "russia-white-list-3"
+            ],
+            "host_organization": "https://openalex.org/P4310321511",
+            "host_organization_name": "Institute for Digitalisation of Education of the NAES of Ukraine",
+            "host_organization_lineage": [
+              "https://openalex.org/P4310321511"
+            ],
+            "host_organization_lineage_names": [
+              "Institute for Digitalisation of Education of the NAES of Ukraine"
+            ],
+            "type": "journal"
+          },
+          "license": "cc-by-nc-sa",
+          "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+          "version": "publishedVersion",
+          "is_accepted": true,
+          "is_published": true,
+          "raw_source_name": "Information Technologies and Learning Tools",
+          "raw_type": "journal-article"
+        },
+        {
+          "id": "pmh:oai:doaj.org/article:91b92345daa14da792c63d816eaf6a44",
+          "doi": null,
+          "is_oa": false,
+          "landing_page_url": "https://doaj.org/article/91b92345daa14da792c63d816eaf6a44",
+          "pdf_url": null,
+          "source": {
+            "id": "https://openalex.org/S4306401280",
+            "display_name": "DOAJ (DOAJ: Directory of Open Access Journals)",
+            "issn_l": null,
+            "issn": null,
+            "is_oa": false,
+            "is_in_doaj": false,
+            "is_core": false,
+            "listed_in": [],
+            "host_organization": null,
+            "host_organization_name": null,
+            "host_organization_lineage": [],
+            "host_organization_lineage_names": [],
+            "type": "repository"
+          },
+          "license": null,
+          "license_id": null,
+          "version": "submittedVersion",
+          "is_accepted": false,
+          "is_published": false,
+          "raw_source_name": "Інформаційні технології і засоби навчання, Vol 59, Iss 3, Pp 13-27 (2017)",
+          "raw_type": "article"
+        }
+      ],
+      "best_oa_location": {
+        "id": "doi:10.33407/itlt.v59i3.1601",
+        "doi": "https://doi.org/10.33407/itlt.v59i3.1601",
+        "is_oa": true,
+        "landing_page_url": "https://doi.org/10.33407/itlt.v59i3.1601",
+        "pdf_url": "https://journal.iitta.gov.ua/index.php/itlt/article/download/1601/1187",
+        "source": {
+          "id": "https://openalex.org/S2764551091",
+          "display_name": "Information Technologies and Learning Tools",
+          "issn_l": "2076-8184",
+          "issn": [
+            "2076-8184"
+          ],
+          "is_oa": true,
+          "is_in_doaj": true,
+          "is_core": false,
+          "listed_in": [
+            "doaj",
+            "erih-plus",
+            "poland-20",
+            "russia-white-list-3"
+          ],
+          "host_organization": "https://openalex.org/P4310321511",
+          "host_organization_name": "Institute for Digitalisation of Education of the NAES of Ukraine",
+          "host_organization_lineage": [
+            "https://openalex.org/P4310321511"
+          ],
+          "host_organization_lineage_names": [
+            "Institute for Digitalisation of Education of the NAES of Ukraine"
+          ],
+          "type": "journal"
+        },
+        "license": "cc-by-nc-sa",
+        "license_id": "https://openalex.org/licenses/cc-by-nc-sa",
+        "version": "publishedVersion",
+        "is_accepted": true,
+        "is_published": true,
+        "raw_source_name": "Information Technologies and Learning Tools",
+        "raw_type": "journal-article"
+      },
+      "sustainable_development_goals": [
+        {
+          "id": "https://metadata.un.org/sdg/4",
+          "score": 0.9901999831199646,
+          "display_name": "Quality education"
+        }
+      ],
+      "study_designs": [],
+      "awards": [],
+      "funders": [],
+      "has_content": {
+        "pdf": true,
+        "grobid_xml": true
+      },
+      "content_urls": {
+        "pdf": "https://content.openalex.org/works/W2738235686.pdf",
+        "grobid_xml": "https://content.openalex.org/works/W2738235686.grobid-xml"
+      },
+      "referenced_works_count": 5,
+      "referenced_works": [
+        "https://openalex.org/W2186078464",
+        "https://openalex.org/W2781487804",
+        "https://openalex.org/W6988348830",
+        "https://openalex.org/W6988350983",
+        "https://openalex.org/W7035068568"
+      ],
+      "related_works": [
+        "https://openalex.org/W2603304406",
+        "https://openalex.org/W1570087720",
+        "https://openalex.org/W4390544970",
+        "https://openalex.org/W2956020694",
+        "https://openalex.org/W7217712731",
+        "https://openalex.org/W3090659301",
+        "https://openalex.org/W4401702409",
+        "https://openalex.org/W4412696234",
+        "https://openalex.org/W2460483158",
+        "https://openalex.org/W7043921486"
+      ],
+      "cited_by_api_url": "https://api.openalex.org/works?filter=cites:W2738235686",
+      "counts_by_year": [
+        {
+          "year": 2026,
+          "cited_by_count": 4
+        },
+        {
+          "year": 2025,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2024,
+          "cited_by_count": 7
+        },
+        {
+          "year": 2023,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2022,
+          "cited_by_count": 6
+        },
+        {
+          "year": 2021,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2020,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2019,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2017,
+          "cited_by_count": 1
+        },
+        {
+          "year": 2013,
+          "cited_by_count": 1
+        }
+      ],
+      "updated_date": "2026-11-25T09:40:18.809321",
+      "created_date": "2017-07-31T00:00:00"
+    }
+  ],
+  "group_by": []
+}

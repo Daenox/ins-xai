@@ -1,0 +1,74 @@
+{
+ "P01": {
+  "file": "materials\\delphi\\R1\\prompts\\P01.txt",
+  "sha256": "dcf7d708d1334a33aa2d2529cb4d054b67bfc05e5df6936b6da3bc8e7e0925c1",
+  "persona_file": "materials\\delphi\\personas\\P01.md",
+  "persona_sha256": "4c2df8d68350d50c27967a978253b19b15c9979bb31cd8fe7b0c96a7eac49f1a"
+ },
+ "P02": {
+  "file": "materials\\delphi\\R1\\prompts\\P02.txt",
+  "sha256": "27fd289b290a9ca238bdc72d617cd51c22eb3cda486ebaf7a916b5ce121f6399",
+  "persona_file": "materials\\delphi\\personas\\P02.md",
+  "persona_sha256": "462e2eb74ef1288042e1fc9ff8e89b0a48f4cdb4d4f494c43acdb09d69333011"
+ },
+ "P03": {
+  "file": "materials\\delphi\\R1\\prompts\\P03.txt",
+  "sha256": "d053b3322a6c4757305041f8faf77c8dd390544c786685e49ad54e404f694391",
+  "persona_file": "materials\\delphi\\personas\\P03.md",
+  "persona_sha256": "44f012f0285e17ecd3574f2aa7681696b1092ebef0960f1092d0b19d36cd47f4"
+ },
+ "P04": {
+  "file": "materials\\delphi\\R1\\prompts\\P04.txt",
+  "sha256": "f0ab92333a00c25120525c5031b0e9c6a85141c49a67d48fea53c12e2731ff17",
+  "persona_file": "materials\\delphi\\personas\\P04.md",
+  "persona_sha256": "8f53d0e518c270597a88da110992e33c392e2b044b844df503981fb5bb4be4cf"
+ },
+ "P05": {
+  "file": "materials\\delphi\\R1\\prompts\\P05.txt",
+  "sha256": "08cb5227effc0dcd9221c68de2e156f835348a84786480f92b0be16d16cae987",
+  "persona_file": "materials\\delphi\\personas\\P05.md",
+  "persona_sha256": "ff76fd86bedc7dea8844219f2d5ec2fa55a0dc1f12bb6176327d5c69e51cbba9"
+ },
+ "P06": {
+  "file": "materials\\delphi\\R1\\prompts\\P06.txt",
+  "sha256": "b6669e88aa2094d0a20548c338344de35cc444222f19b01c88e2d5b63edfbe68",
+  "persona_file": "materials\\delphi\\personas\\P06.md",
+  "persona_sha256": "211e57c3a87c469f841577424294822105bcf604d436077a25615d568d8a627c"
+ },
+ "P07": {
+  "file": "materials\\delphi\\R1\\prompts\\P07.txt",
+  "sha256": "409a9d595d3f62682c6eebf808832c460dcf6d36aa53c3b5a53bd3d725000996",
+  "persona_file": "materials\\delphi\\personas\\P07.md",
+  "persona_sha256": "f9e4eb3ff2bac56b86717ce93aeb215a85ff91cd93ce603e0d7de8355b4b7733"
+ },
+ "P08": {
+  "file": "materials\\delphi\\R1\\prompts\\P08.txt",
+  "sha256": "4c1c0c31fefcb35e8171fc4a4ad23705e03a82069f3ed6f309a092848fa55a7d",
+  "persona_file": "materials\\delphi\\personas\\P08.md",
+  "persona_sha256": "87a64fc6c6bdc8d3177a60815556e70e337e2d329262c75916af3c4478eac57b"
+ },
+ "P09": {
+  "file": "materials\\delphi\\R1\\prompts\\P09.txt",
+  "sha256": "3624f1bb6549f4af13341583883efb46056dfaf15c086ccb131a8b22d5425110",
+  "persona_file": "materials\\delphi\\personas\\P09.md",
+  "persona_sha256": "2d4eaab04c8e8807d403ad335700ae4da87e696fe8223eb36d78736043f70342"
+ },
+ "P10": {
+  "file": "materials\\delphi\\R1\\prompts\\P10.txt",
+  "sha256": "22ed422ade1596d08af38572fdd486a331cbc21f6d68d2216ab7c25a28112e96",
+  "persona_file": "materials\\delphi\\personas\\P10.md",
+  "persona_sha256": "f40686044781538bf4e1c611dabb31beda68eea63de943e9add3f84c25494ab0"
+ },
+ "P11": {
+  "file": "materials\\delphi\\R1\\prompts\\P11.txt",
+  "sha256": "2ae7adfde3d221018cf91a444d3b9fa0ce48d239d96a4bf09dbb2e41ce4bf828",
+  "persona_file": "materials\\delphi\\personas\\P11.md",
+  "persona_sha256": "432fea59c575facca7f9a560dd0cd1596bef593a7e63ced357227cad622d6b56"
+ },
+ "P12": {
+  "file": "materials\\delphi\\R1\\prompts\\P12.txt",
+  "sha256": "be53e8357196e540e2396a833f3403c751e77eab32253aa5e62d2d9b16c8f806",
+  "persona_file": "materials\\delphi\\personas\\P12.md",
+  "persona_sha256": "37abe4ccf45bf016ebe8bb0866bd9f7466c0cfe05c2e7243019e7938220438c1"
+ }
+}

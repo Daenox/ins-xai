@@ -1,0 +1,14 @@
+{
+  "url": "https://osvita.ua/doc/files/news/901/90144/Informatyka_7-9_kl_Ryvkind_ta_in_16_08_2.pdf",
+  "final_url": "https://osvita.ua/doc/files/news/901/90144/Informatyka_7-9_kl_Ryvkind_ta_in_16_08_2.pdf",
+  "title": "",
+  "accessed": "2026-11-26",
+  "how_obtained": "playwright-headless:pdf",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "file.pdf": {
+      "sha256": "309d86db73acf7038018b96c86d0c9d92d5dbe51b0cc94689a40d200326a1cec",
+      "bytes": 421571
+    }
+  }
+}

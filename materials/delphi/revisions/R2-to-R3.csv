@@ -1,0 +1,2 @@
+change_id,item,trigger_comment_ids,change,rationale,affected,commit
+CH-R2-01,,,"[implementation] 00-instructions.md: позначку «[змінено після раунду 1]» віднесено до змін після раунду 1; у зразку відповіді – ідентифікатори раунду 3","Інструкція раунду 3: зразок має ідентифікатори раунду 3, а позначки в пакеті стосуються змін після раунду 1 (A-19).",00-instructions.md,inputs-freeze

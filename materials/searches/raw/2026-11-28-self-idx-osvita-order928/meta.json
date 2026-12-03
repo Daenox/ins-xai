@@ -1,0 +1,22 @@
+{
+  "url": "https://osvita.ua/legislation/Vishya_osvita/97117/",
+  "final_url": "https://osvita.ua/legislation/Vishya_osvita/97117/",
+  "title": "Про включення наукових періодичних видань до Переліку наукових фахових видань України – Освіта.UA",
+  "accessed": "2026-11-28",
+  "how_obtained": "playwright-headless",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "page.html": {
+      "sha256": "dfa29011ad4195681dfa1e3cceda2329654c75dd79f580f373cc7e8157c405f5",
+      "bytes": 95650
+    },
+    "screenshot.png": {
+      "sha256": "58a15d10e07a1c54dc78dadebd8d7b10e9a4221424209f709d6c4e7921e81d42",
+      "bytes": 570176
+    },
+    "text.txt": {
+      "sha256": "92ecc7cddf393da519f7b4de8d7fa579dfdc50b618ad644e2d6d60a59b84df79",
+      "bytes": 7338
+    }
+  }
+}

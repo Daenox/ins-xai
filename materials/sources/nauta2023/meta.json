@@ -1,0 +1,79 @@
+{
+  "key": "nauta2023",
+  "type": "article",
+  "title": "From Anecdotal Evidence to Quantitative Evaluation Methods: A Systematic Review on Evaluating Explainable AI",
+  "authors": [
+    {
+      "family": "Nauta",
+      "given": "Meike"
+    },
+    {
+      "family": "Trienes",
+      "given": "Jan"
+    },
+    {
+      "family": "Pathak",
+      "given": "Shreyasi"
+    },
+    {
+      "family": "Nguyen",
+      "given": "Elisa"
+    },
+    {
+      "family": "Peters",
+      "given": "Michelle"
+    },
+    {
+      "family": "Schmitt",
+      "given": "Yasmin"
+    },
+    {
+      "family": "Schlötterer",
+      "given": "Jörg"
+    },
+    {
+      "family": "van Keulen",
+      "given": "Maurice"
+    },
+    {
+      "family": "Seifert",
+      "given": "Christin"
+    }
+  ],
+  "year": 2023,
+  "container": "ACM Computing Surveys",
+  "volume": "55",
+  "issue": "13s",
+  "pages": "1-42",
+  "publisher": "Association for Computing Machinery (ACM)",
+  "doi": "10.1145/3583558",
+  "url": "https://doi.org/10.1145/3583558",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; oa-pdf https://arxiv.org/pdf/2201.08164 (submittedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "7383f67dbb5a74d530194ee27a2b86979d906c2eca64b79a278af9cda0bfa57c",
+      "size": 1390828
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:23+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

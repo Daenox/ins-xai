@@ -1,0 +1,81 @@
+{
+  "key": "diamond2014",
+  "type": "article",
+  "title": "Defining consensus: A systematic review recommends methodologic criteria for reporting of Delphi studies",
+  "authors": [
+    {
+      "family": "Diamond",
+      "given": "Ivan R."
+    },
+    {
+      "family": "Grant",
+      "given": "Robert C."
+    },
+    {
+      "family": "Feldman",
+      "given": "Brian M."
+    },
+    {
+      "family": "Pencharz",
+      "given": "Paul B."
+    },
+    {
+      "family": "Ling",
+      "given": "Simon C."
+    },
+    {
+      "family": "Moore",
+      "given": "Aideen M."
+    },
+    {
+      "family": "Wales",
+      "given": "Paul W."
+    }
+  ],
+  "year": 2014,
+  "container": "Journal of Clinical Epidemiology",
+  "volume": "67",
+  "issue": "4",
+  "pages": "401-409",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.jclinepi.2013.12.002",
+  "url": "https://doi.org/10.1016/j.jclinepi.2013.12.002",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1016/j.jclinepi.2013.12.002 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "8eb061dc9ea383e7675254771f607e5fa0101285d90777c880669f2198672201",
+      "size": 576859
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "f706965551738b512b333efc93907734556dff0942ec6591e2fdd7b0de434632",
+      "size": 1984971
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "604f078790bb81eed0458e81fe69bba871f343b1f1bb69dcf3fc234de1fb0b6a",
+      "size": 27650
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:49+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

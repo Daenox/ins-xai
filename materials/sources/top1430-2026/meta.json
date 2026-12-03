@@ -1,0 +1,88 @@
+{
+  "key": "top1430-2026",
+  "type": "legal",
+  "title": "Типова освітня програма для 5–9 класів закладів загальної середньої освіти",
+  "authors": [],
+  "year": 2026,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://osvita.ua/legislation/Ser_osv/97695/",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "norm-ua",
+  "accessed": "2026-11-29",
+  "how_obtained": "osvita.ua mirror: order page https://osvita.ua/legislation/Ser_osv/97695/ (osvita-page/, pw_fetch 2026-11-29) and scanned PDF https://osvita.ua/doc/files/news/976/97695/6a831e0105578088903060.pdf (file.pdf; OCR text.md; page images pages/ for PDF pp. 1, 2, 12, 19, 35) copied from materials/curriculum/top235-1430-osvita (fetched 2026-11-26). Quotes taken from the page images, not from the OCR.",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "940dcfbaad3424623c044bb5cc5f4110b1a4b5223ee4103e467bca93112f4ad6",
+      "size": 1694912
+    },
+    {
+      "name": "osvita-page/meta.json",
+      "sha256": "3148aefe5510941f41931f185b728135ff6150ef8ac87dd27122b28ed74dfa3c",
+      "size": 969
+    },
+    {
+      "name": "osvita-page/page.html",
+      "sha256": "bd81fb35aac82c74a1b109f7a6f0f74c1d236d2f2ec9f321fa41308bd4f8c35c",
+      "size": 246804
+    },
+    {
+      "name": "osvita-page/text.txt",
+      "sha256": "0364788c11a58712376f10dfdfa2ce6c1bbb0a6197d0a0b47387af7f80cefac9",
+      "size": 5806
+    },
+    {
+      "name": "pages/page-001.png",
+      "sha256": "d8430b0dbb054f10d5772769b58f17f149c7c219d254d19a5fd4f495415233ec",
+      "size": 470554
+    },
+    {
+      "name": "pages/page-002.png",
+      "sha256": "3d3237984439e2d8ca46659e5f7420863961de438418eafb46853ddc417d41d9",
+      "size": 546034
+    },
+    {
+      "name": "pages/page-012.png",
+      "sha256": "39931db1e26f7c6080380ade3ba780c1c6d4de05c4113601c44309ffda454cf4",
+      "size": 333603
+    },
+    {
+      "name": "pages/page-019.png",
+      "sha256": "c263dc304ec858b3c9183b86ba8153daf26fdd40b34368812397523bff668785",
+      "size": 243949
+    },
+    {
+      "name": "pages/page-035.png",
+      "sha256": "0834fb9edc9f62902ad6620389f067dcd0058032e44c76f23f038130bd15b520",
+      "size": 464273
+    },
+    {
+      "name": "text.md",
+      "sha256": "c0a5363167419905da550d9bae978a922148035f2d4b7c6f78077689494e0225",
+      "size": 154404
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:46+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "legal_type": "затв. наказом Міністерства освіти і науки України від 19.02.2021 № 235 (у ред. наказу МОН від 17.08.2026 № 1430)",
+  "date": "2026-08-17",
+  "number": "1430",
+  "base_order": "наказ МОН від 19.02.2021 № 235",
+  "status_ua": "нормативний документ МОН (наказ); визначає «обов’язкові та рекомендовані підходи» до розроблення освітніх програм закладами",
+  "mirror": "osvita.ua (не звірено з оригіналом на mon.gov.ua: Cloudflare)"
+}

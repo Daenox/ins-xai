@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-27",
+  "verified": [
+    "lipton2018",
+    "wachter2018"
+  ],
+  "failed": [],
+  "results": {
+    "lipton2018": {
+      "checked_at": "2026-11-27T19:00:22+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "wachter2018": {
+      "checked_at": "2026-11-27T19:00:23+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    }
+  }
+}

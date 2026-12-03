@@ -1,0 +1,27 @@
+# hoffman2023
+
+Hoffman, Mueller, Klein, Litman (2023). Measures for explainable AI: Explanation goodness, user satisfaction, mental models, curiosity, trust, and human-AI performance. Frontiers in Computer Science, 5, 1096257.
+
+Джерело: crossref-api; oa-pdf https://www.frontiersin.org/articles/10.3389/fcomp.2023.1096257/pdf (publishedVersion, CC BY). Перевірено: verify_bib 2026-11-27 — Crossref і OpenAlex: усі поля збігаються.
+Прочитано: розд. 1, 2 (2.1–2.2), 5 (поч.), 7 повністю; розд. 3, 4, 6 переглянуто; версія: VoR (с. 1–15, номер статті 1096257; друкована пагінація у колонтитулах «01», «02» …).
+Обмеження: огляд (TYPE Review) методів вимірювання, розроблених у програмі DARPA XAI; автори зазначають, що самі перевіряли міри лише в невеликих цільових дослідженнях; дорослі користувачі, не учні.
+Кластер: xai-core.
+
+| ID | Твердження (як у роботі, українською) | Сторінка | Цитата (дослівно, мовою джерела, ≤ 30 слів) |
+|---|---|---|---|
+| 1 | Автори пропонують методи, що дають змогу оцінити: апріорну якість пояснень, задоволення користувачів поясненнями, ментальну модель системи ШІ, цікавість, довіру й результативність системи «людина — ШІ». | с. 1 (анотація) | "(1) Assess the a priori goodness of explanations, (2) Assess users’ satisfaction with explanations, (3) Reveal user’s mental model of an AI system" |
+| 2 | Чек-лист «якості пояснення» (goodness) — апріорне, позаконтекстне судження про пояснення як твердження, яке заповнює не розробник системи; відповіді «так/ні». | розд. 2.1, с. 3; табл. 2 | "one can look at a given explanation and make an a priori (or decontextualized) judgment as to whether or not it is good." |
+| 3 | Задоволення поясненням — міра того, наскільки користувачі відчувають, що достатньо розуміють систему ШІ; це контекстне апостеріорне судження. | розд. 2.2, с. 3 | "Explanation Satisfaction is defined here as the degree to which users feel that they sufficiently understand the AI system or process being explained to them." |
+| 4 | Людина може казати, що задоволена поясненням, коли насправді її розуміння фрагментарне чи хибне. | розд. 2.2, с. 3 | "a person may say that they feel satisfied with an explanation when in fact their understanding is piecemeal or flawed" |
+| 5 | Шкала задоволення поясненням охоплює зрозумілість, відчуття задоволення, достатність деталей, повноту, корисність, точність і надійність; оцінки за шкалою 1–5. | розд. 2.2, с. 4; табл. 3 | "understandability, feeling of satisfaction, sufficiency of detail, completeness, usefulness, accuracy, and trustworthiness (Muir and Moray, 1996)." |
+| 6 | Бути поясненням — властивість не тверджень, а взаємодії: що вважати поясненням, залежить від потреб, знань і цілей користувача. | розд. 2, с. 3 | "The property of “being an explanation” is not a property of statements, it is an interaction." |
+| 7 | За концептуальною моделлю статті, інструктаж і пояснення допомагають користувачеві сформувати й уточнити ментальну модель, що має вести до кращої результативності та доречної довіри. | розд. 1.1, с. 2; рис. 1 | "Subsequent experience, which would include machine-generated explanations, would enable to participant to refine their mental model, which in turn should lead to better performance and appropriate trust and reliance." |
+| 8 | Автори самі визнають, що перевіряли міри лише в невеликих цільових дослідженнях, і закликають до психометричної перевірки всіх мір. | розд. 7, с. 11 | "Our own research went only so far as to develop, and then empirically evaluate the measures in small-scale, targeted studies." |
+| 9 | Пояснювальні системи — давня тема: автори зазначають, що пояснення було і є суттю інтелектуальних навчальних систем. | розд. 1.1, с. 2 | "explanation is what Intelligent Tutoring Systems were (and are) all about" |
+| 10 | Автори говорять про «чотири класи мір» за моделлю рис. 1; розділи 2–6 послідовно розглядають якість і задоволення поясненням, ментальні моделі, цікавість, довіру, результативність. | розд. 1.1, с. 2; розд. 2–6 | "In this article we detail each of the four classes of measures and offer specific methodological guidance." |
+
+## Відповіді на «confirm while reading» (literature-plan § 5.10)
+- **Чи це опублікований наступник препринту 2018 р. (arXiv 1812.04608)?** **Не підтверджено самим текстом**: стаття ніде не називає себе версією препринту. Встановлено лише: arXiv 1812.04608 «Metrics for Explainable AI: Challenges and Prospects» має тих самих чотирьох авторів у тому ж порядку (arXiv API, 2026-11-28), і тематика (goodness, satisfaction, mental models, curiosity, trust, performance) збігається. Тому в роботі **не писати**, що це «опублікована версія препринту»; цитувати `hoffman2023` як самостійну рецензовану статтю (вона пройшла рецензування: с. 1 «REVIEWED BY …»).
+- **Міри для `tab:xai-evaluation`:** якість пояснення (чек-лист, табл. 2), задоволення поясненням (шкала, табл. 3), ментальна модель (розд. 3), цікавість (розд. 4), довіра (розд. 5, шкала), результативність (розд. 6) — ряди 1–5, 10.
+- **Застереження для 1.3:** на с. 2 автори вживають «counterfactual reasoning (Why didn’t z happen instead of x?)» і «contrastive reasoning (What would have happened if q had been different?)» — тобто **навпаки** щодо `miller2019` і `wachter2018`. Не спиратися на `hoffman2023` для розрізнення контрастивного і контрфактичного пояснення.
+- **Ряд 4** корисний для 3.3: суб’єктивні оцінки зрозумілості (у т. ч. LLM-оцінювачів Delphi) не свідчать про справжнє розуміння.

@@ -1,0 +1,1 @@
+{"ts": "2026-11-26T18:18:25+00:00", "actor": "wp0", "model": "claude-sonnet-5-5", "effort": "high", "kind": "code", "inputs": "plan WP0", "outputs": "Project/db.py, Project/app.py, Project/pytest.ini, Project/requirements-dev.txt, Project/tests/conftest.py, Project/tests/test_baseline.py, CLAUDE.md, docs/state/wp0.md", "commit": "", "human_review": "pending"}

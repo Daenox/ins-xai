@@ -1,0 +1,51 @@
+{
+  "key": "okoli2004",
+  "type": "article",
+  "title": "The Delphi method as a research tool: an example, design considerations and applications",
+  "authors": [
+    {
+      "family": "Okoli",
+      "given": "Chitu"
+    },
+    {
+      "family": "Pawlowski",
+      "given": "Suzanne D."
+    }
+  ],
+  "year": 2004,
+  "container": "Information & Management",
+  "volume": "42",
+  "issue": "1",
+  "pages": "15-29",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.im.2003.11.002",
+  "url": "https://doi.org/10.1016/j.im.2003.11.002",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; title confirmed on first pages); oa-pdf https://spectrum.library.concordia.ca/976864/1/OkoliPawlowski2004DelphiPostprint.pdf (acceptedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "457a72c0a5b17b2aff046b5766d1e7a5f9291eb0b1411558d482c0f6d895c908",
+      "size": 406209
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:26+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

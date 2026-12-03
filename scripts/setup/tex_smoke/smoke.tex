@@ -1,0 +1,41 @@
+\DocumentMetadata{pdfstandard=a-2b, lang=uk-UA}
+\documentclass[14pt]{extreport}
+\usepackage{iftex}
+\ifPDFTeX
+  \input{glyphtounicode}\pdfgentounicode=1
+  \usepackage{tempora}% before fontenc: tempora loads T2B/T2C last; fontenc then makes T2A current
+  \usepackage[T1,T2A]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{listings}
+  \input{lst-cyrillic}% literate map: listings + pdfTeX cannot read UTF-8 Cyrillic inline
+\else
+  \usepackage{fontspec}
+  \setmainfont{Times New Roman}
+  \setmonofont{Consolas}
+  \usepackage{listings}
+  \lstset{extendedchars=true}
+\fi
+\tracinglostchars=3
+\usepackage[english,ukrainian]{babel}
+\usepackage{csquotes}
+\usepackage[style=kpi-thesis-dstu, backend=biber]{biblatex}
+\addbibresource{smoke.bib}
+\usepackage[hidelinks]{hyperref}% kpi-thesis-dstu formats DOIs with \href
+\lstset{basicstyle=\ttfamily\small, columns=fullflexible}
+
+\begin{document}
+\chapter{Перевірка набору}
+
+Пояснюваний штучний інтелект (XAI) — і ї є ґ ’ «лапки» 0,95
+
+Посилання на джерела: українське~\cite{smoke_uk} та англійське~\cite{smoke_en}.
+
+\begin{lstlisting}[language=Python]
+# Пояснення: оновлення ймовірності опанування
+p_new = p * (1 - s) / (p * (1 - s) + (1 - p) * g)
+\end{lstlisting}
+
+\begin{figure}[h]\centering\rule{3cm}{1cm}\caption{Рисунок для перевірки підпису}\end{figure}
+
+\printbibliography
+\end{document}

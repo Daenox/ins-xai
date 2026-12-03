@@ -1,0 +1,67 @@
+{
+  "key": "argyle2023",
+  "type": "article",
+  "title": "Out of One, Many: Using Language Models to Simulate Human Samples",
+  "authors": [
+    {
+      "family": "Argyle",
+      "given": "Lisa P."
+    },
+    {
+      "family": "Busby",
+      "given": "Ethan C."
+    },
+    {
+      "family": "Fulda",
+      "given": "Nancy"
+    },
+    {
+      "family": "Gubler",
+      "given": "Joshua R."
+    },
+    {
+      "family": "Rytting",
+      "given": "Christopher"
+    },
+    {
+      "family": "Wingate",
+      "given": "David"
+    }
+  ],
+  "year": 2023,
+  "container": "Political Analysis",
+  "volume": "31",
+  "issue": "3",
+  "pages": "337-351",
+  "publisher": "Cambridge University Press (CUP)",
+  "doi": "10.1017/pan.2023.2",
+  "url": "https://doi.org/10.1017/pan.2023.2",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; oa-pdf https://www.cambridge.org/core/services/aop-cambridge-core/content/view/035D7C8A55B237942FB6DBAD7CAA4E49/S1047198723000025a.pdf/div-class-title-out-of-one-many-using-language-models-to-simulate-human-samples-div.pdf (publishedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "7614c2c52bc9604f9b0fc9c45a4d9f2394923c48cb74c48ac35c2d6a2504b498",
+      "size": 2147644
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:31+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

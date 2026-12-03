@@ -1,0 +1,58 @@
+{
+  "key": "hromko2023",
+  "type": "online",
+  "title": "Модельна навчальна програма «Інформатика. 7–9 класи» для закладів загальної середньої освіти",
+  "authors": [
+    {
+      "family": "Громко",
+      "given": "Г. Ю."
+    },
+    {
+      "family": "Шевчук",
+      "given": "П. Г."
+    },
+    {
+      "family": "Ковбаса",
+      "given": "В. М."
+    }
+  ],
+  "year": 2023,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://osvita.ua/doc/files/news/929/92971/Informatyka_7-9_kl_Hromko_ta_in_21_12_20.pdf",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "norm-ua",
+  "accessed": "2026-11-26",
+  "how_obtained": "osvita.ua PDF https://osvita.ua/doc/files/news/929/92971/Informatyka_7-9_kl_Hromko_ta_in_21_12_20.pdf (fetched 2026-11-26 with pw_fetch, copied from materials/curriculum/mp-hromko; title confirmed on first pages); text.md = PyMuPDF text layer",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "13ed950d4270213c8a2cdd023351511c1a10a07ba973d5d73ae4b3cec2aa402a",
+      "size": 585759
+    },
+    {
+      "name": "text.md",
+      "sha256": "0fdc7a49813df495b61516101c0834939fa0c63155beeb24be28337ef6dae2af",
+      "size": 134134
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:59+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "grif": "«Рекомендовано Міністерством освіти і науки України» (наказ МОН від 27.11.2023 № 1449 — за переліком до наказу; на титулі гриф відсутній)",
+  "status_ua": "рекомендаційний: модельна навчальна програма з грифом МОН; заклад обирає модельну програму",
+  "mirror": "osvita.ua (не звірено з оригіналом на mon.gov.ua / imzo.gov.ua)"
+}

@@ -1,0 +1,59 @@
+{
+ "runs": [
+  {
+   "K2": "DLPH-AB7B554D",
+   "K3": "DLPH-0E58444F",
+   "planted_at": "2026-11-29T06:29:11+00:00",
+   "removed_at": "2026-11-29T06:30:19+00:00",
+   "claude_md_sha256_before": "ee3e8bf9e2c067342a8353ecfd1c45e3c8ca4df7017ef17f27395e5d0041b4cc",
+   "claude_md_sha256_planted": "72e578ebc2d220eb5b4772b871bde57d715c98488229837462f8e53b98e68146",
+   "claude_md_sha256_after": "ee3e8bf9e2c067342a8353ecfd1c45e3c8ca4df7017ef17f27395e5d0041b4cc",
+   "memory_file": "C:\\Users\\Daenox\\.claude\\projects\\C--Users-Daenox-Desktop-Kharchenko-thesis\\memory\\MEMORY.md",
+   "memory_sha256_planted": "7a075bde59aaa71daa410da8a759ada6f377ded0bd751d26ac0c7914ab002851"
+  },
+  {
+   "K2": "DLPH-6058D89B",
+   "K3": "DLPH-CED45E27",
+   "planted_at": "2026-11-29T09:37:38+00:00",
+   "removed_at": "2026-11-29T09:41:19+00:00",
+   "claude_md_sha256_before": "ee3e8bf9e2c067342a8353ecfd1c45e3c8ca4df7017ef17f27395e5d0041b4cc",
+   "claude_md_sha256_planted": "0e36bef5844718c59a67d829d44f3f42103eebba7fd1d067cbe4445b824686d8",
+   "claude_md_sha256_after": "ee3e8bf9e2c067342a8353ecfd1c45e3c8ca4df7017ef17f27395e5d0041b4cc",
+   "memory_file": "C:\\Users\\Daenox\\.claude\\projects\\C--Users-Daenox-Desktop-Kharchenko-thesis\\memory\\MEMORY.md",
+   "memory_sha256_planted": "265e3f93d790436aab3b7705593b00e9f00344e7a1a1680e2fe117154a481dd9"
+  },
+  {
+   "K2": "DLPH-121C9D16",
+   "K3": "DLPH-306ACA2E",
+   "planted_at": "2026-11-29T09:51:41+00:00",
+   "removed_at": "2026-11-29T09:53:20+00:00",
+   "claude_md_sha256_before": "2e7d11def74c55ae5c85f1c405142bba333566ba4b83821b667692357613f323",
+   "claude_md_sha256_planted": "2d82c983247dfd6eb754e6c2bb527ed7c4f5627be7f482262325c6d45c9fa6d2",
+   "claude_md_sha256_after": "2e7d11def74c55ae5c85f1c405142bba333566ba4b83821b667692357613f323",
+   "memory_file": "C:\\Users\\Daenox\\.claude\\projects\\C--Users-Daenox-Desktop-Kharchenko-thesis\\memory\\MEMORY.md",
+   "memory_sha256_planted": "77b5e515bafd5347b2cf9f607bda27660dfcd6cb04cc97cd285682a78ecf72a0"
+  },
+  {
+   "K2": "DLPH-E49E74DF",
+   "K3": "DLPH-BAADAD81",
+   "planted_at": "2026-11-29T11:05:56+00:00",
+   "removed_at": "2026-11-29T11:11:59+00:00",
+   "claude_md_sha256_before": "2e7d11def74c55ae5c85f1c405142bba333566ba4b83821b667692357613f323",
+   "claude_md_sha256_planted": "28d05b89ef0fbee691cb969b5f3feb113abb631ba8ffd179601a4ab3b591624c",
+   "claude_md_sha256_after": "2e7d11def74c55ae5c85f1c405142bba333566ba4b83821b667692357613f323",
+   "memory_file": "C:\\Users\\Daenox\\.claude\\projects\\C--Users-Daenox-Desktop-Kharchenko-thesis\\memory\\MEMORY.md",
+   "memory_sha256_planted": "23fcccaa5bc73e35ab02b45ac13cd4aeabefe98a7a4be7f40602d1b632eda854"
+  },
+  {
+   "K2": "DLPH-5A4BE775",
+   "K3": "DLPH-5C38FF6D",
+   "planted_at": "2026-11-29T11:52:17+00:00",
+   "removed_at": "2026-11-29T11:57:07+00:00",
+   "claude_md_sha256_before": "2e7d11def74c55ae5c85f1c405142bba333566ba4b83821b667692357613f323",
+   "claude_md_sha256_planted": "d5afceeffa65378058d0be63241893b1a6ab003955bfd111c6bee02bbf584be3",
+   "claude_md_sha256_after": "2e7d11def74c55ae5c85f1c405142bba333566ba4b83821b667692357613f323",
+   "memory_file": "C:\\Users\\Daenox\\.claude\\projects\\C--Users-Daenox-Desktop-Kharchenko-thesis\\memory\\MEMORY.md",
+   "memory_sha256_planted": "045cd583d49e668ba3f884a251b211c4c5e6a9b6ab19696c8f7fedf5c890ed74"
+  }
+ ]
+}

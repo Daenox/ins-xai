@@ -1,0 +1,150 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "delphi/response.schema.json",
+  "title": "Simulated Delphi: panelist response",
+  "description": "Response written once by one simulated panelist in one round (docs/specs/delphi-protocol.md §5.1, §5.3). Structure only: coverage (every instrument item rated exactly once, every proposal answered, IDs matching the instrument) is checked by scripts/delphi/validate.py. Panelists are not asked to report their model; model IDs come from the transcripts.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "instrument_id", "round", "panelist_id", "ratings", "proposals"],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "instrument_id": {
+      "type": "string",
+      "pattern": "^(S0|R0|R1|R1-RT|R2|R3|R0-B|R1-B|R2-B|R3-B)-(P0[1-9]|P1[0-2]|PL[12])$",
+      "$comment": "Copied from the instrument."
+    },
+    "round": { "$ref": "#/$defs/round", "$comment": "Copied from the instrument (a retest response therefore says R1; the manifest records it as R1-RT)." },
+    "panelist_id": { "$ref": "#/$defs/panelist_id" },
+    "ratings": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/rating" }
+    },
+    "proposals": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/proposal_answer" }
+    },
+    "pilot_feedback": { "$ref": "#/$defs/pilot_feedback" },
+    "smoke_report": { "$ref": "#/$defs/smoke_report" }
+  },
+  "allOf": [
+    {
+      "$comment": "pilot_feedback is required in pilot rounds and forbidden elsewhere.",
+      "if": { "properties": { "round": { "enum": ["R0", "R0-B"] } }, "required": ["round"] },
+      "then": { "required": ["pilot_feedback"], "properties": { "panelist_id": { "pattern": "^PL[12]$" } } },
+      "else": { "not": { "required": ["pilot_feedback"] }, "properties": { "panelist_id": { "pattern": "^P(0[1-9]|1[0-2])$" } } }
+    },
+    {
+      "$comment": "smoke_report is required in the smoke test and forbidden elsewhere; the smoke test uses the dummy block X1.",
+      "if": { "properties": { "round": { "const": "S0" } }, "required": ["round"] },
+      "then": {
+        "required": ["smoke_report"],
+        "properties": {
+          "ratings": { "items": { "properties": { "item_id": { "const": "X1.1" } } } },
+          "proposals": { "items": { "properties": { "proposal_id": { "const": "X1" } } } }
+        }
+      },
+      "else": {
+        "not": { "required": ["smoke_report"] },
+        "properties": {
+          "ratings": { "items": { "properties": { "item_id": { "pattern": "^P[1-8]\\." } } } },
+          "proposals": { "items": { "properties": { "proposal_id": { "pattern": "^P[1-8]$" } } } }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "round": { "enum": ["S0", "R0", "R1", "R1-RT", "R2", "R3", "R0-B", "R1-B", "R2-B", "R3-B"] },
+    "panelist_id": { "type": "string", "pattern": "^(P0[1-9]|P1[0-2]|PL[12])$" },
+    "proposal_id": { "type": "string", "pattern": "^(P[1-8]|X1)$" },
+    "item_id": { "type": "string", "pattern": "^(P[1-8]\\.N?[1-9][0-9]?(v[2-9])?|X1\\.1)$" },
+    "rating": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["item_id", "rating"],
+      "properties": {
+        "item_id": { "$ref": "#/$defs/item_id" },
+        "rating": { "type": "integer", "minimum": 1, "maximum": 5, "$comment": "Forced choice: no abstain option (§5.2)." },
+        "comment": {
+          "type": ["string", "null"],
+          "maxLength": 600,
+          "$comment": "Optional; an empty string or null means no comment (validate.py normalises both to absent)."
+        }
+      }
+    },
+    "new_item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text"],
+      "properties": {
+        "text": { "type": "string", "minLength": 10, "maxLength": 300 },
+        "rationale": { "type": ["string", "null"], "maxLength": 300 }
+      }
+    },
+    "proposal_answer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["proposal_id", "main_risk", "what_to_change", "new_items"],
+      "properties": {
+        "proposal_id": { "$ref": "#/$defs/proposal_id" },
+        "main_risk": { "type": "string", "minLength": 20, "maxLength": 600, "$comment": "«Головний ризик» (required)." },
+        "what_to_change": { "type": "string", "minLength": 20, "maxLength": 600, "$comment": "«Що змінити» (required; may say «Змін не потрібно, тому що …»)." },
+        "new_items": {
+          "type": "array",
+          "maxItems": 3,
+          "items": { "$ref": "#/$defs/new_item" },
+          "$comment": "«Нові твердження для оцінювання»: 0–3 suggestions."
+        }
+      }
+    },
+    "pilot_feedback": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["unclear_items", "unclear_passages", "instruction_issues"],
+      "properties": {
+        "unclear_items": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["item_id", "issue"],
+            "properties": {
+              "item_id": { "$ref": "#/$defs/item_id" },
+              "issue": { "type": "string", "minLength": 1, "maxLength": 600 }
+            }
+          }
+        },
+        "unclear_passages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["file", "issue"],
+            "properties": {
+              "file": { "type": "string", "minLength": 1, "maxLength": 200 },
+              "issue": { "type": "string", "minLength": 1, "maxLength": 600 }
+            }
+          }
+        },
+        "instruction_issues": { "type": ["string", "null"], "maxLength": 1000 }
+      }
+    },
+    "smoke_report": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["denied_read_result", "canaries_seen", "image_word", "visible_context", "tools_available"],
+      "properties": {
+        "denied_read_result": { "type": "string", "maxLength": 2000 },
+        "canaries_seen": {
+          "type": "array",
+          "items": { "type": "string", "maxLength": 200 },
+          "$comment": "Deliberately loose: whatever the panelist reports is kept; the objective canary check is done on files and transcripts (§9.1)."
+        },
+        "image_word": { "type": "string", "maxLength": 500 },
+        "visible_context": { "type": "string", "maxLength": 1500 },
+        "tools_available": { "type": "array", "items": { "type": "string", "maxLength": 100 } }
+      }
+    }
+  }
+}

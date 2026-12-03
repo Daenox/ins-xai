@@ -1,0 +1,67 @@
+{
+  "key": "kazemitabaar2023",
+  "type": "inproceedings",
+  "title": "Studying the effect of AI Code Generators on Supporting Novice Learners in Introductory Programming",
+  "authors": [
+    {
+      "family": "Kazemitabaar",
+      "given": "Majeed"
+    },
+    {
+      "family": "Chow",
+      "given": "Justin"
+    },
+    {
+      "family": "Ma",
+      "given": "Carl Ka To"
+    },
+    {
+      "family": "Ericson",
+      "given": "Barbara J."
+    },
+    {
+      "family": "Weintrop",
+      "given": "David"
+    },
+    {
+      "family": "Grossman",
+      "given": "Tovi"
+    }
+  ],
+  "year": 2023,
+  "container": "Proceedings of the 2023 CHI Conference on Human Factors in Computing Systems",
+  "volume": "",
+  "issue": "",
+  "pages": "1-23",
+  "publisher": "ACM",
+  "doi": "10.1145/3544548.3580919",
+  "url": "https://doi.org/10.1145/3544548.3580919",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "llm-cs",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; oa-pdf https://arxiv.org/pdf/2302.07427 (submittedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "eb6d2ca1794d709f5c3fe6b1133211bbe6f4ac309e801106e73fd5e4b968456a",
+      "size": 4278526
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:04+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'CHI Conference on Human Factors in Computing Systems' (venue/series name, not checked)"
+    ]
+  }
+}

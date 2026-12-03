@@ -1,0 +1,47 @@
+{
+  "key": "doshi-velez2017",
+  "type": "online",
+  "title": "Towards A Rigorous Science of Interpretable Machine Learning",
+  "authors": [
+    {
+      "family": "Doshi-Velez",
+      "given": "Finale"
+    },
+    {
+      "family": "Kim",
+      "given": "Been"
+    }
+  ],
+  "year": 2017,
+  "container": "arXiv",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "arXiv",
+  "doi": "",
+  "url": "https://arxiv.org/abs/1702.08608",
+  "arxiv": "1702.08608",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "arxiv-api; title confirmed on first pages); oa-pdf https://arxiv.org/pdf/1702.08608 (arXiv, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "c7b34800ab4bf2964c0f46fc1cae3939c6d1e7fc6e8863180698a3f2fe40de28",
+      "size": 917956
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:51+00:00",
+    "source": "arxiv",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

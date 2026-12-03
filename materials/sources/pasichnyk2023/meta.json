@@ -1,0 +1,58 @@
+{
+  "key": "pasichnyk2023",
+  "type": "online",
+  "title": "Модельна навчальна програма «Інформатика. 7–9 класи» для закладів загальної середньої освіти",
+  "authors": [
+    {
+      "family": "Пасічник",
+      "given": "О. В."
+    },
+    {
+      "family": "Козак",
+      "given": "Л. З."
+    },
+    {
+      "family": "Ворожбит",
+      "given": "А. В."
+    }
+  ],
+  "year": 2023,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://osvita.ua/doc/files/news/929/92970/Informatyka_7-9_kl_Pasichnyk_ta_in_26_09.pdf",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "norm-ua",
+  "accessed": "2026-11-26",
+  "how_obtained": "osvita.ua PDF https://osvita.ua/doc/files/news/929/92970/Informatyka_7-9_kl_Pasichnyk_ta_in_26_09.pdf (fetched 2026-11-26 with pw_fetch, copied from materials/curriculum/mp-pasichnyk; title confirmed on first pages); text.md = PyMuPDF text layer",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "2c983b52d445065d0f7a793065641b53dd4785a83eab2d25c0074c0a270ca48a",
+      "size": 418409
+    },
+    {
+      "name": "text.md",
+      "sha256": "2c3cf9ca4a01f804a29d82754848d167394da5278095c5f0a9f0fb756285b1aa",
+      "size": 153943
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:29+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "grif": "«Рекомендовано Міністерством освіти і науки України» (наказ МОН від 06.09.2023 № 1090)",
+  "status_ua": "рекомендаційний: модельна навчальна програма з грифом МОН; заклад обирає модельну програму",
+  "mirror": "osvita.ua (не звірено з оригіналом на mon.gov.ua / imzo.gov.ua)"
+}

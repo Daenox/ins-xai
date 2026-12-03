@@ -1,0 +1,80 @@
+{
+  "key": "gdpr2016",
+  "type": "legal",
+  "title": "Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data, and repealing Directive 95/46/EC (General Data Protection Regulation)",
+  "authors": [],
+  "year": 2016,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "reg-intl",
+  "accessed": "2026-11-28",
+  "how_obtained": "EUR-Lex: OJ HTML text CELEX:32016R0679 (snapshot/), status page ALL (status/), corrigendum CELEX:32016R0679R(02) OJ L 127, 23.5.2018 (corrigendum-R02/), playwright-headless (scripts/fetch/pw_fetch.py), accessed 2026-11-28; screenshots deleted",
+  "files": [
+    {
+      "name": "corrigendum-R02/meta.json",
+      "sha256": "7ec26a6f1d83f6475dddbfc3c092ec6b32a344d9d2d041eb450456349a5bf368",
+      "size": 861
+    },
+    {
+      "name": "corrigendum-R02/page.html",
+      "sha256": "0921abbec802428cb871681374a170832d81586f27afaf7ce73d6f816e32b849",
+      "size": 28050
+    },
+    {
+      "name": "corrigendum-R02/text.txt",
+      "sha256": "8f37e5d1803e1c74b16534933f84d64f6e664da22c05f9acc0076e7891e5e84c",
+      "size": 11750
+    },
+    {
+      "name": "snapshot/meta.json",
+      "sha256": "efc112cd44aa005124c657a7555825f2e1438d27fd73847c64cdd98010c94394",
+      "size": 768
+    },
+    {
+      "name": "snapshot/page.html",
+      "sha256": "0ad572b5de003e65e2d719727339425a0eac275aeaf7faf3115463185f8baeca",
+      "size": 337945
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "0a020b150276afb7e759c5858e6a3abda947dc052c64c7ae66ce698ca3d53d22",
+      "size": 323856
+    },
+    {
+      "name": "status/page.html",
+      "sha256": "329e7fd709727bc4eb69d71c06a38cfe625e48bae51f9580433ba9077462f594",
+      "size": 1361568
+    },
+    {
+      "name": "status/text.txt",
+      "sha256": "c3b0cd0b013228a2b69407197e981e98560ca38153a3fec053c445696de801f1",
+      "size": 416542
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:53+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "legal_type": "Regulation (EU)",
+  "date": "2016-04-27",
+  "number": "2016/679",
+  "celex": "32016R0679",
+  "eli": "http://data.europa.eu/eli/reg/2016/679/oj",
+  "official_publication": "OJ L 119, 4.5.2016, p. 1–88",
+  "consolidated_version": "04/05/2016 (EUR-Lex current consolidated version; corrigenda R(01), R(02), R(03))",
+  "status_ua": "не є законом України; орієнтир"
+}

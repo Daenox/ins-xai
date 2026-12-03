@@ -1,0 +1,27 @@
+\DocumentMetadata{pdfstandard=a-2b, lang=uk-UA}
+% Фікстура scripts/tests/test_kdpu_style.py: справжній my_thesis/kdpu-master.sty (тест копіює його поруч).
+% Позначки MATHA…MATHB, ПІСЛЯЛІСТИНГ, ФОРМУЛА шукає тест у текстовому шарі PDF.
+% s5loop.tex генерує тест: таблиці, що починаються біля низу сторінки (D51, пункт 21; T1, S5).
+\documentclass[14pt,a4paper,oneside]{extreport}
+\usepackage[draftmode]{kdpu-master}
+\usepackage[hidelinks]{hyperref}
+\begin{document}
+\chapter{Перевірка оформлення}
+ФОРМУЛА перед номером:
+\begin{equation}
+  P(L_{t+1}) = P(L_t) + (1 - P(L_t))\,P(T). \label{eq:test}
+\end{equation}
+Посилання \eqref{eq:test}.
+
+MATHA $abcxyzABCXYZ0123\min\arg\max$ MATHB
+
+Абзац перед лістингом (лістинг~\ref{lst:demo}).
+
+\codefile{Лістинг фікстури}{lst:demo}{demo}
+
+ПІСЛЯЛІСТИНГ абзац після лістингу має починатися з відступу 1,25 см, як і всі абзаци роботи; цей рядок досить довгий, щоб перенестися.
+
+Другий абзац після лістингу.
+
+\input{s5loop}
+\end{document}

@@ -1,0 +1,51 @@
+{
+  "key": "hattie2007",
+  "type": "article",
+  "title": "The Power of Feedback",
+  "authors": [
+    {
+      "family": "Hattie",
+      "given": "John"
+    },
+    {
+      "family": "Timperley",
+      "given": "Helen"
+    }
+  ],
+  "year": 2007,
+  "container": "Review of Educational Research",
+  "volume": "77",
+  "issue": "1",
+  "pages": "81-112",
+  "publisher": "American Educational Research Association (AERA)",
+  "doi": "10.3102/003465430298487",
+  "url": "https://doi.org/10.3102/003465430298487",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "pedagogy",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; PDF (VoR) from conselhopedagogico.tecnico.ulisboa.pt (university site copy, not publisher OA; repository records Auckland 2292/15441 and Melbourne 11343/30813 hold no PDF); title confirmed on first page",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "256e6aae024c8349e451ff907e3ad1a58e5edaf004a7d10be2245de309fc4fab",
+      "size": 2379599
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:55+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

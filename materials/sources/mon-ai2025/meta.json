@@ -1,0 +1,87 @@
+{
+  "key": "mon-ai2025",
+  "type": "legal",
+  "title": "Інструктивно-методичні рекомендації щодо запровадження та використання технологій штучного інтелекту в закладах загальної середньої освіти",
+  "authors": [],
+  "year": 2025,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://lib.iitta.gov.ua/id/eprint/742889/",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "norm-ua",
+  "accessed": "2026-11-29",
+  "how_obtained": "letter PDF https://osvita.od.gov.ua/wp-content/uploads/2025/10/lyst_departamenty_rekomendacziyi_shi_zzso.pdf (letter/, pw_fetch 2026-11-29; number/date from the e-signature stamp «МОН № 1/20386-25 від 29.09.2025», page-001.png); annex PDF https://lib.iitta.gov.ua/id/eprint/742889/3/рекомендації ШІ у ЗЗСО.pdf (annex/, 62 pp., pw_fetch 2026-11-29; text.md = PyMuPDF text layer); repository record (naes-record/).",
+  "files": [
+    {
+      "name": "annex/file.pdf",
+      "sha256": "dda1f9224ccc043be02369b190a8ecc8dd6f473c12ce7ea1334f1b65c05395eb",
+      "size": 1052437
+    },
+    {
+      "name": "annex/meta.json",
+      "sha256": "fe9138e38cf7aefad1804a7d4119dc544749b0923b3523f76efee0d9a7fb4360",
+      "size": 753
+    },
+    {
+      "name": "annex/text.md",
+      "sha256": "e796a9967649089d4c4cbd028c02988b81dfa84728bf5f64b4b680e55d29f167",
+      "size": 150741
+    },
+    {
+      "name": "letter/file.pdf",
+      "sha256": "03671f62040818b4ebf7259a0e0e80e02a5e3dee524f08aec2a32cdfd44a4e20",
+      "size": 246519
+    },
+    {
+      "name": "letter/meta.json",
+      "sha256": "e2600ea948bb1ee29a407b917f7afe5d47a3cdd449ac927bfa91e2296ef47751",
+      "size": 604
+    },
+    {
+      "name": "letter/page-001.png",
+      "sha256": "b0c71194025ad25e14dba66c3caeb60238fb7b8eda5b782a50e44737da3ab2d4",
+      "size": 420611
+    },
+    {
+      "name": "letter/text.md",
+      "sha256": "ca70d3c4f8e356faeb6d77def58537c116867e466679c6c29ef95e03211688b2",
+      "size": 2406
+    },
+    {
+      "name": "naes-record/meta.json",
+      "sha256": "6cd5f09b7e42deefa69b33bde793fddcf46feb90b0db56410cc63ad7df0d34d6",
+      "size": 932
+    },
+    {
+      "name": "naes-record/page.html",
+      "sha256": "894067a8d9d23706d94007654d95f40f0a79ae2ee71eab60e2e512d1f41139db",
+      "size": 45863
+    },
+    {
+      "name": "naes-record/text.txt",
+      "sha256": "77beeb831c9e3c7b959a79cfda958da485244616f4d3ca90eceff55a3540bf49",
+      "size": 3819
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:22+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "legal_type": "додаток до листа Міністерства освіти і науки України від 29.09.2025 № 1/20386-25 (МОН, Мінцифри)",
+  "date": "2025-09-29",
+  "number": "1/20386-25",
+  "status_ua": "рекомендаційний: інструктивно-методичні рекомендації МОН і Мінцифри (лист: «Просимо поширити … для використання в освітньому процесі»)",
+  "mirror": "letter: osvita.od.gov.ua (Департамент освіти і науки Одеської ОВА); annex: Digital Library NAES of Ukraine eprint 742889 (file 3). Не звірено з оригіналом на mon.gov.ua (Cloudflare); версію додатка (затверджена 2025 р. чи проєкт 2024 р.) не підтверджено."
+}

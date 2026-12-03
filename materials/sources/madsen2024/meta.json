@@ -1,0 +1,55 @@
+{
+  "key": "madsen2024",
+  "type": "inproceedings",
+  "title": "Are self-explanations from Large Language Models faithful?",
+  "authors": [
+    {
+      "family": "Madsen",
+      "given": "Andreas"
+    },
+    {
+      "family": "Chandar",
+      "given": "Sarath"
+    },
+    {
+      "family": "Reddy",
+      "given": "Siva"
+    }
+  ],
+  "year": 2024,
+  "container": "Findings of the Association for Computational Linguistics ACL 2024",
+  "volume": "",
+  "issue": "",
+  "pages": "295-337",
+  "publisher": "Association for Computational Linguistics",
+  "doi": "10.18653/v1/2024.findings-acl.19",
+  "url": "https://doi.org/10.18653/v1/2024.findings-acl.19",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; oa-pdf https://aclanthology.org/2024.findings-acl.19.pdf (publishedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "b99717d6ea026b318c829e15d358d5819bd2d3fa0486a70ac6d0778b6ade3dbd",
+      "size": 413595
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:19+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'Findings of the Association for Computational Linguistics: ACL (Findings of ACL)' (venue/series name, not checked)"
+    ]
+  }
+}

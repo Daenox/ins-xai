@@ -1,0 +1,70 @@
+{
+  "key": "law4742",
+  "type": "legal",
+  "title": "Про академічну доброчесність",
+  "authors": [],
+  "year": 2025,
+  "container": "",
+  "volume": "",
+  "issue": "4742-IX",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://zakon.rada.gov.ua/laws/show/4742-20",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "norm-ua",
+  "accessed": "2026-11-29",
+  "how_obtained": "zakon.rada.gov.ua: print page /laws/show/4742-20/print (snapshot/) and card /laws/card/4742-20 (card/), playwright-headless (scripts/fetch/pw_fetch.py), accessed 2026-11-29; same text as common/law.txt",
+  "files": [
+    {
+      "name": "card/meta.json",
+      "sha256": "cde2ff2850a67469266d5b3899c85d97d99581e4d0e103430fe6fe3d76eb1eb2",
+      "size": 867
+    },
+    {
+      "name": "card/page.html",
+      "sha256": "199c984ae9ebcb44675d330cf55c5c76d0b590ea30d0d870d6f8d3b9e653a789",
+      "size": 55591
+    },
+    {
+      "name": "card/text.txt",
+      "sha256": "cce6e093cb190b78bdcc04d9db0124d271f84208876e673aba4aa1d567ae70ea",
+      "size": 6995
+    },
+    {
+      "name": "snapshot/meta.json",
+      "sha256": "2f556292e132216bd9f837e454b070e97a2da0121631bf82b79d75ba5c709904",
+      "size": 899
+    },
+    {
+      "name": "snapshot/page.html",
+      "sha256": "823cf725ff972a70a9250a9ee2944483a8e06e1f6b1b116a789de7092bc96d6c",
+      "size": 212990
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "b79d93d0a3c5489e65a44b466cba3c0f574cbb694ab8ef1d97ba77eed8f207eb",
+      "size": 170096
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:13+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "legal_type": "Закон України",
+  "date": "2025-12-18",
+  "number": "4742-IX",
+  "redaction_date": "2025-12-18",
+  "redaction_note": "поточна редакція — прийняття від 18.12.2025; картка показує майбутню «останню редакцію» від 01.01.2027 (підстава 4946-IX), ще не чинну",
+  "entry_into_force": "01.02.2026 (набрання чинності); 31.07.2026 (введення в дію) — картка",
+  "status_ua": "Чинний (обов’язковий закон України)",
+  "official_publication": "Відомості Верховної Ради (ВВР), 2026, № 13, ст.35"
+}

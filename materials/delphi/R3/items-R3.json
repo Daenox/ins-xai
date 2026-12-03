@@ -1,0 +1,359 @@
+{
+ "bank_version": "R3",
+ "master_seed": "a42a12a1af2cb013b3113ff851f9d037bef57409",
+ "proposals": [
+  {
+   "proposal_id": "P1",
+   "title": "Вимоги до системи",
+   "packet_file": "P1.md",
+   "track": "A",
+   "items": [
+    {
+     "item_id": "P1.N1",
+     "text": "Після першого завантаження середовище Python зберігається в браузері учня й на наступних уроках запускається без повторного завантаження з мережі.",
+     "origin": "initial",
+     "packet_refs": [
+      "P1-§1.5"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C7"
+     ],
+     "spec_ids": [
+      "software-spec SDD-0.1",
+      "lesson-methodology §1.9 A-M-1"
+     ],
+     "parent_id": null
+    },
+    {
+     "item_id": "P1.N2",
+     "text": "Вимоги до пояснень містять показники, які вимірюють за участю учнів і вчителів.",
+     "origin": "initial",
+     "packet_refs": [
+      "P1-§1.1"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C1",
+      "C2",
+      "C3",
+      "C5"
+     ],
+     "spec_ids": [
+      "RQ-01",
+      "xai-design §2",
+      "xai-design §1.2"
+     ],
+     "parent_id": null
+    }
+   ]
+  },
+  {
+   "proposal_id": "P2",
+   "title": "Критерії вибору навчального змісту та обрані теми",
+   "packet_file": "P2.md",
+   "track": "A",
+   "items": [
+    {
+     "item_id": "P2.6",
+     "text": "Вебзміст (HTML і CSS) оцінюють за тими самими критеріями й порогами, що й інші змістові лінії, без окремого критерію для вебдизайну.",
+     "origin": "initial",
+     "packet_refs": [
+      "P2-§1.9"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C9"
+     ],
+     "spec_ids": [
+      "RQ-13",
+      "topic-criteria §3.9",
+      "topic-criteria §7.1"
+     ],
+     "parent_id": null
+    },
+    {
+     "item_id": "P2.N1",
+     "text": "Бали тем за критеріями K1–K7 незалежно виставляють щонайменше два оцінювачі, а розбіжності обговорюють до остаточного вибору тем.",
+     "origin": "initial",
+     "packet_refs": [
+      "P2-§1.3"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C9"
+     ],
+     "spec_ids": [
+      "RQ-13",
+      "topic-criteria §3"
+     ],
+     "parent_id": null
+    }
+   ]
+  },
+  {
+   "proposal_id": "P3",
+   "title": "Модель пояснень E0–E5 і політика позначення",
+   "packet_file": "P3.md",
+   "track": "A",
+   "items": [
+    {
+     "item_id": "P3.4",
+     "text": "Учням 7 класу рівень опанування пояснюють через значення параметрів моделі, наприклад імовірність помилки через неуважність 0,10 і вгадування 0,20.",
+     "origin": "initial",
+     "packet_refs": [
+      "P3-§1.1"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C5"
+     ],
+     "spec_ids": [
+      "RQ-03",
+      "xai-design §9.2"
+     ],
+     "parent_id": null
+    },
+    {
+     "item_id": "P3.N1",
+     "text": "До використання на уроках тексти пояснень для учня перевіряють на зрозумілість з учнями 7–9 класів.",
+     "origin": "initial",
+     "packet_refs": [
+      "P3-§1.4"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C5"
+     ],
+     "spec_ids": [
+      "RQ-03",
+      "xai-design §9.2",
+      "A-TXT-1"
+     ],
+     "parent_id": null
+    },
+    {
+     "item_id": "P3.N2",
+     "text": "Межі довжини речень у поясненнях для учня різні для 7 класу й для 8–9 класів.",
+     "origin": "initial",
+     "packet_refs": [
+      "P3-§1.4"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C5"
+     ],
+     "spec_ids": [
+      "RQ-03",
+      "xai-design §9.2 P-2"
+     ],
+     "parent_id": null
+    }
+   ]
+  },
+  {
+   "proposal_id": "P4",
+   "title": "Модель учня (BKT) і правила вибору завдання",
+   "packet_file": "P4.md",
+   "track": "A",
+   "items": [
+    {
+     "item_id": "P4.6v2",
+     "text": "Учень може відкрити будь-яке завдання курсу, а не лише рекомендоване системою.",
+     "origin": "initial",
+     "packet_refs": [
+      "P4-§1.6"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C2"
+     ],
+     "spec_ids": [
+      "xai-design §5.2 notes",
+      "xai-design §5.7"
+     ],
+     "parent_id": "P4.6"
+    },
+    {
+     "item_id": "P4.N1",
+     "text": "Перед використанням у школі перевіряють, як змінюються рівні й рекомендації за інших допустимих значень параметрів моделі учня.",
+     "origin": "initial",
+     "packet_refs": [
+      "P4-§1.2"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C1"
+     ],
+     "spec_ids": [
+      "A-BKT-1",
+      "A-BKT-2",
+      "A-BKT-3",
+      "A-BKT-4",
+      "xai-design §4.3"
+     ],
+     "parent_id": null
+    }
+   ]
+  },
+  {
+   "proposal_id": "P5",
+   "title": "Запобіжники ШІ-тьютора та тьютор на правилах",
+   "packet_file": "P5.md",
+   "track": "A",
+   "items": [
+    {
+     "item_id": "P5.2",
+     "text": "Напис «Згенеровано ШІ, може бути неточним» прибирають з відповіді тьютора, коли самооцінка впевненості мовної моделі перевищує 90 %.",
+     "origin": "initial",
+     "packet_refs": [
+      "P5-§1.3"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C4"
+     ],
+     "spec_ids": [
+      "RQ-07",
+      "xai-design §7.8"
+     ],
+     "parent_id": null
+    },
+    {
+     "item_id": "P5.7v2",
+     "text": "Коли мовна модель недоступна або її відповідь відхилено, у чаті відповідає тьютор на правилах із написом «Підказка системи (без ШІ)».",
+     "origin": "initial",
+     "packet_refs": [
+      "P5-§1.9"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C8"
+     ],
+     "spec_ids": [
+      "RQ-09",
+      "xai-design §7.10"
+     ],
+     "parent_id": "P5.7"
+    },
+    {
+     "item_id": "P5.N1",
+     "text": "Учитель може вимкнути ШІ-тьютора для свого класу на час уроку або окремого етапу.",
+     "origin": "initial",
+     "packet_refs": [
+      "P5-§1.1"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C6"
+     ],
+     "spec_ids": [
+      "xai-design §7.1",
+      "lesson-methodology §3.5"
+     ],
+     "parent_id": null
+    }
+   ]
+  },
+  {
+   "proposal_id": "P6",
+   "title": "Методика використання системи на уроках",
+   "packet_file": "P6.md",
+   "track": "A",
+   "items": [
+    {
+     "item_id": "P6.3v2",
+     "text": "На уроках із прийомом «передбачити вердикт перевірки» учень перед відкриттям пояснення фіксує прогноз вердикту або типу помилки; у 7 класі – усно або вибором із варіантів.",
+     "origin": "initial",
+     "packet_refs": [
+      "P6-§1.4"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C10"
+     ],
+     "spec_ids": [
+      "lesson-methodology §6 M-4",
+      "lesson-methodology §3.3"
+     ],
+     "parent_id": "P6.3"
+    },
+    {
+     "item_id": "P6.4",
+     "text": "На уроках учні вчаться розрізняти пояснення, складені правилами системи, і позначені відповіді ШІ-тьютора за написами та способом перевірки.",
+     "origin": "initial",
+     "packet_refs": [
+      "P6-§1.5"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C10"
+     ],
+     "spec_ids": [
+      "lesson-methodology §6 M-6",
+      "lesson-methodology §1.4"
+     ],
+     "parent_id": null
+    }
+   ]
+  },
+  {
+   "proposal_id": "P7",
+   "title": "Приватність, етика, прозорість і людський нагляд",
+   "packet_file": "P7.md",
+   "track": "A",
+   "items": [
+    {
+     "item_id": "P7.5",
+     "text": "До кожного запиту мовній моделі сервер додає повне ім’я учня та назву його класу.",
+     "origin": "initial",
+     "packet_refs": [
+      "P7-§1.3"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C7"
+     ],
+     "spec_ids": [
+      "RQ-12",
+      "xai-design §7.2"
+     ],
+     "parent_id": null
+    },
+    {
+     "item_id": "P7.N1",
+     "text": "Батьки учня отримують від закладу окреме коротке повідомлення про використання ШІ в системі з посиланням на сторінку «Як працює ШІ».",
+     "origin": "initial",
+     "packet_refs": [
+      "P7-§1.2"
+     ],
+     "images": [],
+     "change_note": null,
+     "claims": [
+      "C6"
+     ],
+     "spec_ids": [
+      "RQ-10",
+      "xai-design §8.4"
+     ],
+     "parent_id": null
+    }
+   ]
+  }
+ ]
+}

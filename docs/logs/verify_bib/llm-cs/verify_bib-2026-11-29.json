@@ -1,0 +1,87 @@
+{
+  "date": "2026-11-29",
+  "verified": [
+    "greshake2023",
+    "kasneci2023",
+    "liffiton2023",
+    "prather2023",
+    "prather2024"
+  ],
+  "failed": [],
+  "results": {
+    "greshake2023": {
+      "checked_at": "2026-11-29T16:01:48+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Workshop on Artificial Intelligence and Security (AISec)' (venue/series name, not checked)"
+      ]
+    },
+    "kasneci2023": {
+      "checked_at": "2026-11-29T16:01:49+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "liffiton2023": {
+      "checked_at": "2026-11-29T16:01:50+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'Koli Calling International Conference on Computing Education Research' (venue/series name, not checked)"
+      ]
+    },
+    "prather2023": {
+      "checked_at": "2026-11-29T16:01:52+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE)' (venue/series name, not checked)"
+      ]
+    },
+    "prather2024": {
+      "checked_at": "2026-11-29T16:01:53+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Conference on International Computing Education Research (ICER)' (venue/series name, not checked)"
+      ]
+    }
+  }
+}

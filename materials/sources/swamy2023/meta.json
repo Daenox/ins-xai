@@ -1,0 +1,59 @@
+{
+  "key": "swamy2023",
+  "type": "inproceedings",
+  "title": "Trusting the Explainers: Teacher Validation of Explainable Artificial Intelligence for Course Design",
+  "authors": [
+    {
+      "family": "Swamy",
+      "given": "Vinitra"
+    },
+    {
+      "family": "Du",
+      "given": "Sijia"
+    },
+    {
+      "family": "Marras",
+      "given": "Mirko"
+    },
+    {
+      "family": "Kaser",
+      "given": "Tanja"
+    }
+  ],
+  "year": 2023,
+  "container": "LAK23: 13th International Learning Analytics and Knowledge Conference",
+  "volume": "",
+  "issue": "",
+  "pages": "345-356",
+  "publisher": "ACM",
+  "doi": "10.1145/3576050.3576147",
+  "url": "https://doi.org/10.1145/3576050.3576147",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xaied",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; oa-pdf https://arxiv.org/pdf/2212.08955 (submittedVersion, title confirmed on first pages); VERSION CHECK (lit-xaied 2026-11-28): arXiv 2212.08955v4 (2023-03-06), arXiv comment 'Accepted as a full paper (Best Paper nominee) at LAK 2023' -> treated as AAM (section locators)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "12d4b75d2f271c14622e9c71451dea4240d04671163f22cbcb2a5c194ee31fc7",
+      "size": 3325680
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:42+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'International Conference on Learning Analytics and Knowledge (LAK)' (venue/series name, not checked)"
+    ]
+  }
+}

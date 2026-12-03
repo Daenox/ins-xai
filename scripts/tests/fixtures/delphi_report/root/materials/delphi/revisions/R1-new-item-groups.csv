@@ -1,0 +1,4 @@
+group_id,new_ids,proposal,distinct_panelists,decision,resulting_item_id,reason
+G-P1-01,NEW-R1-P1-01,P1,1,not_candidate_single,,
+G-P1-02,NEW-R1-P1-02;NEW-R1-P1-03,P1,2,not_selected_cap,,ліміт 2 нових тверджень на пропозицію
+G-P2-01,NEW-R1-P2-01;NEW-R1-P2-02,P2,2,included,P2.N1,

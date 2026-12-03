@@ -1,0 +1,59 @@
+{
+  "key": "conati2021",
+  "type": "article",
+  "title": "Toward personalized XAI: A case study in intelligent tutoring systems",
+  "authors": [
+    {
+      "family": "Conati",
+      "given": "Cristina"
+    },
+    {
+      "family": "Barral",
+      "given": "Oswald"
+    },
+    {
+      "family": "Putnam",
+      "given": "Vanessa"
+    },
+    {
+      "family": "Rieger",
+      "given": "Lea"
+    }
+  ],
+  "year": 2021,
+  "container": "Artificial Intelligence",
+  "volume": "298",
+  "issue": "",
+  "pages": "",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.artint.2021.103503",
+  "url": "https://doi.org/10.1016/j.artint.2021.103503",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xaied",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; oa-pdf https://arxiv.org/pdf/1912.04464 (submittedVersion, title confirmed on first pages); VERSION CHECK (lit-xaied 2026-11-28): arXiv 1912.04464v4 page 1 says 'Preprint submitted to the JAI' -> SUBMITTED version; VoR (ScienceDirect) blocked; G-2 not passed",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "60517beb86389ad1778e524cbcdc6202f94f93be22639d1c0515a160f7a3a9e7",
+      "size": 5656439
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:44+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "article_number": "103503"
+}

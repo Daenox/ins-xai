@@ -1,0 +1,47 @@
+{
+  "key": "bertolotti2025",
+  "type": "online",
+  "title": "An LLM-based Delphi Study to Predict GenAI Evolution",
+  "authors": [
+    {
+      "family": "Bertolotti",
+      "given": "Francesco"
+    },
+    {
+      "family": "Mari",
+      "given": "Luca"
+    }
+  ],
+  "year": 2025,
+  "container": "arXiv",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "arXiv",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2502.21092",
+  "arxiv": "2502.21092",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "arxiv-api; oa-pdf https://arxiv.org/pdf/2502.21092 (arXiv, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "f94e33341b1296b6eec4286ac9c585f7fae2704126f34283ef56a663e181c5ae",
+      "size": 239939
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:38+00:00",
+    "source": "arxiv",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

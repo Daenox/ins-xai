@@ -1,0 +1,24 @@
+# okoli2004
+
+Okoli, Pawlowski (2004). The Delphi method as a research tool: an example, design considerations and applications. Information & Management 42(1):15–29.
+
+Джерело: crossref-api; повний текст — постпринт з Concordia Spectrum (https://spectrum.library.concordia.ca/976864/1/OkoliPawlowski2004DelphiPostprint.pdf; acceptedVersion). Перевірено: verify_bib 2026-11-26 (Crossref + OpenAlex, усі поля збігаються).
+Прочитано: повний текст постпринту (20 с. PDF); версія: AAM (https://spectrum.library.concordia.ca/976864/1/OkoliPawlowski2004DelphiPostprint.pdf). Пагінацію VoR (с. 15–29) постпринт не відтворює (власна нумерація 1–20), тому локатори — розділи і таблиці.
+Обмеження: методична стаття для досліджень інформаційних систем; приклад (e-commerce в Африці на південь від Сахари) — це ЗАПЛАНОВАНИЙ дизайн дослідження (у майбутньому часі), а не проведене дослідження з результатами; рекомендації (10–18 експертів, W ≥ 0,7) стосуються ранжувального («ranking-type») Делфі з людьми-експертами; пороги W запозичено в Schmidt (1997).
+Кластер: delphi.
+
+| ID | Твердження (як у роботі, українською) | Сторінка | Цитата (дослівно, мовою джерела, ≤ 30 слів) |
+|---|---|---|---|
+| 1 | Метод Делфі виник у серії досліджень корпорації RAND у 1950-х роках з метою отримати найнадійніший консенсус групи експертів. | розд. 2 | "The objective was to develop a technique to obtain the most reliable consensus of a group of experts [8]." |
+| 2 | Визначальні риси (за Linstone & Turoff, у цитаті авторів): зворотний зв'язок щодо внесків учасників, оцінка групового судження, можливість переглянути думку, певна анонімність. | розд. 2 | "some feedback of individual contributions of information and knowledge; some assessment of the group judgment or view; some opportunity for individuals to revise views; and some degree of anonymity" |
+| 3 | Перевага методу — уникнення прямого протистояння експертів; анкети чергуються з керованим зворотним зв'язком. | розд. 2 | "typically use a series of questionnaires interspersed with controlled opinion feedback [33]. A key advantage of the approach is that it avoids direct confrontation of the experts." |
+| 4 | Процедура: анкета, відбір експертів, повторні опитування з груповим зворотним зв'язком, доки не досягнуто задовільного консенсусу; учасники анонімні один для одного. | табл. 2 | "The researchers reiterate this process until the respondents reach a satisfactory degree of consensus. The respondents are kept anonymous to each other (though not to the researcher)" |
+| 5 | Розмір Делфі-панелі визначається не статистичною потужністю, а груповою динамікою; література рекомендує 10–18 експертів. | табл. 2 | "The Delphi group size does not depend on statistical power, but rather on group dynamics for arriving at consensus among experts. Thus, the literature recommends 10 to 18 experts" |
+| 6 | Надійність тест–ретест для Делфі нерелевантна, бо очікується перегляд відповідей; натомість важливе попереднє тестування (пілотування) анкет. | табл. 2 | "Pretesting is also an important reliability assurance for the Delphi method. However, test-retest reliability is not relevant, since researchers expect respondents to revise their responses." |
+| 7 | Делфі дає змогу додатково перевірити конструктну валідність, попросивши експертів підтвердити інтерпретацію і категоризацію дослідника. | табл. 2 | "the Delphi method can employ further construct validation by asking experts to validate the researcher’s interpretation and categorization of the variables." |
+| 8 | Узгодженість ранжувань у ранжувальному Делфі оцінюють коефіцієнтом конкордації Кендалла W (0 — немає консенсусу, 1 — повний). | розд. 3.2.3.3 | "Kendall’s W coefficient of concordance is widely recognized as the best. The value of W ranges from 0 to 1, with 0 indicating no consensus, and 1 indicating perfect consensus" |
+| 9 | За таблицею Schmidt, W = 0,7 означає сильну згоду; W ≥ 0,7 у прикладі — критерій завершення ранжування. | розд. 3.2.3.3 | "Schmidt provided a table for interpreting different values of W, with 0.7 indicating strong agreement." |
+| 10 | Критерії зупинки ітерацій у прикладі: W ≥ 0,7; досягнуто третьої ітерації; середні ранги двох послідовних раундів статистично не відрізняються (за Schmidt). | розд. 3.2.3.3 | "we will stop iterating if the mean rankings for two successive rounds is not significantly different." |
+| 11 | Перед ранжуванням учасникам надають середній ранг, їхній попередній ранг, поточний рівень консенсусу за W і узагальнення коментарів інших. | розд. 3.2.3.3 | "(3) an indication of the current level of consensus, based on the value of W (for example, “weak agreement”); and (4) a paragraph summarizing the other panelists’ comments" |
+
+Відповідь на «confirm while reading»: збережений PDF — AAM (постпринт Concordia), VoR не прочитано; у роботі використовувати локатори розділів і таблиць (розд. 2, табл. 2, розд. 3.2.3.3), а не сторінки 15–29.

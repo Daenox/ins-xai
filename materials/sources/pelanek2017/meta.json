@@ -1,0 +1,47 @@
+{
+  "key": "pelanek2017",
+  "type": "article",
+  "title": "Bayesian knowledge tracing, logistic models, and beyond: an overview of learner modeling techniques",
+  "authors": [
+    {
+      "family": "Pelánek",
+      "given": "Radek"
+    }
+  ],
+  "year": 2017,
+  "container": "User Modeling and User-Adapted Interaction",
+  "volume": "27",
+  "issue": "3-5",
+  "pages": "313-350",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/s11257-017-9193-2",
+  "url": "https://doi.org/10.1007/s11257-017-9193-2",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "its-sm",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; local file pelanek.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "00d138cbbebac2fa79a09ff2fb33594e478f8d29b3a258403160be689eb145ca",
+      "size": 699060
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:30+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

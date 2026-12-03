@@ -1,0 +1,30 @@
+# gdpr2016
+
+Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data … (General Data Protection Regulation). OJ L 119, 4.5.2016, p. 1–88. ELI: http://data.europa.eu/eli/reg/2016/679/oj.
+
+Джерело: EUR-Lex, офіційний текст OJ (HTML, `snapshot/text.txt`), сторінка статусу (`status/text.txt`), виправлення R(02) (`corrigendum-R02/text.txt`, OJ L 127, 23.5.2018), pw_fetch.py, звернення 2026-11-28. Перевірено: verify_bib OK (local-files), 2026-11-29 (`docs/logs/verify_bib/reg-intl/`).
+Прочитано: ст. 5, 8, 12, 13, 22, 25 і рецитали 38, 58, 71 повністю; версія: офіційний текст OJ (ред. від 04.05.2016). EUR-Lex (status): «Current consolidated version: 04/05/2016»; змінено лише виправленнями (corrigenda) R(01) (DE, ET, IT, HU), R(02) (без обмеження мов), R(03) (ES, CS, DE, EL, GA, HR, IT, LT, HU, NL, PL, PT, SK, FI, SV); на сторінці статусу також «Amendment proposed by 52025PC0501» (пропозиція, не чинна зміна). Виправлення R(02) змінює рец. 71 лише в шостому реченні (після «Such measure should not concern a child.») та ст. 37, 41–43 та ін.; **жодне з цитованих нижче положень не змінено** (звірено 2026-11-29).
+**Статус в Україні: не є законом України; орієнтир.** Чинний закон України — `zakon2297`.
+Обмеження: HTML-версія OJ без друкованих сторінок; локатори — статті, пункти, рецитали. Вікова межа ст. 8 стосується «information society services directly to a child» і згоди як правової підстави; в Україні не діє — не переносити на український контекст.
+Кластер: reg-intl.
+
+| ID | Твердження (як у роботі, українською) | Сторінка | Цитата (дослівно, мовою джерела, ≤ 30 слів) |
+|---|---|---|---|
+| 1 | Персональні дані мають бути адекватними, доречними й обмеженими тим, що необхідно для мети (мінімізація даних). | ст. 5(1)(c) | "adequate, relevant and limited to what is necessary in relation to the purposes for which they are processed (‘data minimisation’);" |
+| 2 | Дані обробляються законно, справедливо і прозоро щодо суб’єкта даних. | ст. 5(1)(a) | "processed lawfully, fairly and in a transparent manner in relation to the data subject (‘lawfulness, fairness and transparency’);" |
+| 3 | Дані збирають для визначених, явних і законних цілей (обмеження мети). | ст. 5(1)(b) | "collected for specified, explicit and legitimate purposes and not further processed in a manner that is incompatible with those purposes;" |
+| 4 | Для онлайн-послуг, що пропонуються дитині безпосередньо, згода дитини до 16 років потребує згоди батьків; держави можуть знизити межу, але не нижче 13 років. | ст. 8(1) | "Where the child is below the age of 16 years, such processing shall be lawful only if … consent is given or authorised by the holder of parental responsibility" |
+| 5 | Держави-члени можуть законом установити нижчий вік, але не нижче 13 років. | ст. 8(1), абз. 2 | "Member States may provide by law for a lower age for those purposes provided that such lower age is not below 13 years." |
+| 6 | Інформацію для суб’єкта даних подають стисло, прозоро, зрозуміло і простою мовою, особливо коли вона адресована дитині. | ст. 12(1) | "in a concise, transparent, intelligible and easily accessible form, using clear and plain language, in particular for any information addressed specifically to a child." |
+| 7 | Щодо автоматизованого ухвалення рішень суб’єкта інформують про логіку, значення і наслідки такої обробки. | ст. 13(2)(f) | "meaningful information about the logic involved, as well as the significance and the envisaged consequences of such processing for the data subject." |
+| 8 | Суб’єкт даних має право не підлягати рішенню, що ґрунтується виключно на автоматизованій обробці і має правові або подібні суттєві наслідки. | ст. 22(1) | "The data subject shall have the right not to be subject to a decision based solely on automated processing, including profiling, which produces legal effects concerning him or her" |
+| 9 | У дозволених випадках контролер забезпечує щонайменше право на втручання людини, висловлення своєї позиції та оскарження рішення. | ст. 22(3) | "at least the right to obtain human intervention on the part of the controller, to express his or her point of view and to contest the decision." |
+| 10 | Рецитал 71 серед гарантій називає право отримати пояснення рішення, ухваленого після такої оцінки; такий захід не має стосуватися дитини. | рец. 71 | "to obtain an explanation of the decision reached after such assessment and to challenge the decision. Such measure should not concern a child." |
+| 11 | Контролер упроваджує технічні й організаційні заходи для захисту даних за задумом і за замовчуванням, зокрема мінімізацію даних. | ст. 25(1) | "implement appropriate technical and organisational measures, such as pseudonymisation, which are designed to implement data-protection principles, such as data minimisation, in an effective manner" |
+| 12 | За замовчуванням обробляються лише ті дані, що потрібні для кожної конкретної мети. | ст. 25(2) | "ensuring that, by default, only personal data which are necessary for each specific purpose of the processing are processed." |
+| 13 | Діти потребують особливого захисту персональних даних, бо менше усвідомлюють ризики, зокрема при створенні профілів. | рец. 38 | "Children merit specific protection with regard to their personal data, as they may be less aware of the risks, consequences and safeguards concerned" |
+| 14 | Інформація для дитини має бути такою простою мовою, щоб дитина легко її зрозуміла. | рец. 58 | "any information and communication, where processing is addressed to a child, should be in such a clear and plain language that the child can easily understand." |
+
+**Confirm while reading (§ 5.3):**
+- Art. 5(1)(c): **confirmed** (row 1). Art. 8: **confirmed** (rows 4–5). Art. 12–14: Art. 12(1) and 13(2)(f) **confirmed** (rows 6–7); Art. 14(2)(g) has the same wording as 13(2)(f) (text l. 1829), not separately noted. Art. 22 with recital 71: **confirmed** (rows 8–10). Art. 25: **confirmed** (rows 11–12).
+- Current redaction: consolidated version 04/05/2016 + corrigenda; quoted provisions unaffected by R(02).

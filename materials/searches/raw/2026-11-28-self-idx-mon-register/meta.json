@@ -1,0 +1,22 @@
+{
+  "url": "https://mon.gov.ua/osvita/vishcha-osvita/naukova-ta-naukovo-tekhnichna-diyalnist/atestaciya-naukovih-kadriv/naukovi-fahovi-vidannya",
+  "final_url": "https://mon.gov.ua/osvita/vishcha-osvita/naukova-ta-naukovo-tekhnichna-diyalnist/atestaciya-naukovih-kadriv/naukovi-fahovi-vidannya",
+  "title": "Трохи зачекайте…",
+  "accessed": "2026-11-28",
+  "how_obtained": "playwright-headless",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "page.html": {
+      "sha256": "681fc7fafa7d369fb355140d52d7641ecd500cb33283295bfc6150b813d30653",
+      "bytes": 46761
+    },
+    "screenshot.png": {
+      "sha256": "870e32fb089b574f0ae4b7c8e77d24b54e06478e0e76e11177f5fa76c9e0cd6e",
+      "bytes": 44935
+    },
+    "text.txt": {
+      "sha256": "1f71a57543514cde392248dcaeaf74e906daae4b4d7eaf0d605e963398eb9570",
+      "bytes": 1339
+    }
+  }
+}

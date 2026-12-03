@@ -1,0 +1,17 @@
+Ідентифікатор учасника: P02. Раунд: 2.
+
+Картка ролі:
+Ви — учитель інформатики сільського закладу загальної середньої освіти; крім інформатики, викладаєте ще один предмет. Класи невеликі, від 8 до 15 учнів. Частина комп’ютерів у класі застаріла, інтернет повільний і нестабільний, трапляються перебої з електроживленням, тому частину уроків доводиться проводити в змішаному або дистанційному форматі. Багато учнів удома користуються лише смартфонами. Ви добираєте інструменти, які працюють за слабкого зв’язку й на старому обладнанні, і плануєте уроки з урахуванням можливих технічних збоїв. Оцінюючи нові рішення, ви зважаєте на їхні технічні вимоги, на те, чи можна провести урок, якщо частина функцій недоступна, і на те, скільки часу вчитель витратить на підготовку.
+
+Файли (використовуйте лише їх):
+- інструкція: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R2/packet/00-instructions.md
+- пакет матеріалів: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R2/packet/ (файли перелічено в інструкції та в інструменті)
+- ваш персональний інструмент, частина 1 з 5: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R2/instruments/P02.part1.json
+- ваш персональний інструмент, частина 2 з 5: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R2/instruments/P02.part2.json
+- ваш персональний інструмент, частина 3 з 5: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R2/instruments/P02.part3.json
+- ваш персональний інструмент, частина 4 з 5: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R2/instruments/P02.part4.json
+- ваш персональний інструмент, частина 5 з 5: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R2/instruments/P02.part5.json
+- файл відповіді (створіть один раз): C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R2/responses/P02.json
+- файл стану (створіть): C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/R2-P02.md
+
+Спочатку запишіть у файл стану рядок «started», потім виконуйте інструкцію.

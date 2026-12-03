@@ -1,0 +1,64 @@
+{
+  "key": "lipton2018",
+  "type": "article",
+  "title": "The Mythos of Model Interpretability",
+  "authors": [
+    {
+      "family": "Lipton",
+      "given": "Zachary C."
+    }
+  ],
+  "year": 2018,
+  "container": "Queue",
+  "volume": "16",
+  "issue": "3",
+  "pages": "31-57",
+  "publisher": "Association for Computing Machinery (ACM)",
+  "doi": "10.1145/3236386.3241340",
+  "url": "https://doi.org/10.1145/3236386.3241340",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; oa-pdf https://arxiv.org/pdf/1606.03490 (submittedVersion, title confirmed on first pages); VoR HTML https://queue.acm.org/doi/10.1145/3236386.3241340 (pw_fetch 2026-11-27) in vor-html/; file.pdf = arXiv 1606.03490v3 (ICML WHI 2016 workshop version, not cited)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "0f20f650ff7357e3ea4a1875048b39a28bbd7110e5f569f15ba8a161cd9d9437",
+      "size": 367847
+    },
+    {
+      "name": "vor-html/page.html",
+      "sha256": "0ffe637c893799e8540d0e83c6a17248a8323a35451a67702f1ed9f808f32dc2",
+      "size": 993997
+    },
+    {
+      "name": "vor-html/text.txt",
+      "sha256": "81c7bb54ec3ae52144ae283dfd9a0b2dfcb5f05a92665fef7febf233c2b882d8",
+      "size": 49840
+    },
+    {
+      "name": "vor-html/meta.json",
+      "sha256": "9db97d7f301d7e51e9e427c7874eaad8897e86a3574c34eb8e57414313d4a4f9",
+      "size": 918
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:17+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "title matches crossref without its subtitle; crossref full title: 'The Mythos of Model Interpretability: In machine learning, the concept of interpretability is both important and slippery.'"
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "key": "python2026",
+  "type": "online",
+  "title": "ast — Abstract syntax trees (Python 3.14 Standard Library documentation)",
+  "authors": [
+    {
+      "family": "Python Software Foundation",
+      "given": ""
+    }
+  ],
+  "year": 2026,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://docs.python.org/3.14/library/ast.html",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "software",
+  "accessed": "2026-11-28",
+  "how_obtained": "manual URL record; landing-page snapshot of https://docs.python.org/3.14/library/ast.html (playwright-headless; page.html and text.txt saved, the screenshot step timed out on the long page)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "37de1fc4d483cde7003a14357a21f7d4d77f4d50adc7c2c92269920ec9698486",
+      "size": 377546
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "e9669c292be7f55c9501de3b28962fb6b31cd67559a2677f97026d69638546ff",
+      "size": 86301
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:33+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

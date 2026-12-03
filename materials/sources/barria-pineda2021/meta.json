@@ -1,0 +1,83 @@
+{
+  "key": "barria-pineda2021",
+  "type": "incollection",
+  "title": "Explainable Recommendations in a Personalized Programming Practice System",
+  "authors": [
+    {
+      "family": "Barria-Pineda",
+      "given": "Jordan"
+    },
+    {
+      "family": "Akhuseyinoglu",
+      "given": "Kamil"
+    },
+    {
+      "family": "Želem-Ćelap",
+      "given": "Stefan"
+    },
+    {
+      "family": "Brusilovsky",
+      "given": "Peter"
+    },
+    {
+      "family": "Milicevic",
+      "given": "Aleksandra Klasnja"
+    },
+    {
+      "family": "Ivanovic",
+      "given": "Mirjana"
+    }
+  ],
+  "year": 2021,
+  "container": "Artificial Intelligence in Education",
+  "volume": "",
+  "issue": "",
+  "pages": "64-76",
+  "publisher": "Springer International Publishing",
+  "doi": "10.1007/978-3-030-78292-4_6",
+  "url": "https://doi.org/10.1007/978-3-030-78292-4_6",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xaied",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; no OA PDF found (closed); landing page re-fetched 2026-11-28 with scripts/fetch/pw_fetch.py --wait-selector #Abs1-content (abstract visible; first snapshot was a cookie banner)",
+  "files": [
+    {
+      "name": "snapshot/fetch_meta.json",
+      "sha256": "8fbabdb544e752b9f7144a3dc4a143eb8bf9f008545fbb24fb369cc634bffcee",
+      "size": 901
+    },
+    {
+      "name": "snapshot/page.html",
+      "sha256": "f614d5ed637b48b1ad2cd1ccedc47576faecb6d9c21bfd078588985fd083f533",
+      "size": 389305
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "84fd386ad7a43fccc5bd9d6c03dfa2670184badd63d2fa48b10d5ce74500792d",
+      "size": 1181890
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "910df4234fd0dcd282afd38a9aadafc14ae8da913d0bb1cf0b4a10e82ee46ae1",
+      "size": 11557
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:34+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'Lecture notes in computer science' (venue/series name, not checked)"
+    ]
+  },
+  "series": "Lecture Notes in Computer Science"
+}

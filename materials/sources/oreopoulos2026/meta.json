@@ -1,0 +1,56 @@
+{
+  "key": "oreopoulos2026",
+  "type": "report",
+  "title": "One Click Away: AI Tutoring with Khanmigo in a Two-Year School Experiment",
+  "authors": [
+    {
+      "family": "Oreopoulos",
+      "given": "Philip"
+    },
+    {
+      "family": "Low",
+      "given": "Nina"
+    }
+  ],
+  "year": 2026,
+  "container": "",
+  "volume": "",
+  "issue": "26-1551",
+  "pages": "",
+  "publisher": "Annenberg Institute at Brown University",
+  "doi": "10.26300/kner-hv33",
+  "url": "https://doi.org/10.26300/kner-hv33",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-29",
+  "how_obtained": "openalex-api; oa-pdf https://edworkingpapers.com/sites/default/files/ai26-1551.pdf (unknown version, title confirmed on first pages); type/publisher/number corrected from the EdWorkingPapers RIS (https://www.edworkingpapers.com/sites/default/files/ai26-1551.ris: TY RPRT, T3 EdWorkingPaper, M1 26-1551, PB Annenberg Institute at Brown University, DO 10.26300/kner-hv33); OpenAlex lists the container as Brown Digital Repository; DOI not in Crossref (DataCite-type DOI)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "395562aefe66aaa8d9b855e5414f28e31e5850a295ceec77a91379eb82a8343c",
+      "size": 1413072
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:27+00:00",
+    "source": "openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year"
+    ],
+    "mismatches": [],
+    "flags": [
+      "DOI not found in Crossref"
+    ]
+  },
+  "openalex_id": "https://openalex.org/W7203642651",
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "llm-cs",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): No sentence on Khanmigo, engagement, or scarcity of LLM-tutor RCTs; Bastani findings are cited from the primary source (row 11 is only a retelling).; restore the cluster if a sentence that the notes support cites it"
+  }
+}

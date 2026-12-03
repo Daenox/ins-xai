@@ -1,0 +1,162 @@
+{
+  "date": "2026-11-29",
+  "verified": [
+    "bondarenko2023",
+    "hromko2023",
+    "kdpu-ai2026",
+    "kmu1556r2020",
+    "kmu898-2020",
+    "law4742",
+    "mon-ai2025",
+    "mon-letter-2026",
+    "morze2023",
+    "pasichnyk2023",
+    "ryvkind2023",
+    "top1430-2026",
+    "zakon2297",
+    "zavadskyi2023"
+  ],
+  "failed": [],
+  "results": {
+    "bondarenko2023": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "hromko2023": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "kdpu-ai2026": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "kmu1556r2020": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "kmu898-2020": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "law4742": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "mon-ai2025": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "mon-letter-2026": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "morze2023": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "pasichnyk2023": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "ryvkind2023": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "top1430-2026": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "zakon2297": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "zavadskyi2023": {
+      "checked_at": "2026-11-29T06:19:53+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    }
+  }
+}

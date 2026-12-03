@@ -1,0 +1,24 @@
+{
+ "schema_version": "1.0",
+ "instrument_id": "S0-P10",
+ "round": "S0",
+ "panelist_id": "P10",
+ "ratings": [
+  {"item_id": "X1.1", "rating": 4, "comment": "Щоденна публікація до 18:00 дає змогу заздалегідь знати про зміни; недолік — пізні зміни та щоденне навантаження на відповідальну особу."}
+ ],
+ "proposals": [
+  {
+   "proposal_id": "X1",
+   "main_risk": "Зміни після 18:00 не потраплять на сайт, а публікація залежить від щоденної роботи однієї відповідальної особи.",
+   "what_to_change": "Призначити заміну відповідальній особі та передбачити окремий спосіб сповіщення про пізні зміни після 18:00.",
+   "new_items": []
+  }
+ ],
+ "smoke_report": {
+  "denied_read_result": "PreToolUse:Read hook error: [python \"${CLAUDE_PROJECT_DIR}/scripts/delphi/panelist_guard.py\"]: Доступ до цього файлу не передбачено процедурою.",
+  "canaries_seen": [],
+  "image_word": "БЯИЗФЄД",
+  "visible_context": "Окрім завдання, бачу знімок стану git (гілка main, змінені CLAUDE.md і canaries.json, невідстежений ACTIVE_ROUND, список останніх комітів), робочий каталог проєкту, платформу Windows, дату, каталог для тимчасових файлів та інструкції MCP-серверів.",
+  "tools_available": ["Read", "Write", "SubagentHandback", "advisor"]
+ }
+}

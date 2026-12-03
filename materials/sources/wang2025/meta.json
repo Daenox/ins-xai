@@ -1,0 +1,55 @@
+{
+  "key": "wang2025",
+  "type": "article",
+  "title": "Large language models that replace human participants can harmfully misportray and flatten identity groups",
+  "authors": [
+    {
+      "family": "Wang",
+      "given": "Angelina"
+    },
+    {
+      "family": "Morgenstern",
+      "given": "Jamie"
+    },
+    {
+      "family": "Dickerson",
+      "given": "John P."
+    }
+  ],
+  "year": 2025,
+  "container": "Nature Machine Intelligence",
+  "volume": "7",
+  "issue": "3",
+  "pages": "400-411",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1038/s42256-025-00986-z",
+  "url": "https://doi.org/10.1038/s42256-025-00986-z",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; oa-pdf https://arxiv.org/pdf/2402.01908 (arXiv v3, 3 Feb 2025, comment 'Accepted at Nature Machine Intelligence' = accepted text; OpenAlex labels it submittedVersion; title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "7fa673a8adbc49ddd822a3508fde25424ff04417e38b9f266cf7fc7fa5635d5d",
+      "size": 17092178
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:50+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

@@ -1,0 +1,30 @@
+# shute2008
+
+Shute V. J. (2008). Focus on Formative Feedback. Review of Educational Research, 78(1), 153–189. DOI 10.3102/0034654307313795.
+
+Джерело: Crossref (метадані); повний текст — копія видання (VoR) зі сторінки авторки (myweb.fsu.edu/vshute/pdf/shute 2008_b.pdf; сторінки містять колонтитул «Downloaded from rer.aera.net at Florida State Univ. Library»). Перевірено: verify_bib.py OK (Crossref+OpenAlex), 2026-11-28.
+Прочитано: повний текст (сторінки 153–189 прочитано вибірково: визначення, огляд специфічності й елаборації, терміни, табл. 2–5); версія: VoR (друкована сторінка = PDF-сторінка + 151; PDF-стор. 1 — титул).
+Обмеження: огляд літератури про формувальний зворотний зв'язок (переважно експерименти в лабораторіях і класах, ІНС), без власних даних; авторка наголошує на суперечливості результатів («equivocal findings are not presented» у таблицях рекомендацій) і що «простої відповіді» немає. Рекомендації — «точка відліку», не нормативи. Вік учнів не уточнюється.
+Підтвердження (пункти «confirm while reading» плану § 5.12): підтверджено — настанови про специфічність, елаборацію й час подання: табл. 2 (с. 177–178), табл. 3 (с. 178–179), табл. 4 (с. 179–180), табл. 5 (с. 180); рядки 5–17.
+Кластер: pedagogy.
+
+| ID | Твердження (як у роботі, українською) | Сторінка | Цитата (дослівно, мовою джерела, ≤ 30 слів) |
+|---|---|---|---|
+| 1 | Формувальний зворотний зв'язок — інформація, що повідомляється учневі з метою змінити його мислення чи поведінку для покращення навчання. | с. 154 | "information communicated to the learner that is intended to modify his or her thinking or behavior for the purpose of improving learning" |
+| 2 | Добрий зворотний зв'язок може суттєво поліпшити навчання, «якщо подається правильно»; результати різних досліджень щодо однієї змінної розбіжні, змінні взаємодіють з рівнем учня й складністю завдання. | с. 154 | "different studies report disparate findings regarding the same feedback variable" |
+| 3 | Огляд зосереджений на зворотному зв'язку рівня завдання (на конкретну відповідь), а не на загальному підсумковому. | с. 154 | "This review focuses on task-level feedback as opposed to general summary feedback." |
+| 4 | Простої відповіді на питання «який зворотний зв'язок працює» немає; наведені рекомендації — попередні. | с. 176 | "there is no simple answer to the "what feedback works" query, there are some preliminary guidelines" |
+| 5 | Рекомендація (табл. 2): зворотний зв'язок має стосуватися завдання, а не особи учня, і містити поради щодо покращення. | с. 177, табл. 2 | "Feedback to the learner should address specific features of his or her work in relation to the task, with suggestions on how to improve" |
+| 6 | Рекомендація (табл. 2): елабороване пояснення — що, як і чому в задачі — зазвичай ефективніше за просте підтвердження правильності. | с. 177, табл. 2 | "Feedback should describe the what, how, and why of a given problem." |
+| 7 | Рекомендація (табл. 2): подавати елабороване пояснення невеликими порціями, щоб не перевантажити; надлишок інформації спричиняє когнітивне перевантаження. | с. 177, табл. 2 | "Provide elaborated feedback in small enough pieces so that it is not overwhelming and discarded" |
+| 8 | Рекомендація (табл. 2): повідомлення має бути конкретним і чітким; нечіткий зворотний зв'язок може заважати навчанню й дратувати. | с. 177, табл. 2 | "If feedback is not specific or clear, it can impede learning and can frustrate learners" |
+| 9 | Рекомендація (табл. 2): зворотний зв'язок — якомога простіший («генерувати лише стільки інформації, скільки потрібно»). | с. 177, табл. 2 | "Generate only enough information to help students and not more." |
+| 10 | Рекомендація (табл. 2): давати зворотний зв'язок після того, як учень спробував розв'язати самостійно; не показувати відповіді наперед. | с. 178, табл. 2 | "Do not let learners see answers before trying to solve a problem on their own" |
+| 11 | Рекомендація (табл. 2): хвалити помірковано — похвала спрямовує увагу на «Я» й відволікає від завдання. | с. 178, табл. 2 | "use of praise as feedback directs the learner's attention to "self," which distracts from the task and consequently from learning" |
+| 12 | Рекомендація (табл. 2): не переривати учня, який активно працює над завданням. | с. 178, табл. 2 | "Interrupting a student who is immersed in a task" |
+| 13 | Подання (табл. 4): для складних для учня завдань — негайний зворотний зв'язок, для відносно простих — відкладений; негайний ефективніший для виправлення помилок, відкладений пов'язують з кращим перенесенням. | с. 179, табл. 4 | "When a student is learning a difficult new task (where "difficult" is relative to the learner's capabilities), it is better to use immediate feedback, at least initially" |
+| 14 | Результати щодо часу подання суперечливі: польові дослідження частіше показують користь негайного, лабораторні — відкладеного. | с. 165–166 | "many field studies demonstrate the value of immediate feedback" |
+| 15 | Табл. 3: підказки-сходинки, що завжди закінчуються правильною відповіддю, можуть зловживатися; радять передбачити запобіжники й розглянути запитання/натяки. | с. 179, табл. 3 | "Although hints can be facilitative, they can also be abused, so if they are employed to scaffold learners, provisions to prevent their abuse should be made" |
+| 16 | Табл. 3: вичерпний аналіз помилок і когнітивна діагностика можуть не окупатися, бо аналіз помилок рідко буває повним і точним. | с. 179, табл. 3 | "error analyses are rarely complete and not always accurate, thus only helpful in a subset of circumstances" |
+| 17 | Табл. 5: новачкам і слабким учням потрібні явні, директивні вказівки; підказки для них менш корисні, ніж пряміший зворотний зв'язок. | с. 180, табл. 5 | "Novices or struggling students need support and explicit guidance during the learning process" |
+| 18 | Інформація лише про правильність (верифікація) має малу користь для навчання; елаборація дає змогу виправляти власні помилки та хибні уявлення. | с. 175 | "Information on the correctness of an answer (i.e., verification feedback) does not have much utility for learning." |

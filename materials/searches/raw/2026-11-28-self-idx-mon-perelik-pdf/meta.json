@@ -1,0 +1,22 @@
+{
+  "url": "https://mon.gov.ua/static-objects/mon/sites/1/atestatsiya-kadriv-vyshchoi-kvalifikatisii/2026/09/aktualnii-perelik-faxovix-vidan-ukrayini.pdf",
+  "final_url": "https://mon.gov.ua/static-objects/mon/sites/1/atestatsiya-kadriv-vyshchoi-kvalifikatisii/2026/09/aktualnii-perelik-faxovix-vidan-ukrayini.pdf",
+  "title": "Трохи зачекайте…",
+  "accessed": "2026-11-28",
+  "how_obtained": "playwright-headless",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "page.html": {
+      "sha256": "159fc4539a7f55ed7e7d3de150dc03406d10a5f9787400935398bef0ed2511e2",
+      "bytes": 45613
+    },
+    "screenshot.png": {
+      "sha256": "13c69ed959770813b6c694285ff84c4b0b5258747175558c1d9afe12052e0c63",
+      "bytes": 23636
+    },
+    "text.txt": {
+      "sha256": "6701cc83f84c32bc795f59ff4edb3be3888f4595e9ca165a4b4fdd90c0269435",
+      "bytes": 464
+    }
+  }
+}

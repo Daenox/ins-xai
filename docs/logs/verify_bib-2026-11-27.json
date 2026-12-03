@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-27",
+  "verified": [
+    "kharchenko2026b"
+  ],
+  "failed": [],
+  "results": {
+    "kharchenko2026b": {
+      "checked_at": "2026-11-26T22:56:51+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "year differs by 1 (crossref: 2025, meta: 2026); online vs print?",
+        "year differs by 1 (openalex: 2025, meta: 2026); online vs print?"
+      ]
+    }
+  }
+}

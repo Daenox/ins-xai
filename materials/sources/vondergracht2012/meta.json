@@ -1,0 +1,85 @@
+{
+  "key": "vondergracht2012",
+  "type": "article",
+  "title": "Consensus measurement in Delphi studies",
+  "authors": [
+    {
+      "family": "von der Gracht",
+      "given": "Heiko A."
+    }
+  ],
+  "year": 2012,
+  "container": "Technological Forecasting and Social Change",
+  "volume": "79",
+  "issue": "8",
+  "pages": "1525-1536",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.techfore.2012.04.013",
+  "url": "https://doi.org/10.1016/j.techfore.2012.04.013",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1016/j.techfore.2012.04.013 (playwright-headless); abstract snapshot from FAU CRIS https://cris.fau.de/publications/205749741 (pw_fetch, 2026-11-29) in snapshot-cris/; the doi.org snapshot in snapshot/ is an Elsevier error page (no evidence); 2026-12-02 (bib-r1, R1-038): sortname «Gracht, Heiko A.» so the entry, printed «Gracht H. A. von der», sorts under G (the style's sort key starts with the name prefix, so it sorted under V between VanLehn and Wachter)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "fb3043b701e2eb6d037988b8163b498b428ca49dbda164f3587234c9db3e7bbc",
+      "size": 833390
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "a0914d8d73f166c576f0bd27f00c7d065e6a884f943fcc23b7aac1856d49dfbb",
+      "size": 76583
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "025630808cc89482717b65ed4b34fa1e89e43791116ebcf7a1f20c639986e38c",
+      "size": 752
+    },
+    {
+      "name": "snapshot-cris/text.txt",
+      "sha256": "e5da3bd95f1b5dd8b08054d4151fec242c363c9b2f74be811236d63b67b0d4dd",
+      "size": 2896
+    },
+    {
+      "name": "snapshot-cris/page.html",
+      "sha256": "51c6b355726a726f513d9a5aba7937898eda9fd6b965a815f2b26e5d4849ed91",
+      "size": 9353
+    },
+    {
+      "name": "snapshot-cris/screenshot.png",
+      "sha256": "7d66775ebb9b2bb45862efc81f535005b204f9231c60702bb6b7499f55d33082",
+      "size": 196334
+    },
+    {
+      "name": "snapshot-cris/meta.json",
+      "sha256": "d0a4dcb5f7eee539ee31e14d052c35027a7b7ebd4645c857ed8a452c21b974b0",
+      "size": 868
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:49+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "first_author: compound family name 'von der gracht' vs openalex 'gracht' (name split)"
+    ]
+  },
+  "sortname": [
+    {
+      "family": "Gracht",
+      "given": "Heiko A."
+    }
+  ]
+}

@@ -1,0 +1,1526 @@
+{
+  "mode": "draft",
+  "section": null,
+  "exit_code": 0,
+  "checks": [
+    {
+      "id": "C01",
+      "title": "Build",
+      "status": "pass",
+      "findings": [
+        {
+          "level": "info",
+          "message": "31 pages",
+          "file": "",
+          "line": 0
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C02",
+      "title": "Citations",
+      "status": "warn",
+      "findings": [
+        {
+          "level": "warn",
+          "message": "bib entry agarwal2024 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "bib entry barredoarrieta2020 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 14
+        },
+        {
+          "level": "warn",
+          "message": "bib entry doshi-velez2017 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 25
+        },
+        {
+          "level": "warn",
+          "message": "bib entry hoffman2023 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 35
+        },
+        {
+          "level": "warn",
+          "message": "bib entry jacovi2020 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 46
+        },
+        {
+          "level": "warn",
+          "message": "bib entry lanham2023 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 57
+        },
+        {
+          "level": "warn",
+          "message": "bib entry liao2020 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 67
+        },
+        {
+          "level": "warn",
+          "message": "bib entry lim2009 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 78
+        },
+        {
+          "level": "warn",
+          "message": "bib entry lim2009a is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 89
+        },
+        {
+          "level": "warn",
+          "message": "bib entry lipton1990 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 100
+        },
+        {
+          "level": "warn",
+          "message": "bib entry lipton2018 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 111
+        },
+        {
+          "level": "warn",
+          "message": "bib entry madsen2024 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 123
+        },
+        {
+          "level": "warn",
+          "message": "bib entry miller2019 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 134
+        },
+        {
+          "level": "warn",
+          "message": "bib entry nauta2023 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 145
+        },
+        {
+          "level": "warn",
+          "message": "bib entry phillips2021 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 157
+        },
+        {
+          "level": "warn",
+          "message": "bib entry rudin2019 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 166
+        },
+        {
+          "level": "warn",
+          "message": "bib entry turpin2023 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 178
+        },
+        {
+          "level": "warn",
+          "message": "bib entry wachter2018 is never cited",
+          "file": "my_thesis/bib/xai-core.bib",
+          "line": 189
+        },
+        {
+          "level": "warn",
+          "message": "bib entry abdi2020 is never cited",
+          "file": "my_thesis/bib/xaied.bib",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "bib entry barria-pineda2021 is never cited",
+          "file": "my_thesis/bib/xaied.bib",
+          "line": 15
+        },
+        {
+          "level": "warn",
+          "message": "bib entry bull2010 is never cited",
+          "file": "my_thesis/bib/xaied.bib",
+          "line": 26
+        },
+        {
+          "level": "warn",
+          "message": "bib entry bull2016 is never cited",
+          "file": "my_thesis/bib/xaied.bib",
+          "line": 37
+        },
+        {
+          "level": "warn",
+          "message": "bib entry conati2021 is never cited",
+          "file": "my_thesis/bib/xaied.bib",
+          "line": 59
+        },
+        {
+          "level": "warn",
+          "message": "bib entry holstein2019 is never cited",
+          "file": "my_thesis/bib/xaied.bib",
+          "line": 70
+        },
+        {
+          "level": "warn",
+          "message": "bib entry ooge2022 is never cited",
+          "file": "my_thesis/bib/xaied.bib",
+          "line": 92
+        },
+        {
+          "level": "warn",
+          "message": "bib entry swamy2023 is never cited",
+          "file": "my_thesis/bib/xaied.bib",
+          "line": 103
+        },
+        {
+          "level": "warn",
+          "message": "bib entry zhang2020 is never cited",
+          "file": "my_thesis/bib/xaied.bib",
+          "line": 114
+        },
+        {
+          "level": "warn",
+          "message": "bib entry abdelrahman2023 is never cited",
+          "file": "my_thesis/bib/its-sm.bib",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "bib entry aleven2016 is never cited",
+          "file": "my_thesis/bib/its-sm.bib",
+          "line": 16
+        },
+        {
+          "level": "warn",
+          "message": "bib entry baker2008 is never cited",
+          "file": "my_thesis/bib/its-sm.bib",
+          "line": 28
+        },
+        {
+          "level": "warn",
+          "message": "bib entry beck2013 is never cited",
+          "file": "my_thesis/bib/its-sm.bib",
+          "line": 39
+        },
+        {
+          "level": "warn",
+          "message": "bib entry crow2018 is never cited",
+          "file": "my_thesis/bib/its-sm.bib",
+          "line": 62
+        },
+        {
+          "level": "warn",
+          "message": "bib entry doignon1999 is never cited",
+          "file": "my_thesis/bib/its-sm.bib",
+          "line": 73
+        },
+        {
+          "level": "warn",
+          "message": "bib entry khajah2016 is never cited",
+          "file": "my_thesis/bib/its-sm.bib",
+          "line": 82
+        },
+        {
+          "level": "warn",
+          "message": "bib entry kulik2016 is never cited",
+          "file": "my_thesis/bib/its-sm.bib",
+          "line": 92
+        },
+        {
+          "level": "warn",
+          "message": "bib entry pelanek2016 is never cited",
+          "file": "my_thesis/bib/its-sm.bib",
+          "line": 104
+        },
+        {
+          "level": "warn",
+          "message": "bib entry pelanek2017 is never cited",
+          "file": "my_thesis/bib/its-sm.bib",
+          "line": 115
+        },
+        {
+          "level": "warn",
+          "message": "bib entry piech2015 is never cited",
+          "file": "my_thesis/bib/its-sm.bib",
+          "line": 127
+        },
+        {
+          "level": "warn",
+          "message": "bib entry vanlehn2011 is never cited",
+          "file": "my_thesis/bib/its-sm.bib",
+          "line": 137
+        },
+        {
+          "level": "warn",
+          "message": "bib entry hevner2004 is never cited",
+          "file": "my_thesis/bib/methods.bib",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "bib entry kaser2024 is never cited",
+          "file": "my_thesis/bib/methods.bib",
+          "line": 16
+        },
+        {
+          "level": "warn",
+          "message": "bib entry flask2026 is never cited",
+          "file": "my_thesis/bib/software.bib",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "bib entry pyodide2024 is never cited",
+          "file": "my_thesis/bib/software.bib",
+          "line": 13
+        },
+        {
+          "level": "warn",
+          "message": "bib entry python2026 is never cited",
+          "file": "my_thesis/bib/software.bib",
+          "line": 22
+        },
+        {
+          "level": "warn",
+          "message": "bib entry altadmri2015 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "bib entry becker2019 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 15
+        },
+        {
+          "level": "warn",
+          "message": "bib entry denny2012 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 26
+        },
+        {
+          "level": "warn",
+          "message": "bib entry duboulay1986 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 37
+        },
+        {
+          "level": "warn",
+          "message": "bib entry ettles2018 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 49
+        },
+        {
+          "level": "warn",
+          "message": "bib entry grover2017 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 60
+        },
+        {
+          "level": "warn",
+          "message": "bib entry keuning2018 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 71
+        },
+        {
+          "level": "warn",
+          "message": "bib entry kohn2019 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 83
+        },
+        {
+          "level": "warn",
+          "message": "bib entry qian2017 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 94
+        },
+        {
+          "level": "warn",
+          "message": "bib entry radakovic2024 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 106
+        },
+        {
+          "level": "warn",
+          "message": "bib entry sorva2013 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 118
+        },
+        {
+          "level": "warn",
+          "message": "bib entry steinberg2005 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 130
+        },
+        {
+          "level": "warn",
+          "message": "bib entry swidan2018 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 142
+        },
+        {
+          "level": "warn",
+          "message": "bib entry tervo-clemmens2023 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 153
+        },
+        {
+          "level": "warn",
+          "message": "bib entry xu2013 is never cited",
+          "file": "my_thesis/bib/age-novice.bib",
+          "line": 165
+        },
+        {
+          "level": "warn",
+          "message": "bib entry okoli2004 is never cited",
+          "file": "my_thesis/bib/delphi.bib",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "intro: 0 unique sources cited, sections.yaml asks for at least 12",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "intro: required sources not cited: kharchenko2026, kharchenko2026b, kmu898-2020, mon-letter-2026, law4742, khosravi2022, turpin2023, euaiact2024, bastani2025",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s1-1: 3 unique sources cited, sections.yaml asks for at least 14",
+          "file": "my_thesis/chapters/ch1/s1-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s1-1: required sources not cited: kmu898-2020, top1430-2026, mon-letter-2026, rivkind2023, zavadskyi2023, morze2023, bondarenko2023, hromko2023, pasichnyk2023, kharchenko2026, kharchenko2026b, qian2017, sorva2013, duboulay1986",
+          "file": "my_thesis/chapters/ch1/s1-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s1-2: 0 unique sources cited, sections.yaml asks for at least 12",
+          "file": "my_thesis/chapters/ch1/s1-2.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s1-2: required sources not cited: vanlehn2011, kulik2016, corbett1995, pelanek2017, khajah2016, baker2008, kazemitabaar2024, liffiton2023, denny2024, prather2023, bastani2025",
+          "file": "my_thesis/chapters/ch1/s1-2.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s1-3: 0 unique sources cited, sections.yaml asks for at least 15",
+          "file": "my_thesis/chapters/ch1/s1-3.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s1-3: required sources not cited: doshi-velez2017, lipton2018, miller2019, wachter2018, rudin2019, barredoarrieta2020, jacovi2020, turpin2023, liao2020, lim2009, phillips2021, hoffman2023",
+          "file": "my_thesis/chapters/ch1/s1-3.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s1-4: 0 unique sources cited, sections.yaml asks for at least 16",
+          "file": "my_thesis/chapters/ch1/s1-4.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s1-4: required sources not cited: khosravi2022, bull2016, conati2021, barria-pineda2021, ooge2022, abdi2020, holstein2019, hattie2007, shute2008, euaiact2024, gdpr2016, miao2023, kmu1556r2020, zakon2297, mon-letter-2026",
+          "file": "my_thesis/chapters/ch1/s1-4.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-1: 0 unique sources cited, sections.yaml asks for at least 6",
+          "file": "my_thesis/chapters/ch2/s2-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-1: required sources not cited: kmu898-2020, mon-letter-2026, kharchenko2026, kharchenko2026b, keuning2018, qian2017, hevner2004",
+          "file": "my_thesis/chapters/ch2/s2-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-2: 0 unique sources cited, sections.yaml asks for at least 8",
+          "file": "my_thesis/chapters/ch2/s2-2.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-2: required sources not cited: liao2020, lim2009, miller2019, khosravi2022, phillips2021, jacovi2020, bull2016",
+          "file": "my_thesis/chapters/ch2/s2-2.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-3: 0 unique sources cited, sections.yaml asks for at least 7",
+          "file": "my_thesis/chapters/ch2/s2-3.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-3: required sources not cited: corbett1995, pelanek2017, baker2008, wachter2018, doignon1999, keuning2018",
+          "file": "my_thesis/chapters/ch2/s2-3.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-4: 0 unique sources cited, sections.yaml asks for at least 6",
+          "file": "my_thesis/chapters/ch2/s2-4.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-4: required sources not cited: liffiton2023, kazemitabaar2024, bastani2025, turpin2023, denny2024",
+          "file": "my_thesis/chapters/ch2/s2-4.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-5: 0 unique sources cited, sections.yaml asks for at least 3",
+          "file": "my_thesis/chapters/ch2/s2-5.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-6: 0 unique sources cited, sections.yaml asks for at least 3",
+          "file": "my_thesis/chapters/ch2/s2-6.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-6: required sources not cited: pelanek2017, corbett1995",
+          "file": "my_thesis/chapters/ch2/s2-6.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s3-1: 0 unique sources cited, sections.yaml asks for at least 10",
+          "file": "my_thesis/chapters/ch3/s3-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s3-1: required sources not cited: mon-letter-2026, kmu898-2020, kharchenko2026, kharchenko2026b, hattie2007, shute2008, sweller1988, wood1976, biggs1996, bull2016",
+          "file": "my_thesis/chapters/ch3/s3-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s3-2: 0 unique sources cited, sections.yaml asks for at least 12",
+          "file": "my_thesis/chapters/ch3/s3-2.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s3-2: required sources not cited: dalkey1963, linstone1975, okoli2004, hsu2007, vondergracht2012, diamond2014, junger2017, argyle2023, aher2023, dillion2023, zheng2023, panickssery2024, bertolotti2025, barrett2025",
+          "file": "my_thesis/chapters/ch3/s3-2.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s3-3: 0 unique sources cited, sections.yaml asks for at least 6",
+          "file": "my_thesis/chapters/ch3/s3-3.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s3-3: required sources not cited: vondergracht2012, diamond2014, panickssery2024, dillion2023, junger2017",
+          "file": "my_thesis/chapters/ch3/s3-3.tex",
+          "line": 0
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C03",
+      "title": "Placeholders",
+      "status": "warn",
+      "findings": [
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/front/abstract-uk.tex",
+          "line": 6
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/front/abstract-uk.tex",
+          "line": 8
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/front/abstract-en.tex",
+          "line": 6
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/front/abstract-en.tex",
+          "line": 8
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/front/abbreviations.tex",
+          "line": 6
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 9
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 11
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch1/s1-1.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch1/s1-1.tex",
+          "line": 15
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch1/s1-2.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch1/s1-3.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch1/s1-4.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch1/conclusions.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch2/s2-1.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch2/s2-2.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch2/s2-3.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch2/s2-4.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch2/s2-5.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch2/s2-6.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch2/conclusions.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch3/s3-1.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch3/s3-2.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch3/s3-3.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/ch3/conclusions.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/chapters/conclusions.tex",
+          "line": 6
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/appendices/app-publications.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/appendices/app-ai-use.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/appendices/app-curriculum.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/appendices/app-errors.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/appendices/app-explanations.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/appendices/app-code.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/appendices/app-artefacts.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/appendices/app-traceability.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/appendices/app-lessons.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/appendices/app-delphi.tex",
+          "line": 4
+        },
+        {
+          "level": "warn",
+          "message": "\\stub{...} (заглушка)",
+          "file": "my_thesis/appendices/app-delphi-results.tex",
+          "line": 4
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C04",
+      "title": "Structure",
+      "status": "warn",
+      "findings": [
+        {
+          "level": "warn",
+          "message": "Вступ: component «Актуальність теми» missing",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: component «Мета і завдання дослідження» missing",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: component «Об’єкт і предмет дослідження» missing",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: component «Робоче припущення дослідження» missing",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: component «Матеріал дослідження» missing",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: component «Методи дослідження» missing",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: component «Наукова новизна одержаних результатів» missing",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: component «Практичне значення одержаних результатів» missing",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: component «Публікації» missing",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: component «Особистий внесок здобувача» missing",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: component «Використання власних раніше опублікованих результатів» missing",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: component «Внесок інших осіб» missing",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: component «Використання технологій штучного інтелекту» missing",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "ВИСНОВКИ: no enumerated conclusion items yet",
+          "file": "my_thesis/chapters/conclusions.tex",
+          "line": 0
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C05",
+      "title": "Numbers",
+      "status": "pass",
+      "findings": [
+        {
+          "level": "info",
+          "message": "delphi_macros: file absent, not checked",
+          "file": "",
+          "line": 0
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C06",
+      "title": "Typography",
+      "status": "warn",
+      "findings": [
+        {
+          "level": "warn",
+          "message": "em dash «—» U+2014 (use «–» with ~ before it)",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 14
+        },
+        {
+          "level": "warn",
+          "message": "em dash «—» U+2014 (use «–» with ~ before it)",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 14
+        },
+        {
+          "level": "warn",
+          "message": "em dash «—» U+2014 (use «–» with ~ before it)",
+          "file": "my_thesis/chapters/ch1/s1-1.tex",
+          "line": 12
+        },
+        {
+          "level": "warn",
+          "message": "em dash «—» U+2014 (use «–» with ~ before it)",
+          "file": "my_thesis/chapters/ch1/s1-1.tex",
+          "line": 18
+        },
+        {
+          "level": "warn",
+          "message": "em dash «—» U+2014 (use «–» with ~ before it)",
+          "file": "my_thesis/chapters/ch1/s1-1.tex",
+          "line": 40
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C07",
+      "title": "Figures and tables",
+      "status": "pass",
+      "findings": [],
+      "reason": ""
+    },
+    {
+      "id": "C08",
+      "title": "Appendices",
+      "status": "warn",
+      "findings": [
+        {
+          "level": "warn",
+          "message": "app:curriculum is never referenced in the text (REG-59)",
+          "file": "my_thesis/appendices/app-curriculum.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "app:errors is never referenced in the text (REG-59)",
+          "file": "my_thesis/appendices/app-errors.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "app:explanations is never referenced in the text (REG-59)",
+          "file": "my_thesis/appendices/app-explanations.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "app:code is never referenced in the text (REG-59)",
+          "file": "my_thesis/appendices/app-code.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "app:artefacts is never referenced in the text (REG-59)",
+          "file": "my_thesis/appendices/app-artefacts.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "app:traceability is never referenced in the text (REG-59)",
+          "file": "my_thesis/appendices/app-traceability.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "app:lessons is never referenced in the text (REG-59)",
+          "file": "my_thesis/appendices/app-lessons.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "app:delphi is never referenced in the text (REG-59)",
+          "file": "my_thesis/appendices/app-delphi.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "app:delphi-results is never referenced in the text (REG-59)",
+          "file": "my_thesis/appendices/app-delphi-results.tex",
+          "line": 0
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C09",
+      "title": "Abbreviations",
+      "status": "warn",
+      "findings": [
+        {
+          "level": "warn",
+          "message": "the list is a \\stub; used two or more times: XAI",
+          "file": "my_thesis/front/abbreviations.tex",
+          "line": 0
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C10",
+      "title": "Spelling",
+      "status": "pass",
+      "findings": [],
+      "reason": ""
+    },
+    {
+      "id": "C11",
+      "title": "PDF",
+      "status": "pass",
+      "findings": [
+        {
+          "level": "info",
+          "message": "31 pages",
+          "file": "",
+          "line": 0
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C12",
+      "title": "Page budget",
+      "status": "warn",
+      "findings": [
+        {
+          "level": "warn",
+          "message": "intro: about 1 pages, budget 5–6 (±1)",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s1-2: about 0 pages, budget 3–3 (±1)",
+          "file": "my_thesis/chapters/ch1/s1-2.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s1-3: about 0 pages, budget 5–6 (±1)",
+          "file": "my_thesis/chapters/ch1/s1-3.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s1-4: about 0 pages, budget 5–6 (±1)",
+          "file": "my_thesis/chapters/ch1/s1-4.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-1: about 0 pages, budget 3–4 (±1)",
+          "file": "my_thesis/chapters/ch2/s2-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-2: about 0 pages, budget 5–6 (±1)",
+          "file": "my_thesis/chapters/ch2/s2-2.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-3: about 0 pages, budget 4–4 (±1)",
+          "file": "my_thesis/chapters/ch2/s2-3.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-4: about 0 pages, budget 3–3 (±1)",
+          "file": "my_thesis/chapters/ch2/s2-4.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-5: about 1 pages, budget 3–4 (±1)",
+          "file": "my_thesis/chapters/ch2/s2-5.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-6: about 0 pages, budget 2–3 (±1)",
+          "file": "my_thesis/chapters/ch2/s2-6.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s3-1: about 0 pages, budget 5–6 (±1)",
+          "file": "my_thesis/chapters/ch3/s3-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s3-2: about 0 pages, budget 4–5 (±1)",
+          "file": "my_thesis/chapters/ch3/s3-2.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s3-3: about 0 pages, budget 3–4 (±1)",
+          "file": "my_thesis/chapters/ch3/s3-3.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "conclusions: about 1 pages, budget 3–3 (±1)",
+          "file": "my_thesis/chapters/conclusions.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "chapter 1: 6 pages, budget 18–20",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "chapter 2: 2 pages, budget 21–25",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "chapter 3: 1 pages, budget 13–16",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "main text: 11 pages, planned 60–70 (REG-16: as a rule ≤ 70)",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "info",
+          "message": "main text 11 pages",
+          "file": "",
+          "line": 0
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C13",
+      "title": "Self-reuse (A, B)",
+      "status": "warn",
+      "findings": [
+        {
+          "level": "warn",
+          "message": "intro: reuse flag A but kharchenko2026 is not cited",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "intro: reuse flag B but kharchenko2026b is not cited",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s1-1: reuse flag A but kharchenko2026 is not cited",
+          "file": "my_thesis/chapters/ch1/s1-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s1-1: reuse flag B but kharchenko2026b is not cited",
+          "file": "my_thesis/chapters/ch1/s1-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-1: reuse flag A but kharchenko2026 is not cited",
+          "file": "my_thesis/chapters/ch2/s2-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s2-1: reuse flag B but kharchenko2026b is not cited",
+          "file": "my_thesis/chapters/ch2/s2-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s3-1: reuse flag A but kharchenko2026 is not cited",
+          "file": "my_thesis/chapters/ch3/s3-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "s3-1: reuse flag B but kharchenko2026b is not cited",
+          "file": "my_thesis/chapters/ch3/s3-1.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: no «Публікації» paragraph",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: no «Особистий внесок здобувача» paragraph",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "Вступ: no «Використання власних раніше опублікованих результатів» paragraph",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C14",
+      "title": "AI disclosure",
+      "status": "warn",
+      "findings": [
+        {
+          "level": "warn",
+          "message": "my_thesis/generated/ai_use_intro.tex (generated from the AI-use log) does not exist yet",
+          "file": "my_thesis/chapters/intro.tex",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "my_thesis/generated/ai_use_appendix.tex (generated from the AI-use log) does not exist yet",
+          "file": "my_thesis/appendices/app-ai-use.tex",
+          "line": 0
+        },
+        {
+          "level": "info",
+          "message": "50 AI-use log entries in 29 files",
+          "file": "",
+          "line": 0
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C15",
+      "title": "Traceability and claims ledger",
+      "status": "warn",
+      "findings": [
+        {
+          "level": "warn",
+          "message": "label eq:bkt-correct (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label eq:bkt-incorrect (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label eq:bkt-transition (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:architecture (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:concept-graph (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:delphi-design (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:delphi-distribution (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:er-model (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:explanation-learning-cycle (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:explanation-pipeline (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:faithfulness (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:its-architecture (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:screen-course (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:screen-teacher-trace (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:screen-why-task (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:selector-decision (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label fig:tutor-pipeline (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:ai-modes (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:audience-rules (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:bkt-params (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:content-lines (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:criteria (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:delphi-consensus (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:delphi-criteria (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:delphi-revisions (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:detectors (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:evidence-packet (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:explanation-model (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:guards (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:learner-models (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:lesson-flow (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:limitations (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:norms-requirements (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:outcomes-xai (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:panel (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:requirements (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:sim-results (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:test-summary (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:topic-scores (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:xai-evaluation (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:xai-taxonomy (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        },
+        {
+          "level": "warn",
+          "message": "label tab:xaied-approaches (sections.yaml) is not defined in the thesis",
+          "file": "",
+          "line": 0
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C16",
+      "title": "Overlap",
+      "status": "warn",
+      "findings": [
+        {
+          "level": "warn",
+          "message": "overlap check not implemented (should; master-plan cut list item 2): run the university similarity check",
+          "file": "",
+          "line": 0
+        }
+      ],
+      "reason": ""
+    },
+    {
+      "id": "C17",
+      "title": "Forbidden phrases",
+      "status": "pass",
+      "findings": [],
+      "reason": ""
+    }
+  ]
+}

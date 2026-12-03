@@ -1,0 +1,65 @@
+{
+  "key": "valko2022",
+  "type": "inproceedings",
+  "title": "Cloud technologies for basics of artificial intelligence study in school",
+  "authors": [
+    {
+      "family": "Valko",
+      "given": "Nataliia V."
+    },
+    {
+      "family": "Goncharenko",
+      "given": "Tatiana L."
+    },
+    {
+      "family": "Kushnir",
+      "given": "Nataliya O."
+    },
+    {
+      "family": "Osadchyi",
+      "given": "Viacheslav V."
+    }
+  ],
+  "year": 2022,
+  "container": "CEUR Workshop Proceedings, Vol-3085: Proceedings of the 9th Workshop on Cloud Technologies in Education (CTE 2021)",
+  "volume": "",
+  "issue": "",
+  "pages": "170-183",
+  "publisher": "CEUR-WS.org",
+  "doi": "10.55056/ceur-ws.org/vol-3085/paper31.pdf",
+  "url": "https://doi.org/10.55056/ceur-ws.org/vol-3085/paper31.pdf",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; oa-pdf https://doi.org/10.55056/ceur-ws.org/vol-3085/paper31.pdf (publishedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "5e55379e37726be38258fe41b1a897e6991ce22a120e1a60b6792484b4d5d6b4",
+      "size": 2999955
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:47+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'Workshop on Cloud Technologies in Education (CTE)' (venue/series name, not checked)"
+    ]
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "ua-sci",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): No sentence on stages of AI study in school, AAAI/CSTA themes, or cloud ML tools.; restore the cluster if a sentence that the notes support cites it"
+  }
+}

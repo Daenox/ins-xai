@@ -1,0 +1,22 @@
+{
+  "url": "https://www.scimagojr.com/journalsearch.php?q=Discover+Education&tip=sid",
+  "final_url": "https://www.scimagojr.com/journalsearch.php?q=Discover+Education&tip=sid",
+  "title": "Трохи зачекайте…",
+  "accessed": "2026-11-28",
+  "how_obtained": "playwright-headless",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "page.html": {
+      "sha256": "d5e3dbd0302f7878e34ab99ead11b55ab226c9ea4d24d360f2b95b7d6c8857b6",
+      "bytes": 45349
+    },
+    "screenshot.png": {
+      "sha256": "14a18590da421b6435a77dd9e5d4a482c04d20c370857c7beaa3b49831953def",
+      "bytes": 26244
+    },
+    "text.txt": {
+      "sha256": "24fc90038f970c4560b3b0ffe45d419ad9e667cd590f9d5ce3b247467e7bcb3c",
+      "bytes": 471
+    }
+  }
+}

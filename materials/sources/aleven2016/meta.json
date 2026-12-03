@@ -1,0 +1,59 @@
+{
+  "key": "aleven2016",
+  "type": "article",
+  "title": "Help Helps, But Only So Much: Research on Help Seeking with Intelligent Tutoring Systems",
+  "authors": [
+    {
+      "family": "Aleven",
+      "given": "Vincent"
+    },
+    {
+      "family": "Roll",
+      "given": "Ido"
+    },
+    {
+      "family": "McLaren",
+      "given": "Bruce M."
+    },
+    {
+      "family": "Koedinger",
+      "given": "Kenneth R."
+    }
+  ],
+  "year": 2016,
+  "container": "International Journal of Artificial Intelligence in Education",
+  "volume": "26",
+  "issue": "1",
+  "pages": "205-223",
+  "publisher": "Elsevier BV",
+  "doi": "10.1007/s40593-015-0089-1",
+  "url": "https://doi.org/10.1007/s40593-015-0089-1",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "its-sm",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; oa-pdf https://link.springer.com/content/pdf/10.1007%2Fs40593-015-0089-1.pdf (publishedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "4934665dd441666c07bb12ef08e76b210ab7a39c4244f9dcc4460bcd9c05bc8c",
+      "size": 439289
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:29+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

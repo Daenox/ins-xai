@@ -1,0 +1,52 @@
+{
+  "key": "pyodide2024",
+  "type": "online",
+  "title": "Pyodide documentation, version 0.26.4",
+  "authors": [
+    {
+      "family": "Pyodide contributors",
+      "given": ""
+    }
+  ],
+  "year": 2024,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://pyodide.org/en/0.26.4/",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "software",
+  "accessed": "2026-11-28",
+  "how_obtained": "manual; no OA PDF found, landing-page snapshot of https://pyodide.org/en/0.26.4/ (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "371d9ed7c51ca5e4031010dfe00e838294e4029616af4d4144a616fe60fef1c3",
+      "size": 78551
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "fa72d6d6298fb4bd260b9266119b34d68ea5b9716a582ac1fec42b8c7cf62dd3",
+      "size": 63505
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "5f76e274554c25d78094fb12a1066d2c2292c67fbcd0604971950955b2beb2b3",
+      "size": 2989
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:33+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "key": "barredoarrieta2020",
+  "type": "article",
+  "title": "Explainable Artificial Intelligence (XAI): Concepts, taxonomies, opportunities and challenges toward responsible AI",
+  "authors": [
+    {
+      "family": "Barredo Arrieta",
+      "given": "Alejandro"
+    },
+    {
+      "family": "Díaz-Rodríguez",
+      "given": "Natalia"
+    },
+    {
+      "family": "Del Ser",
+      "given": "Javier"
+    },
+    {
+      "family": "Bennetot",
+      "given": "Adrien"
+    },
+    {
+      "family": "Tabik",
+      "given": "Siham"
+    },
+    {
+      "family": "Barbado",
+      "given": "Alberto"
+    },
+    {
+      "family": "Garcia",
+      "given": "Salvador"
+    },
+    {
+      "family": "Gil-Lopez",
+      "given": "Sergio"
+    },
+    {
+      "family": "Molina",
+      "given": "Daniel"
+    },
+    {
+      "family": "Benjamins",
+      "given": "Richard"
+    },
+    {
+      "family": "Chatila",
+      "given": "Raja"
+    },
+    {
+      "family": "Herrera",
+      "given": "Francisco"
+    }
+  ],
+  "year": 2020,
+  "container": "Information Fusion",
+  "volume": "58",
+  "issue": "",
+  "pages": "82-115",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.inffus.2019.12.012",
+  "url": "https://doi.org/10.1016/j.inffus.2019.12.012",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; oa-pdf https://arxiv.org/pdf/1910.10045 (submittedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "02482b1fd9666ce16e6f488d7f0419307c795037e8d3e546082735b48b0c17ed",
+      "size": 3828707
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:33+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "first_author: compound family name 'barredo arrieta' vs openalex 'arrieta' (name split)",
+      "year differs by 1 (openalex: 2019, meta: 2020); online vs print?"
+    ]
+  }
+}

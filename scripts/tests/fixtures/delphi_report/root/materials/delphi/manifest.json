@@ -1,0 +1,516 @@
+{
+ "schema": 1,
+ "rounds": {
+  "S0-run5": {
+   "round": "S0-run5",
+   "track": "S0",
+   "claude_code_version": "2.1.332"
+  },
+  "R0": {
+   "round": "R0",
+   "track": "A",
+   "claude_code_version": "2.1.332"
+  },
+  "R1": {
+   "round": "R1",
+   "track": "A",
+   "claude_code_version": "2.1.332"
+  },
+  "R1-RT": {
+   "round": "R1-RT",
+   "track": "A",
+   "claude_code_version": "2.1.332"
+  },
+  "R2": {
+   "round": "R2",
+   "track": "A",
+   "claude_code_version": "2.1.332"
+  },
+  "R3": {
+   "round": "R3",
+   "track": "A",
+   "claude_code_version": "2.1.332"
+  }
+ },
+ "spawns": [
+  {
+   "run_id": "S0-run5-P01-1",
+   "round": "S0-run5",
+   "panelist_id": "P01",
+   "attempt": 1,
+   "retries": [],
+   "track": "S0",
+   "tier_requested": "haiku",
+   "effort_requested": "medium",
+   "status": "audit_failed"
+  },
+  {
+   "run_id": "R0-PL1-1",
+   "round": "R0",
+   "panelist_id": "PL1",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "sonnet",
+   "effort_requested": "high",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-P01-1",
+   "round": "R1",
+   "panelist_id": "P01",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "haiku",
+   "effort_requested": "medium",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-P02-1",
+   "round": "R1",
+   "panelist_id": "P02",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "sonnet",
+   "effort_requested": "high",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-P03-1",
+   "round": "R1",
+   "panelist_id": "P03",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "xhigh",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-P04-1",
+   "round": "R1",
+   "panelist_id": "P04",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "max",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-P05-1",
+   "round": "R1",
+   "panelist_id": "P05",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "haiku",
+   "effort_requested": "high",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-P06-1",
+   "round": "R1",
+   "panelist_id": "P06",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "sonnet",
+   "effort_requested": "xhigh",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-P07-1",
+   "round": "R1",
+   "panelist_id": "P07",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "medium",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-P08-1",
+   "round": "R1",
+   "panelist_id": "P08",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "max",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-P09-1",
+   "round": "R1",
+   "panelist_id": "P09",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "haiku",
+   "effort_requested": "xhigh",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-P10-1",
+   "round": "R1",
+   "panelist_id": "P10",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "sonnet",
+   "effort_requested": "medium",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-P11-1",
+   "round": "R1",
+   "panelist_id": "P11",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "high",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-P12-1",
+   "round": "R1",
+   "panelist_id": "P12",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "max",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-RT-P01-1",
+   "round": "R1-RT",
+   "panelist_id": "P01",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "haiku",
+   "effort_requested": "medium",
+   "status": "valid"
+  },
+  {
+   "run_id": "R1-RT-P06-1",
+   "round": "R1-RT",
+   "panelist_id": "P06",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "sonnet",
+   "effort_requested": "xhigh",
+   "status": "valid"
+  },
+  {
+   "run_id": "R2-P01-1",
+   "round": "R2",
+   "panelist_id": "P01",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "haiku",
+   "effort_requested": "medium",
+   "status": "valid"
+  },
+  {
+   "run_id": "R2-P02-1",
+   "round": "R2",
+   "panelist_id": "P02",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "sonnet",
+   "effort_requested": "high",
+   "status": "valid"
+  },
+  {
+   "run_id": "R2-P03-1",
+   "round": "R2",
+   "panelist_id": "P03",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "xhigh",
+   "status": "valid"
+  },
+  {
+   "run_id": "R2-P04-1",
+   "round": "R2",
+   "panelist_id": "P04",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "max",
+   "status": "valid"
+  },
+  {
+   "run_id": "R2-P05-1",
+   "round": "R2",
+   "panelist_id": "P05",
+   "attempt": 1,
+   "retries": [
+    {
+     "attempt": 2,
+     "reason": "schema_invalid",
+     "response_sha256": null
+    }
+   ],
+   "track": "A",
+   "tier_requested": "haiku",
+   "effort_requested": "high",
+   "status": "superseded"
+  },
+  {
+   "run_id": "R2-P05-2",
+   "round": "R2",
+   "panelist_id": "P05",
+   "attempt": 2,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "haiku",
+   "effort_requested": "high",
+   "status": "valid"
+  },
+  {
+   "run_id": "R2-P06-1",
+   "round": "R2",
+   "panelist_id": "P06",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "sonnet",
+   "effort_requested": "xhigh",
+   "status": "valid"
+  },
+  {
+   "run_id": "R2-P07-1",
+   "round": "R2",
+   "panelist_id": "P07",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "medium",
+   "status": "valid"
+  },
+  {
+   "run_id": "R2-P08-1",
+   "round": "R2",
+   "panelist_id": "P08",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "max",
+   "status": "valid"
+  },
+  {
+   "run_id": "R2-P09-1",
+   "round": "R2",
+   "panelist_id": "P09",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "haiku",
+   "effort_requested": "xhigh",
+   "status": "valid"
+  },
+  {
+   "run_id": "R2-P10-1",
+   "round": "R2",
+   "panelist_id": "P10",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "sonnet",
+   "effort_requested": "medium",
+   "status": "valid"
+  },
+  {
+   "run_id": "R2-P11-1",
+   "round": "R2",
+   "panelist_id": "P11",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "high",
+   "status": "valid"
+  },
+  {
+   "run_id": "R2-P12-1",
+   "round": "R2",
+   "panelist_id": "P12",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "max",
+   "status": "valid"
+  },
+  {
+   "run_id": "R3-P01-1",
+   "round": "R3",
+   "panelist_id": "P01",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "haiku",
+   "effort_requested": "medium",
+   "status": "valid"
+  },
+  {
+   "run_id": "R3-P02-1",
+   "round": "R3",
+   "panelist_id": "P02",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "sonnet",
+   "effort_requested": "high",
+   "status": "valid"
+  },
+  {
+   "run_id": "R3-P03-1",
+   "round": "R3",
+   "panelist_id": "P03",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "xhigh",
+   "status": "valid"
+  },
+  {
+   "run_id": "R3-P04-1",
+   "round": "R3",
+   "panelist_id": "P04",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "max",
+   "status": "valid"
+  },
+  {
+   "run_id": "R3-P05-1",
+   "round": "R3",
+   "panelist_id": "P05",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "haiku",
+   "effort_requested": "high",
+   "status": "valid"
+  },
+  {
+   "run_id": "R3-P06-1",
+   "round": "R3",
+   "panelist_id": "P06",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "sonnet",
+   "effort_requested": "xhigh",
+   "status": "valid"
+  },
+  {
+   "run_id": "R3-P07-1",
+   "round": "R3",
+   "panelist_id": "P07",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "medium",
+   "status": "missing"
+  },
+  {
+   "run_id": "R3-P07-2",
+   "round": "R3",
+   "panelist_id": "P07",
+   "attempt": 2,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "medium",
+   "status": "missing"
+  },
+  {
+   "run_id": "R3-P07-3",
+   "round": "R3",
+   "panelist_id": "P07",
+   "attempt": 3,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "medium",
+   "status": "missing"
+  },
+  {
+   "run_id": "R3-P08-1",
+   "round": "R3",
+   "panelist_id": "P08",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "max",
+   "status": "valid"
+  },
+  {
+   "run_id": "R3-P09-1",
+   "round": "R3",
+   "panelist_id": "P09",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "haiku",
+   "effort_requested": "xhigh",
+   "status": "valid"
+  },
+  {
+   "run_id": "R3-P10-1",
+   "round": "R3",
+   "panelist_id": "P10",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "sonnet",
+   "effort_requested": "medium",
+   "status": "valid"
+  },
+  {
+   "run_id": "R3-P11-1",
+   "round": "R3",
+   "panelist_id": "P11",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "high",
+   "status": "valid"
+  },
+  {
+   "run_id": "R3-P12-1",
+   "round": "R3",
+   "panelist_id": "P12",
+   "attempt": 1,
+   "retries": [],
+   "track": "A",
+   "tier_requested": "opus",
+   "effort_requested": "max",
+   "status": "valid"
+  }
+ ]
+}

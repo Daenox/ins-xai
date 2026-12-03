@@ -1,0 +1,613 @@
+Collecting pytest-cov
+  Downloading pytest_cov-7.1.0-py3-none-any.whl.metadata (32 kB)
+Collecting jsonschema
+  Downloading jsonschema-4.26.0-py3-none-any.whl.metadata (7.6 kB)
+Collecting pymupdf
+  Using cached pymupdf-2.2-cp311-abi3-win_amd64.whl.metadata (26 kB)
+Collecting pikepdf
+  Downloading pikepdf-10.18.2-cp314-abi3-win_amd64.whl.metadata (11 kB)
+Collecting bibtexparser<2
+  Downloading bibtexparser-1.4.4.tar.gz (55 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting pybtex
+  Downloading pybtex-0.26.1-py3-none-any.whl.metadata (1.9 kB)
+Collecting spylls
+  Downloading spylls-0.1.7-py2.py3-none-any.whl.metadata (3.0 kB)
+Collecting pypdf
+  Downloading pypdf-7.2.0-py3-none-any.whl.metadata (7.6 kB)
+Collecting scipy
+  Downloading scipy-1.18.1-cp314-cp314-win_amd64.whl.metadata (61 kB)
+Collecting pandas
+  Downloading pandas-3.1.1-cp314-cp314-win_amd64.whl.metadata (16 kB)
+Collecting matplotlib
+  Downloading matplotlib-3.11.2-cp314-cp314-win_amd64.whl.metadata (80 kB)
+Collecting mcp>=1.0.0 (from -r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5))
+  Downloading mcp-2.3.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting marker-pdf>=0.2.6 (from -r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading marker_pdf-2.2.0-py3-none-any.whl.metadata (45 kB)
+Collecting pymupdf4llm>=0.2.9 (from -r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 9))
+  Using cached pymupdf4llm-2.2-py3-none-any.whl.metadata (648 bytes)
+Requirement already satisfied: pydantic>=2.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from -r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 10)) (2.13.5)
+Collecting Pillow>=10.0 (from -r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 11))
+  Downloading pillow-13.0.0-cp314-cp314-win_amd64.whl.metadata (9.3 kB)
+Requirement already satisfied: httpx>=0.27.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from -r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 14)) (0.28.1)
+Collecting pyparsing>=2.0.3 (from bibtexparser<2)
+  Downloading pyparsing-3.3.3-py3-none-any.whl.metadata (5.9 kB)
+Collecting coverage>=7.10.6 (from coverage[toml]>=7.10.6->pytest-cov)
+  Downloading coverage-7.17.5-cp314-cp314-win_amd64.whl.metadata (8.5 kB)
+Requirement already satisfied: pluggy>=1.2 in C:\Users\Daenox\miniconda3\Lib\site-packages (from pytest-cov) (1.6.0)
+Requirement already satisfied: pytest>=7 in C:\Users\Daenox\miniconda3\Lib\site-packages (from pytest-cov) (9.2.0)
+Collecting attrs>=22.2.0 (from jsonschema)
+  Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting jsonschema-specifications>=2023.03.6 (from jsonschema)
+  Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl.metadata (2.9 kB)
+Collecting referencing>=0.28.4 (from jsonschema)
+  Downloading referencing-0.37.0-py3-none-any.whl.metadata (2.8 kB)
+Collecting rpds-py>=0.25.0 (from jsonschema)
+  Downloading rpds_py-2026.9.1-cp314-cp314-win_amd64.whl.metadata (4.2 kB)
+Requirement already satisfied: networkx in C:\Users\Daenox\miniconda3\Lib\site-packages (from pymupdf) (3.7)
+Requirement already satisfied: numpy in C:\Users\Daenox\miniconda3\Lib\site-packages (from pymupdf) (2.5.5)
+Requirement already satisfied: onnxruntime in C:\Users\Daenox\miniconda3\Lib\site-packages (from pymupdf) (1.32.0)
+Requirement already satisfied: pyyaml in C:\Users\Daenox\miniconda3\Lib\site-packages (from pymupdf) (6.0.3)
+Collecting pymupdf-layout==2.2 (from pymupdf)
+  Using cached pymupdf_layout-2.2-py3-none-any.whl.metadata (657 bytes)
+Requirement already satisfied: psutil in C:\Users\Daenox\miniconda3\Lib\site-packages (from pymupdf) (7.2.2)
+Requirement already satisfied: tabulate in C:\Users\Daenox\miniconda3\Lib\site-packages (from pymupdf) (0.10.0)
+Requirement already satisfied: lxml>=4.8 in C:\Users\Daenox\miniconda3\Lib\site-packages (from pikepdf) (6.1.3)
+Requirement already satisfied: packaging in C:\Users\Daenox\miniconda3\Lib\site-packages (from pikepdf) (26.3)
+Collecting latexcodec>=1.0.4 (from pybtex)
+  Downloading latexcodec-3.0.1-py3-none-any.whl.metadata (5.2 kB)
+Collecting python-dateutil>=2.9.0 (from pandas)
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from pandas)
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting contourpy>=1.0.1 (from matplotlib)
+  Downloading contourpy-1.4.0-cp314-cp314-win_amd64.whl.metadata (3.8 kB)
+Collecting cycler>=0.10 (from matplotlib)
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.28.2 (from matplotlib)
+  Downloading fonttools-4.69.1-cp314-cp314-win_amd64.whl.metadata (150 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib)
+  Downloading kiwisolver-1.5.1-cp314-cp314-win_amd64.whl.metadata (5.2 kB)
+Requirement already satisfied: anyio>=4.10 in C:\Users\Daenox\miniconda3\Lib\site-packages (from mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5)) (4.15.1)
+Requirement already satisfied: httpx2>=2.10.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5)) (2.16.2)
+Collecting mcp-types==2.3.0 (from mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5))
+  Downloading mcp_types-2.3.0-py3-none-any.whl.metadata (1.9 kB)
+Requirement already satisfied: opentelemetry-api>=1.28.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5)) (1.45.2)
+Requirement already satisfied: pyjwt>=2.10.1 in C:\Users\Daenox\miniconda3\Lib\site-packages (from pyjwt[crypto]>=2.10.1->mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5)) (2.15.1)
+Requirement already satisfied: python-multipart>=0.0.9 in C:\Users\Daenox\miniconda3\Lib\site-packages (from mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5)) (0.0.34)
+Collecting pywin32>=311 (from mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5))
+  Downloading pywin32-312-cp314-cp314-win_amd64.whl.metadata (11 kB)
+Collecting sse-starlette>=3.0.0 (from mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5))
+  Downloading sse_starlette-3.7.1-py3-none-any.whl.metadata (15 kB)
+Requirement already satisfied: starlette>=0.48.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5)) (1.10.0)
+Requirement already satisfied: typing-extensions>=4.13.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5)) (4.16.0)
+Requirement already satisfied: typing-inspection>=0.4.1 in C:\Users\Daenox\miniconda3\Lib\site-packages (from mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5)) (0.4.3)
+Requirement already satisfied: uvicorn>=0.31.1 in C:\Users\Daenox\miniconda3\Lib\site-packages (from mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5)) (0.54.0)
+Collecting anthropic<1,>=0.69.0 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading anthropic-0.125.0-py3-none-any.whl.metadata (3.3 kB)
+Requirement already satisfied: click<9,>=8.2.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (8.5.0)
+Collecting filetype<2,>=1.2.0 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading filetype-1.2.0-py2.py3-none-any.whl.metadata (6.5 kB)
+Collecting ftfy<7,>=6.1.1 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading ftfy-6.3.1-py3-none-any.whl.metadata (7.3 kB)
+Collecting google-genai<3,>=1.40.0 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading google_genai-2.34.0-py3-none-any.whl.metadata (59 kB)
+Collecting indra-ocr<2,>=1.1.2 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading indra_ocr-1.2.0-py3-none-any.whl.metadata (25 kB)
+Collecting markdown2<3,>=2.5.2 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading markdown2-2.5.5-py3-none-any.whl.metadata (2.1 kB)
+Collecting markdownify<2,>=1.1.0 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading markdownify-1.2.4-py3-none-any.whl.metadata (10 kB)
+Collecting openai<3,>=2.2.0 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading openai-2.54.0-py3-none-any.whl.metadata (40 kB)
+Collecting pdftext<0.8.0,>=0.7.0 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading pdftext-0.7.1-py3-none-any.whl.metadata (10 kB)
+Requirement already satisfied: pydantic-settings<3,>=2.0.3 in C:\Users\Daenox\miniconda3\Lib\site-packages (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (2.14.2)
+Requirement already satisfied: python-dotenv<2,>=1.0.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (1.2.2)
+Collecting rapidfuzz<4,>=3.8.1 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading rapidfuzz-3.14.6-cp314-cp314-win_amd64.whl.metadata (12 kB)
+Collecting regex>=2024.4.28 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading regex-2026.11.25-cp314-cp314-win_amd64.whl.metadata (41 kB)
+Collecting scikit-learn<2,>=1.6.1 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading scikit_learn-1.9.1-cp314-cp314-win_amd64.whl.metadata (9.3 kB)
+Collecting surya-ocr<0.24.0,>=0.23.0 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading surya_ocr-0.23.0-py3-none-any.whl.metadata (34 kB)
+Collecting torch<3,>=2.7.0 (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading torch-2.15.0-cp314-cp314-win_amd64.whl.metadata (36 kB)
+Requirement already satisfied: tqdm<5,>=4.66.1 in C:\Users\Daenox\miniconda3\Lib\site-packages (from marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (4.70.0)
+Requirement already satisfied: annotated-types>=0.6.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from pydantic>=2.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 10)) (0.7.0)
+Requirement already satisfied: pydantic-core==2.46.5 in C:\Users\Daenox\miniconda3\Lib\site-packages (from pydantic>=2.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 10)) (2.46.5)
+Requirement already satisfied: distro<2,>=1.7.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from anthropic<1,>=0.69.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (1.9.0)
+Collecting docstring-parser<1,>=0.15 (from anthropic<1,>=0.69.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading docstring_parser-0.18.0-py3-none-any.whl.metadata (3.5 kB)
+Collecting jiter<1,>=0.4.0 (from anthropic<1,>=0.69.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading jiter-0.19.0-cp314-cp314-win_amd64.whl.metadata (5.3 kB)
+Requirement already satisfied: sniffio<2,>=1 in C:\Users\Daenox\miniconda3\Lib\site-packages (from anthropic<1,>=0.69.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (1.3.1)
+Requirement already satisfied: certifi in C:\Users\Daenox\miniconda3\Lib\site-packages (from httpx>=0.27.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 14)) (2026.7.22)
+Requirement already satisfied: httpcore==1.* in C:\Users\Daenox\miniconda3\Lib\site-packages (from httpx>=0.27.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 14)) (1.0.9)
+Requirement already satisfied: idna in C:\Users\Daenox\miniconda3\Lib\site-packages (from httpx>=0.27.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 14)) (3.20)
+Collecting wcwidth (from ftfy<7,>=6.1.1->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading wcwidth-0.9.5-cp310-abi3-win_amd64.whl.metadata (26 kB)
+Requirement already satisfied: google-auth<3.0.0,>=2.56.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from google-auth[requests]<3.0.0,>=2.56.0->google-genai<3,>=1.40.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (2.63.1)
+Requirement already satisfied: requests<3.0.0,>=2.28.1 in C:\Users\Daenox\miniconda3\Lib\site-packages (from google-genai<3,>=1.40.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (2.34.2)
+Requirement already satisfied: tenacity<9.2.0,>=8.2.3 in C:\Users\Daenox\miniconda3\Lib\site-packages (from google-genai<3,>=1.40.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (9.1.4)
+Requirement already satisfied: websockets<18.0,>=13.0.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from google-genai<3,>=1.40.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (17.4)
+Requirement already satisfied: pyasn1-modules>=0.2.1 in C:\Users\Daenox\miniconda3\Lib\site-packages (from google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai<3,>=1.40.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (0.4.2)
+Requirement already satisfied: cryptography>=41.0.5 in C:\Users\Daenox\miniconda3\Lib\site-packages (from google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai<3,>=1.40.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (50.0.0)
+Requirement already satisfied: h11>=0.16 in C:\Users\Daenox\miniconda3\Lib\site-packages (from httpcore==1.*->httpx>=0.27.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 14)) (0.16.0)
+Collecting opencv-python-headless (from indra-ocr<2,>=1.1.2->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading opencv_python_headless-5.1.0.95-cp37-abi3-win_amd64.whl.metadata (21 kB)
+Collecting pypdfium2 (from indra-ocr<2,>=1.1.2->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading pypdfium2-5.15.2-py3-none-win_amd64.whl.metadata (65 kB)
+Collecting huggingface_hub (from indra-ocr<2,>=1.1.2->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading huggingface_hub-2.5.0-py3-none-any.whl.metadata (16 kB)
+Collecting beautifulsoup4<5,>=4.9 (from markdownify<2,>=1.1.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading beautifulsoup4-4.15.0-py3-none-any.whl.metadata (3.8 kB)
+Collecting soupsieve>=1.6.1 (from beautifulsoup4<5,>=4.9->markdownify<2,>=1.1.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading soupsieve-4.1.3-py3-none-any.whl.metadata (4.4 kB)
+Collecting pypdfium2 (from indra-ocr<2,>=1.1.2->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading pypdfium2-5.10.1-py3-none-win_amd64.whl.metadata (70 kB)
+Requirement already satisfied: charset_normalizer<4,>=2 in C:\Users\Daenox\miniconda3\Lib\site-packages (from requests<3.0.0,>=2.28.1->google-genai<3,>=1.40.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (3.4.7)
+Requirement already satisfied: urllib3<3,>=1.26 in C:\Users\Daenox\miniconda3\Lib\site-packages (from requests<3.0.0,>=2.28.1->google-genai<3,>=1.40.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (2.8.0)
+Collecting joblib>=1.4.0 (from scikit-learn<2,>=1.6.1->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting narwhals>=2.0.1 (from scikit-learn<2,>=1.6.1->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading narwhals-2.29.0-py3-none-any.whl.metadata (15 kB)
+Collecting threadpoolctl>=3.5.0 (from scikit-learn<2,>=1.6.1->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting filelock<4,>=3.16.0 (from surya-ocr<0.24.0,>=0.23.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading filelock-3.32.7-py3-none-any.whl.metadata (2.0 kB)
+Collecting huggingface_hub (from indra-ocr<2,>=1.1.2->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading huggingface_hub-1.33.0-py3-none-any.whl.metadata (16 kB)
+Collecting opencv-python-headless (from indra-ocr<2,>=1.1.2->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading opencv_python_headless-4.11.0.86-cp37-abi3-win_amd64.whl.metadata (20 kB)
+Collecting Pillow>=10.0 (from -r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 11))
+  Downloading pillow-10.4.0.tar.gz (46.6 MB)
+     ---------------------------------------- 46.6/46.6 MB 7.9 MB/s  0:00:05
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Requirement already satisfied: platformdirs<5,>=4.3.6 in C:\Users\Daenox\miniconda3\Lib\site-packages (from surya-ocr<0.24.0,>=0.23.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (4.12.3)
+Collecting torchvision<1,>=0.20.0 (from surya-ocr<0.24.0,>=0.23.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading torchvision-0.29.2-py3-none-win_amd64.whl.metadata (5.7 kB)
+Collecting transformers>=5.12.1 (from surya-ocr<0.24.0,>=0.23.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading transformers-5.24.1-py3-none-any.whl.metadata (31 kB)
+Collecting fsspec>=2023.5.0 (from huggingface_hub->indra-ocr<2,>=1.1.2->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+Collecting hf-xet<2.0.0,>=1.6.0 (from huggingface_hub->indra-ocr<2,>=1.1.2->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading hf_xet-1.8.0-cp38-abi3-win_amd64.whl.metadata (4.9 kB)
+Requirement already satisfied: setuptools>=77.0.3 in C:\Users\Daenox\miniconda3\Lib\site-packages (from torch<3,>=2.7.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (84.0.0)
+Collecting sympy>=1.13.3 (from torch<3,>=2.7.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Requirement already satisfied: jinja2 in C:\Users\Daenox\miniconda3\Lib\site-packages (from torch<3,>=2.7.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (3.1.6)
+Requirement already satisfied: colorama in C:\Users\Daenox\miniconda3\Lib\site-packages (from tqdm<5,>=4.66.1->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (0.4.6)
+Requirement already satisfied: cffi>=2.0.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from cryptography>=41.0.5->google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai<3,>=1.40.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (2.1.1)
+Requirement already satisfied: pycparser in C:\Users\Daenox\miniconda3\Lib\site-packages (from cffi>=2.0.0->cryptography>=41.0.5->google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai<3,>=1.40.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (3.0)
+Requirement already satisfied: httpcore2==2.16.2 in C:\Users\Daenox\miniconda3\Lib\site-packages (from httpx2>=2.10.0->mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5)) (2.16.2)
+Requirement already satisfied: truststore>=0.10 in C:\Users\Daenox\miniconda3\Lib\site-packages (from httpx2>=2.10.0->mcp>=1.0.0->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 5)) (0.10.5)
+Collecting cloudpickle>=3.0 (from joblib>=1.4.0->scikit-learn<2,>=1.6.1->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Requirement already satisfied: pyasn1<0.7.0,>=0.6.1 in C:\Users\Daenox\miniconda3\Lib\site-packages (from pyasn1-modules>=0.2.1->google-auth<3.0.0,>=2.56.0->google-auth[requests]<3.0.0,>=2.56.0->google-genai<3,>=1.40.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (0.6.5)
+Requirement already satisfied: iniconfig>=2 in C:\Users\Daenox\miniconda3\Lib\site-packages (from pytest>=7->pytest-cov) (2.3.1)
+Requirement already satisfied: pygments>=2.15 in C:\Users\Daenox\miniconda3\Lib\site-packages (from pytest>=7->pytest-cov) (2.21.0)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch<3,>=2.7.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting tokenizers<0.24.0,>=0.23.1 (from transformers>=5.12.1->surya-ocr<0.24.0,>=0.23.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading tokenizers-0.23.3-cp310-abi3-win_amd64.whl.metadata (10 kB)
+Requirement already satisfied: typer in C:\Users\Daenox\miniconda3\Lib\site-packages (from transformers>=5.12.1->surya-ocr<0.24.0,>=0.23.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (0.27.3)
+Collecting safetensors>=0.8.0 (from transformers>=5.12.1->surya-ocr<0.24.0,>=0.23.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8))
+  Downloading safetensors-0.8.0-cp310-abi3-win_amd64.whl.metadata (4.2 kB)
+Requirement already satisfied: MarkupSafe>=2.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from jinja2->torch<3,>=2.7.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (3.0.3)
+Requirement already satisfied: flatbuffers in C:\Users\Daenox\miniconda3\Lib\site-packages (from onnxruntime->pymupdf) (25.12.19)
+Requirement already satisfied: protobuf>=4.25.8 in C:\Users\Daenox\miniconda3\Lib\site-packages (from onnxruntime->pymupdf) (7.35.1)
+Requirement already satisfied: shellingham>=1.3.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from typer->transformers>=5.12.1->surya-ocr<0.24.0,>=0.23.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (1.5.4)
+Requirement already satisfied: rich>=13.8.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from typer->transformers>=5.12.1->surya-ocr<0.24.0,>=0.23.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (15.0.0)
+Requirement already satisfied: annotated-doc>=0.0.2 in C:\Users\Daenox\miniconda3\Lib\site-packages (from typer->transformers>=5.12.1->surya-ocr<0.24.0,>=0.23.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (0.0.5)
+Requirement already satisfied: markdown-it-py>=2.2.0 in C:\Users\Daenox\miniconda3\Lib\site-packages (from rich>=13.8.0->typer->transformers>=5.12.1->surya-ocr<0.24.0,>=0.23.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (4.2.0)
+Requirement already satisfied: mdurl~=0.1 in C:\Users\Daenox\miniconda3\Lib\site-packages (from markdown-it-py>=2.2.0->rich>=13.8.0->typer->transformers>=5.12.1->surya-ocr<0.24.0,>=0.23.0->marker-pdf>=0.2.6->-r C:/Users/Daenox/.claude/plugins/cache/anthropic-plugin-directory/paper-review-system/2.2.0-6e9a2fb8c4e3/requirements.txt (line 8)) (0.1.2)
+Downloading pytest_cov-7.1.0-py3-none-any.whl (22 kB)
+Downloading jsonschema-4.26.0-py3-none-any.whl (90 kB)
+Using cached pymupdf-2.2-cp311-abi3-win_amd64.whl (63.1 MB)
+Using cached pymupdf4llm-2.2-py3-none-any.whl (1.0 kB)
+Using cached pymupdf_layout-2.2-py3-none-any.whl (1.0 kB)
+Downloading pikepdf-10.18.2-cp314-abi3-win_amd64.whl (4.0 MB)
+   ---------------------------------------- 4.0/4.0 MB 2.5 MB/s  0:00:01
+Downloading pybtex-0.26.1-py3-none-any.whl (126 kB)
+Downloading spylls-0.1.7-py2.py3-none-any.whl (1.5 MB)
+   ---------------------------------------- 1.5/1.5 MB 2.3 MB/s  0:00:00
+Downloading pypdf-7.2.0-py3-none-any.whl (428 kB)
+Downloading scipy-1.18.1-cp314-cp314-win_amd64.whl (37.4 MB)
+   ---------------------------------------- 37.4/37.4 MB 1.5 MB/s  0:00:24
+Downloading pandas-3.1.1-cp314-cp314-win_amd64.whl (10.9 MB)
+   ---------------------------------------- 10.9/10.9 MB 2.4 MB/s  0:00:04
+Downloading matplotlib-3.11.2-cp314-cp314-win_amd64.whl (9.5 MB)
+   ---------------------------------------- 9.5/9.5 MB 890.5 kB/s  0:00:10
+Downloading mcp-2.3.0-py3-none-any.whl (368 kB)
+Downloading mcp_types-2.3.0-py3-none-any.whl (69 kB)
+Downloading marker_pdf-2.2.0-py3-none-any.whl (247 kB)
+Downloading anthropic-0.125.0-py3-none-any.whl (1.2 MB)
+   ---------------------------------------- 1.2/1.2 MB 790.5 kB/s  0:00:01
+Downloading docstring_parser-0.18.0-py3-none-any.whl (22 kB)
+Downloading filetype-1.2.0-py2.py3-none-any.whl (19 kB)
+Downloading ftfy-6.3.1-py3-none-any.whl (44 kB)
+Downloading google_genai-2.34.0-py3-none-any.whl (1.3 MB)
+   ---------------------------------------- 1.3/1.3 MB 540.4 kB/s  0:00:02
+Downloading indra_ocr-1.2.0-py3-none-any.whl (164 kB)
+Downloading jiter-0.19.0-cp314-cp314-win_amd64.whl (225 kB)
+Downloading markdown2-2.5.5-py3-none-any.whl (56 kB)
+Downloading markdownify-1.2.4-py3-none-any.whl (15 kB)
+Downloading beautifulsoup4-4.15.0-py3-none-any.whl (109 kB)
+Downloading openai-2.54.0-py3-none-any.whl (1.7 MB)
+   ---------------------------------------- 1.7/1.7 MB 480.3 kB/s  0:00:03
+Downloading pdftext-0.7.1-py3-none-any.whl (29 kB)
+Downloading pypdfium2-5.10.1-py3-none-win_amd64.whl (3.8 MB)
+   ---------------------------------------- 3.8/3.8 MB 592.2 kB/s  0:00:06
+Downloading rapidfuzz-3.14.6-cp314-cp314-win_amd64.whl (1.8 MB)
+   ---------------------------------------- 1.8/1.8 MB 687.8 kB/s  0:00:02
+Downloading scikit_learn-1.9.1-cp314-cp314-win_amd64.whl (8.4 MB)
+   ---------------------------------------- 8.4/8.4 MB 700.3 kB/s  0:00:11
+Downloading surya_ocr-0.23.0-py3-none-any.whl (211 kB)
+Downloading opencv_python_headless-4.11.0.86-cp37-abi3-win_amd64.whl (39.4 MB)
+   ---------------------------------------- 39.4/39.4 MB 1.2 MB/s  0:00:32
+Downloading filelock-3.32.7-py3-none-any.whl (100 kB)
+Downloading huggingface_hub-1.33.0-py3-none-any.whl (846 kB)
+   ---------------------------------------- 846.4/846.4 kB 2.2 MB/s  0:00:00
+Downloading hf_xet-1.8.0-cp38-abi3-win_amd64.whl (3.9 MB)
+   ---------------------------------------- 3.9/3.9 MB 1.2 MB/s  0:00:03
+Downloading torch-2.15.0-cp314-cp314-win_amd64.whl (126.7 MB)
+   ---------------------------------------- 126.7/126.7 MB 1.3 MB/s  0:01:34
+Downloading torchvision-0.29.2-py3-none-win_amd64.whl (1.4 MB)
+   ---------------------------------------- 1.4/1.4 MB 1.6 MB/s  0:00:00
+Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Downloading contourpy-1.4.0-cp314-cp314-win_amd64.whl (240 kB)
+Downloading coverage-7.17.5-cp314-cp314-win_amd64.whl (232 kB)
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.69.1-cp314-cp314-win_amd64.whl (3.0 MB)
+   ---------------------------------------- 3.0/3.0 MB 1.5 MB/s  0:00:01
+Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading jsonschema_specifications-2025.9.1-py3-none-any.whl (18 kB)
+Downloading kiwisolver-1.5.1-cp314-cp314-win_amd64.whl (72 kB)
+Downloading latexcodec-3.0.1-py3-none-any.whl (18 kB)
+Downloading narwhals-2.29.0-py3-none-any.whl (501 kB)
+Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading pywin32-312-cp314-cp314-win_amd64.whl (7.0 MB)
+   ---------------------------------------- 7.0/7.0 MB 1.6 MB/s  0:00:04
+Downloading referencing-0.37.0-py3-none-any.whl (26 kB)
+Downloading regex-2026.11.25-cp314-cp314-win_amd64.whl (285 kB)
+Downloading rpds_py-2026.9.1-cp314-cp314-win_amd64.whl (222 kB)
+Downloading soupsieve-4.1.3-py3-none-any.whl (59 kB)
+Downloading sse_starlette-3.7.1-py3-none-any.whl (18 kB)
+Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+   ---------------------------------------- 6.3/6.3 MB 901.4 kB/s  0:00:06
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ---------------------------------------- 536.2/536.2 kB 1.7 MB/s  0:00:00
+Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Downloading transformers-5.24.1-py3-none-any.whl (13.6 MB)
+   ---------------------------------------- 13.6/13.6 MB 1.3 MB/s  0:00:10
+Downloading tokenizers-0.23.3-cp310-abi3-win_amd64.whl (2.9 MB)
+   ---------------------------------------- 2.9/2.9 MB 963.4 kB/s  0:00:02
+Downloading safetensors-0.8.0-cp310-abi3-win_amd64.whl (355 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Downloading wcwidth-0.9.5-cp310-abi3-win_amd64.whl (619 kB)
+   ---------------------------------------- 620.0/620.0 kB 977.8 kB/s  0:00:00
+Building wheels for collected packages: bibtexparser, Pillow
+  Building wheel for bibtexparser (pyproject.toml): started
+  Building wheel for bibtexparser (pyproject.toml): finished with status 'done'
+  Created wheel for bibtexparser: filename=bibtexparser-1.4.4-py3-none-any.whl size=43708 sha256=a79bfe78cbf408756c1969baecb29b48325b1fa3fef93c1fe4d49878a6ef6872
+  Stored in directory: c:\users\daenox\appdata\local\pip\cache\wheels\57\1f\36\504a3e7a647cf20cc86d23f6413d8d1a352a2fb7c5d0e36a3c
+  Building wheel for Pillow (pyproject.toml): started
+  Building wheel for Pillow (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Building wheel for Pillow (pyproject.toml) did not run successfully.
+  exit code: 1
+  
+  [284 lines of output]
+  C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\config\_apply_pyprojecttoml.py:82: SetuptoolsDeprecationWarning: `project.license` as a TOML table is deprecated
+  !!
+  
+          ********************************************************************************
+          Please use a simple string containing a SPDX expression for `project.license`. You can also use `project.license-files`. (Both options available on setuptools>=77.0.0).
+  
+          By 2027-Feb-18, you need to update your project and remove deprecated calls
+          or your builds will no longer be supported.
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    corresp(dist, value, root_dir)
+  C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\config\_apply_pyprojecttoml.py:61: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: Historical Permission Notice and Disclaimer (HPND)
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    dist._finalize_license_expression()
+  C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\dist.py:765: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+  
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+  
+          License :: OSI Approved :: Historical Permission Notice and Disclaimer (HPND)
+  
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+  
+  !!
+    self._finalize_license_expression()
+  running bdist_wheel
+  running build
+  running build_py
+  creating build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\BdfFontFile.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\BlpImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\BmpImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\BufrStubImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ContainerIO.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\CurImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\DcxImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\DdsImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\EpsImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ExifTags.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\features.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\FitsImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\FliImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\FontFile.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\FpxImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\FtexImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\GbrImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\GdImageFile.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\GifImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\GimpGradientFile.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\GimpPaletteFile.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\GribStubImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\Hdf5StubImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\IcnsImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\IcoImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\Image.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageChops.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageCms.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageColor.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageDraw.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageDraw2.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageEnhance.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageFile.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageFilter.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageFont.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageGrab.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageMath.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageMode.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageMorph.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageOps.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImagePalette.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImagePath.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageQt.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageSequence.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageShow.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageStat.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageTk.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageTransform.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImageWin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\ImtImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\IptcImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\Jpeg2KImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\JpegImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\JpegPresets.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\McIdasImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\MicImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\MpegImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\MpoImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\MspImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\PaletteFile.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\PalmImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\PcdImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\PcfFontFile.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\PcxImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\PdfImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\PdfParser.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\PixarImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\PngImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\PpmImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\PsdImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\PSDraw.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\PyAccess.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\QoiImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\report.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\SgiImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\SpiderImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\SunImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\TarIO.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\TgaImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\TiffImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\TiffTags.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\WalImageFile.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\WebPImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\WmfImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\XbmImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\XpmImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\XVThumbImagePlugin.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\_binary.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\_deprecate.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\_tkinter_finder.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\_typing.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\_util.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\_version.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\__init__.py -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\__main__.py -> build\lib.win-amd64-cpython-314\PIL
+  running egg_info
+  writing src\pillow.egg-info\PKG-INFO
+  writing dependency_links to src\pillow.egg-info\dependency_links.txt
+  writing requirements to src\pillow.egg-info\requires.txt
+  writing top-level names to src\pillow.egg-info\top_level.txt
+  reading manifest file 'src\pillow.egg-info\SOURCES.txt'
+  reading manifest template 'MANIFEST.in'
+  warning: no files found matching '*.c'
+  warning: no files found matching '*.h'
+  warning: no files found matching '*.sh'
+  warning: no files found matching '*.txt'
+  warning: no files found matching '.flake8'
+  warning: no previously-included files found matching '.appveyor.yml'
+  warning: no previously-included files found matching '.clang-format'
+  warning: no previously-included files found matching '.coveragerc'
+  warning: no previously-included files found matching '.editorconfig'
+  warning: no previously-included files found matching '.readthedocs.yml'
+  warning: no previously-included files found matching 'codecov.yml'
+  warning: no previously-included files found matching 'renovate.json'
+  warning: no previously-included files matching '.git*' found anywhere in distribution
+  warning: no previously-included files matching '*.so' found anywhere in distribution
+  no previously-included directories found matching '.ci'
+  no previously-included directories found matching 'wheels'
+  adding license file 'LICENSE'
+  writing manifest file 'src\pillow.egg-info\SOURCES.txt'
+  copying src\PIL\_imaging.pyi -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\_imagingcms.pyi -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\_imagingft.pyi -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\_imagingmath.pyi -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\_imagingmorph.pyi -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\_webp.pyi -> build\lib.win-amd64-cpython-314\PIL
+  copying src\PIL\py.typed -> build\lib.win-amd64-cpython-314\PIL
+  running build_ext
+  
+  
+  The headers or library files could not be found for zlib,
+  a required dependency when compiling Pillow from source.
+  
+  Please see the install instructions at:
+     https://pillow.readthedocs.io/en/latest/installation/basic-installation.html
+  
+  Traceback (most recent call last):
+    File "<string>", line 1012, in <module>
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\__init__.py", line 117, in setup
+      return distutils.core.setup(**attrs)  # type: ignore[return-value]
+             ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 168, in setup
+      return run_commands(dist)
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\_distutils\core.py", line 184, in run_commands
+      dist.run_commands()
+      ~~~~~~~~~~~~~~~~~^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1028, in run_commands
+      self.run_command(cmd)
+      ~~~~~~~~~~~~~~~~^^^^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\dist.py", line 1106, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1047, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\command\bdist_wheel.py", line 454, in run
+      self.run_command("build")
+      ~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 342, in run_command
+      self.distribution.run_command(command)
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\dist.py", line 1106, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1047, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\_distutils\command\build.py", line 137, in run
+      self.run_command(cmd_name)
+      ~~~~~~~~~~~~~~~~^^^^^^^^^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\_distutils\cmd.py", line 342, in run_command
+      self.distribution.run_command(command)
+      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\dist.py", line 1106, in run_command
+      super().run_command(command)
+      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\_distutils\dist.py", line 1047, in run_command
+      cmd_obj.run()
+      ~~~~~~~~~~~^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\command\build_ext.py", line 108, in run
+      _build_ext.run(self)
+      ~~~~~~~~~~~~~~^^^^^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\_distutils\command\build_ext.py", line 382, in run
+      self.build_extensions()
+      ~~~~~~~~~~~~~~~~~~~~~^^
+    File "<string>", line 829, in build_extensions
+  RequiredDependencyException: zlib
+  
+  During handling of the above exception, another exception occurred:
+  
+  Traceback (most recent call last):
+    File "C:\Users\Daenox\miniconda3\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 389, in <module>
+      main()
+      ~~~~^^
+    File "C:\Users\Daenox\miniconda3\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 373, in main
+      json_out["return_val"] = hook(**hook_input["kwargs"])
+                               ~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\Daenox\miniconda3\Lib\site-packages\pip\_vendor\pyproject_hooks\_in_process\_in_process.py", line 280, in build_wheel
+      return _build_backend().build_wheel(
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+          wheel_directory, config_settings, metadata_directory
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      )
+      ^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-install-do6i1bcg\pillow_72304ed9205b471cad8c3953a6440827\_custom_build\backend.py", line 26, in build_wheel
+      return super().build_wheel(wheel_directory, config_settings, metadata_directory)
+             ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\build_meta.py", line 441, in build_wheel
+      return _build(['bdist_wheel', '--dist-info-dir', str(metadata_directory)])
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\build_meta.py", line 429, in _build
+      return self._build_with_temp_dir(
+             ~~~~~~~~~~~~~~~~~~~~~~~~~^
+          cmd,
+          ^^^^
+      ...<3 lines>...
+          self._arbitrary_args(config_settings),
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+      )
+      ^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\build_meta.py", line 410, in _build_with_temp_dir
+      self.run_setup()
+      ~~~~~~~~~~~~~~^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-install-do6i1bcg\pillow_72304ed9205b471cad8c3953a6440827\_custom_build\backend.py", line 20, in run_setup
+      return super().run_setup(setup_script)
+             ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+    File "C:\Users\Daenox\AppData\Local\Temp\pip-build-env-vgmcdzjj\overlay\Lib\site-packages\setuptools\build_meta.py", line 317, in run_setup
+      exec(code, locals())  # noqa: S102 # exec is intentional here
+      ~~~~^^^^^^^^^^^^^^^^
+    File "<string>", line 1028, in <module>
+  RequiredDependencyException:
+  
+  The headers or library files could not be found for zlib,
+  a required dependency when compiling Pillow from source.
+  
+  Please see the install instructions at:
+     https://pillow.readthedocs.io/en/latest/installation/basic-installation.html
+  
+  
+  <string>:50: RuntimeWarning: Pillow 10.4.0 does not support Python 3.14 and does not provide prebuilt Windows binaries. We do not recommend building from source on Windows.
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for Pillow
+Successfully built bibtexparser
+Failed to build Pillow
+error: failed-wheel-build-for-install
+
+Failed to build installable wheels for some pyproject.toml based projects
+
+Pillow
+PIP_EXIT=1

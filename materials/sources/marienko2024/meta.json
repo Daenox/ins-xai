@@ -1,0 +1,55 @@
+{
+  "key": "marienko2024",
+  "type": "inproceedings",
+  "title": "Artificial intelligence literacy in secondary education: methodological approaches and challenges",
+  "authors": [
+    {
+      "family": "Marienko",
+      "given": "Maiia V."
+    },
+    {
+      "family": "Semerikov",
+      "given": "Serhiy O."
+    },
+    {
+      "family": "Markova",
+      "given": "Oksana M."
+    }
+  ],
+  "year": 2024,
+  "container": "CEUR Workshop Proceedings, Vol-3679: Proceedings of the 11th Workshop on Cloud Technologies in Education (CTE 2023)",
+  "volume": "",
+  "issue": "",
+  "pages": "87-97",
+  "publisher": "CEUR-WS.org",
+  "doi": "10.55056/ceur-ws.org/vol-3679/paper21.pdf",
+  "url": "https://doi.org/10.55056/ceur-ws.org/vol-3679/paper21.pdf",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "ua-sci",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; oa-pdf https://doi.org/10.55056/ceur-ws.org/vol-3679/paper21.pdf (publishedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "f50435cb8e322238131cd5a35403d99b98b1f0c08633423424d512a721fbc45c",
+      "size": 1578884
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:20+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'Workshop on Cloud Technologies in Education (CTE)' (venue/series name, not checked)"
+    ]
+  }
+}

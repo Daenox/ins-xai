@@ -1,0 +1,47 @@
+{
+  "key": "kohn2019",
+  "type": "inproceedings",
+  "title": "The Error Behind The Message: Finding the Cause of Error Messages in Python",
+  "authors": [
+    {
+      "family": "Kohn",
+      "given": "Tobias"
+    }
+  ],
+  "year": 2019,
+  "container": "Proceedings of the 50th ACM Technical Symposium on Computer Science Education",
+  "volume": "",
+  "issue": "",
+  "pages": "524-530",
+  "publisher": "ACM",
+  "doi": "10.1145/3287324.3287381",
+  "url": "https://doi.org/10.1145/3287324.3287381",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "age-novice",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; local file kohn2019.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "0b11367a3bb3b416a5723c2939d72d6b1f0d35e8c507c38c4e4bd2929500ca6c",
+      "size": 1432951
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:11+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'ACM Technical Symposium on Computer Science Education (SIGCSE)' (venue/series name, not checked)"
+    ]
+  }
+}

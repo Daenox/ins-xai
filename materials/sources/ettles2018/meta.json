@@ -1,0 +1,55 @@
+{
+  "key": "ettles2018",
+  "type": "inproceedings",
+  "title": "Common logic errors made by novice programmers",
+  "authors": [
+    {
+      "family": "Ettles",
+      "given": "Andrew"
+    },
+    {
+      "family": "Luxton-Reilly",
+      "given": "Andrew"
+    },
+    {
+      "family": "Denny",
+      "given": "Paul"
+    }
+  ],
+  "year": 2018,
+  "container": "Proceedings of the 20th Australasian Computing Education Conference",
+  "volume": "",
+  "issue": "",
+  "pages": "83-89",
+  "publisher": "ACM",
+  "doi": "10.1145/3160489.3160493",
+  "url": "https://doi.org/10.1145/3160489.3160493",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "age-novice",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; local file ettles2018.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "f5279266448110f0c3dac33367b6f1ff4b135f4faf6b273b3f694f8c81d025d4",
+      "size": 1063236
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:52+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'Australasian Computing Education Conference' (venue/series name, not checked)"
+    ]
+  }
+}

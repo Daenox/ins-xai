@@ -1,0 +1,60 @@
+{
+  "key": "kobylnyk2022",
+  "type": "article",
+  "title": "Python як засіб навчання основ алгоритмізації у закладах загальної середньої освіти",
+  "authors": [
+    {
+      "family": "Кобильник",
+      "given": "Тарас Петрович"
+    },
+    {
+      "family": "Сікора",
+      "given": "Оксана Володимирівна"
+    },
+    {
+      "family": "Жидик",
+      "given": "Володимир Богданович"
+    },
+    {
+      "family": "Шаран",
+      "given": "Олександра Василівна"
+    }
+  ],
+  "year": 2022,
+  "container": "Information Technologies and Learning Tools",
+  "volume": "89",
+  "issue": "3",
+  "pages": "16-32",
+  "publisher": "Institute for Digitalisation of Education of the National Academy of Educational Sciences of Ukraine",
+  "doi": "10.33407/itlt.v89i3.4896",
+  "url": "https://doi.org/10.33407/itlt.v89i3.4896",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "ua-sci",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; oa-pdf https://journal.iitta.gov.ua/index.php/itlt/article/download/4896/2032 (publishedVersion, title confirmed on first pages); title case normalised to sentence case at the author's request (2026-12-02; the journal prints it in capitals); 2026-12-02 (bib-r1, R1-038): sorttitle with «Python» spelled «Пайтон» so the entry (4 authors: heading = title) sorts under П in the Cyrillic block instead of first (Latin P sorts before Cyrillic); sorting only, the printed title is unchanged",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "e8f04da109bb5141ec1c8f77e9324f97523a8af364956243669135a2061870d4",
+      "size": 933264
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:10+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "sorttitle": "Пайтон як засіб навчання основ алгоритмізації у закладах загальної середньої освіти"
+}

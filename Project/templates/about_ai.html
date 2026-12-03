@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Як працює ШІ{% endblock %}
+
+{# E0 (xai-design §8): сторінка публічна; значення беруться з живої конфігурації під час запиту #}
+{% block content %}
+<div class="max-w-3xl mx-auto space-y-5">
+    <h1 class="text-2xl font-bold">Як працює ШІ</h1>
+    <p class="text-slate-600">Тут розповідано простими словами, як система оцінює, радить завдання й користується штучним інтелектом.
+        Усі значення на сторінці беруться з поточних налаштувань системи.</p>
+
+    {% for s in pupil %}
+    <section id="{{ s['id'] }}" class="bg-white rounded-lg shadow p-5 space-y-2">
+        <h2 class="text-lg font-semibold">{{ s['title'] }}</h2>
+        {% for text in s['paragraphs'] %}<p>{{ text }}</p>{% endfor %}
+        {% if s['items'] %}
+        <ul class="list-disc pl-5 space-y-1">{% for text in s['items'] %}<li>{{ text }}</li>{% endfor %}</ul>
+        {% endif %}
+        {% for l in s['lists'] %}
+            <p class="font-medium pt-1">{{ l['title'] }}</p>
+            <ul class="list-disc pl-5 space-y-1">{% for text in l['items'] %}<li>{{ text }}</li>{% endfor %}</ul>
+        {% endfor %}
+
+        {% set t = teacher[s['id']] %}
+        <details class="border-t pt-2 mt-2 text-sm text-slate-700">
+            <summary class="cursor-pointer text-indigo-700">Для вчителів і батьків — докладніше</summary>
+            <div class="mt-2 space-y-2">
+                {% for text in t['paragraphs'] %}<p>{{ text }}</p>{% endfor %}
+                {% if t['items'] %}
+                <ul class="list-disc pl-5 space-y-1">{% for text in t['items'] %}<li>{{ text }}</li>{% endfor %}</ul>
+                {% endif %}
+            </div>
+        </details>
+    </section>
+    {% endfor %}
+
+    <p class="text-xs text-slate-500">Версія налаштувань (хеш конфігурації): <code>{{ config_hash }}</code>.
+        Той самий хеш записано в кожному записі рішення на сторінці вчителя.</p>
+</div>
+{% endblock %}

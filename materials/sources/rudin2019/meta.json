@@ -1,0 +1,47 @@
+{
+  "key": "rudin2019",
+  "type": "article",
+  "title": "Stop explaining black box machine learning models for high stakes decisions and use interpretable models instead",
+  "authors": [
+    {
+      "family": "Rudin",
+      "given": "Cynthia"
+    }
+  ],
+  "year": 2019,
+  "container": "Nature Machine Intelligence",
+  "volume": "1",
+  "issue": "5",
+  "pages": "206-215",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1038/s42256-019-0048-x",
+  "url": "https://doi.org/10.1038/s42256-019-0048-x",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; title confirmed on first pages); oa-pdf https://arxiv.org/pdf/1811.10154 (acceptedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "cfaa96d39b6508de2ca18683fa7977fed30feaf3a0e31e97d7afe6d6d7b6792b",
+      "size": 1353896
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:35+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

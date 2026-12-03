@@ -1,0 +1,55 @@
+{
+  "key": "swidan2018",
+  "type": "inproceedings",
+  "title": "Programming Misconceptions for School Students",
+  "authors": [
+    {
+      "family": "Swidan",
+      "given": "Alaaeddin"
+    },
+    {
+      "family": "Hermans",
+      "given": "Felienne"
+    },
+    {
+      "family": "Smit",
+      "given": "Marileen"
+    }
+  ],
+  "year": 2018,
+  "container": "Proceedings of the 2018 ACM Conference on International Computing Education Research",
+  "volume": "",
+  "issue": "",
+  "pages": "151-159",
+  "publisher": "ACM",
+  "doi": "10.1145/3230977.3230995",
+  "url": "https://doi.org/10.1145/3230977.3230995",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "age-novice",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; local file swidan2018.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "8eb58b32c4ffba880ba3eee505c1fe5d5128560e365e575d578ee85c04807acd",
+      "size": 2692052
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:44+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'ACM Conference on International Computing Education Research (ICER)' (venue/series name, not checked)"
+    ]
+  }
+}

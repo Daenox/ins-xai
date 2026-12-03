@@ -1,0 +1,51 @@
+{
+  "key": "bull2016",
+  "type": "article",
+  "title": "SMILI☺: a Framework for Interfaces to Learning Data in Open Learner Models, Learning Analytics and Related Fields",
+  "authors": [
+    {
+      "family": "Bull",
+      "given": "Susan"
+    },
+    {
+      "family": "Kay",
+      "given": "Judy"
+    }
+  ],
+  "year": 2016,
+  "container": "International Journal of Artificial Intelligence in Education",
+  "volume": "26",
+  "issue": "1",
+  "pages": "293-331",
+  "publisher": "Elsevier BV",
+  "doi": "10.1007/s40593-015-0090-8",
+  "url": "https://doi.org/10.1007/s40593-015-0090-8",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xaied",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; oa-pdf https://link.springer.com/content/pdf/10.1007/s40593-015-0090-8.pdf (publishedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "d2949553c961c4bf552a6f749550b51edc59b64b5be1ad88493d79038924424f",
+      "size": 3251003
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:42+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

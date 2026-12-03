@@ -1,0 +1,171 @@
+{% extends "base.html" %}
+{% block title %}Адміністрування{% endblock %}
+
+{% macro class_options(selected_id) -%}
+    <option value="">— без класу —</option>
+    {% for c in classes %}
+        <option value="{{ c.id }}" {% if c.id == selected_id %}selected{% endif %}>{{ c.name }}</option>
+    {% endfor %}
+{%- endmacro %}
+
+{% block content %}
+<div class="space-y-6">
+
+    <!-- Статистика -->
+    <section class="grid grid-cols-2 md:grid-cols-5 gap-4">
+        {% for label, value in [
+            ("Користувачів", stats.users),
+            ("Класів", stats.classes),
+            ("Курсів", stats.topics),
+            ("Виконано завдань", stats.tasks_done),
+            ("Запитів до ШІ", stats.ai_requests),
+        ] %}
+        <div class="bg-white rounded-lg shadow p-4">
+            <p class="text-sm text-slate-500">{{ label }}</p>
+            <p class="text-3xl font-bold text-indigo-700">{{ value }}</p>
+        </div>
+        {% endfor %}
+    </section>
+
+    <!-- Редагування користувача -->
+    {% if edit_user %}
+    <section id="edit" class="bg-white rounded-lg shadow p-5 ring-2 ring-indigo-400">
+        <div class="flex items-center justify-between mb-3">
+            <h2 class="text-lg font-semibold">Редагування: {{ edit_user.username }}</h2>
+            <a href="{{ url_for('admin') }}" class="text-sm text-slate-500 hover:underline">Скасувати</a>
+        </div>
+        <form method="post" action="{{ url_for('admin_edit_user', user_id=edit_user.id) }}"
+              class="grid sm:grid-cols-2 lg:grid-cols-5 gap-3 items-end"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <label class="text-sm">Логін
+                <input name="username" value="{{ edit_user.username }}" required class="w-full border rounded px-3 py-2 mt-1">
+            </label>
+            <label class="text-sm">Новий пароль
+                <input name="password" type="password" placeholder="не змінювати" class="w-full border rounded px-3 py-2 mt-1">
+            </label>
+            <label class="text-sm">Роль
+                <select name="role" class="w-full border rounded px-3 py-2 mt-1" {% if edit_user.id == g.user.id %}disabled title="Власну роль змінити не можна"{% endif %}>
+                    {% for r in roles %}<option value="{{ r }}" {% if r == edit_user.role %}selected{% endif %}>{{ r }}</option>{% endfor %}
+                </select>
+            </label>
+            <label class="text-sm">Клас
+                <select name="class_id" class="w-full border rounded px-3 py-2 mt-1">{{ class_options(edit_user.class_id) }}</select>
+            </label>
+            <button class="bg-indigo-600 hover:bg-indigo-700 text-white rounded px-4 py-2">Зберегти</button>
+        </form>
+    </section>
+    {% endif %}
+
+    <div class="grid lg:grid-cols-3 gap-6">
+        <!-- Список користувачів -->
+        <section class="lg:col-span-2 bg-white rounded-lg shadow p-5">
+            <h2 class="text-lg font-semibold mb-3">Користувачі</h2>
+            <div class="overflow-x-auto">
+                <table class="min-w-full text-sm">
+                    <thead>
+                        <tr class="border-b text-left">
+                            <th class="py-2 pr-4">ID</th>
+                            <th class="py-2 pr-4">Логін</th>
+                            <th class="py-2 pr-4">Роль</th>
+                            <th class="py-2 pr-4">Клас</th>
+                            <th class="py-2"></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for u in users %}
+                        <tr class="border-b {% if edit_user and edit_user.id == u.id %}bg-indigo-50{% endif %}">
+                            <td class="py-2 pr-4 text-slate-500">{{ u.id }}</td>
+                            <td class="py-2 pr-4 font-medium">
+                                {{ u.username }}{% if u.id == g.user.id %} <span class="text-slate-400">(це ви)</span>{% endif %}
+                            </td>
+                            <td class="py-2 pr-4">{{ u.role }}</td>
+                            <td class="py-2 pr-4">{{ u.class_name or '—' }}</td>
+                            <td class="py-2 text-right whitespace-nowrap">
+                                <a href="{{ url_for('admin', edit=u.id) }}#edit"
+                                   class="inline-block bg-slate-100 hover:bg-slate-200 rounded px-3 py-1">✏️ Редагувати</a>
+                                {% if u.id != g.user.id %}
+                                <form method="post" action="{{ url_for('admin_delete_user', user_id=u.id) }}" class="inline"
+                                      onsubmit="return confirm('Видалити користувача {{ u.username }} разом з його прогресом і чатом?')"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                                    <button class="text-rose-600 hover:underline ml-2">Видалити</button>
+                                </form>
+                                {% endif %}
+                            </td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <div class="space-y-6">
+            <!-- Створення користувача -->
+            <section class="bg-white rounded-lg shadow p-5">
+                <h2 class="text-lg font-semibold mb-3">Новий користувач</h2>
+                <form method="post" action="{{ url_for('admin_create_user') }}" class="space-y-3"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <input name="username" placeholder="Логін" required class="w-full border rounded px-3 py-2">
+                    <input name="password" type="password" placeholder="Пароль" required class="w-full border rounded px-3 py-2">
+                    <select name="role" class="w-full border rounded px-3 py-2">
+                        {% for r in roles %}<option value="{{ r }}">{{ r }}</option>{% endfor %}
+                    </select>
+                    <select name="class_id" class="w-full border rounded px-3 py-2">{{ class_options(None) }}</select>
+                    <button class="w-full bg-indigo-600 hover:bg-indigo-700 text-white rounded py-2">Створити</button>
+                </form>
+            </section>
+
+            <!-- Класи -->
+            <section class="bg-white rounded-lg shadow p-5">
+                <h2 class="text-lg font-semibold mb-3">Класи</h2>
+                <ul class="text-sm divide-y mb-3">
+                    {% for c in classes %}
+                    <li class="py-2 flex flex-wrap items-center justify-between gap-2">
+                        <span><b>{{ c.name }}</b> <span class="text-slate-500">— {{ c.students }} учн.</span></span>
+                        <!-- Учитель класу: бачить і переводить лише учнів своїх класів -->
+                        <form method="post" action="{{ url_for('admin_set_class_teacher', class_id=c.id) }}">
+                            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                            <select name="teacher_id" onchange="this.form.submit()" title="Учитель класу"
+                                    class="border rounded px-1 py-0.5">
+                                <option value="">— без учителя —</option>
+                                {% for t in teachers %}
+                                    <option value="{{ t.id }}" {% if t.id == c.teacher_id %}selected{% endif %}>{{ t.username }}</option>
+                                {% endfor %}
+                            </select>
+                        </form>
+                        <form method="post" action="{{ url_for('admin_delete_class', class_id=c.id) }}"
+                              onsubmit="return confirm('Видалити клас {{ c.name }}? Учні залишаться без класу.')"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                            <button class="text-rose-600 hover:underline">Видалити</button>
+                        </form>
+                    </li>
+                    {% else %}
+                    <li class="py-2 text-slate-500">Класів ще немає.</li>
+                    {% endfor %}
+                </ul>
+                <form method="post" action="{{ url_for('admin_add_class') }}" class="flex gap-2"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <input name="name" placeholder="Напр. 10-А" required class="flex-1 border rounded px-3 py-2">
+                    <button class="bg-indigo-600 hover:bg-indigo-700 text-white rounded px-4">Додати</button>
+                </form>
+            </section>
+
+            <!-- Розподіл ролей -->
+            <section class="bg-white rounded-lg shadow p-5">
+                <h2 class="text-lg font-semibold mb-3">Ролі</h2>
+                <canvas id="rolesChart" height="200"></canvas>
+            </section>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+const roles = {{ stats.users_by_role | tojson }};
+new Chart(document.getElementById("rolesChart"), {
+    type: "doughnut",
+    data: {
+        labels: Object.keys(roles),
+        datasets: [{
+            data: Object.values(roles),
+            backgroundColor: ["#4f46e5", "#10b981", "#f59e0b"],
+        }],
+    },
+});
+</script>
+{% endblock %}

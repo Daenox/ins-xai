@@ -1,0 +1,705 @@
+{
+ "schema_version": "1.0",
+ "instrument_id": "R1-P07",
+ "round": "R1",
+ "track": "A",
+ "panelist_id": "P07",
+ "language": "uk",
+ "scale": {
+  "question": "Наскільки доцільним є описане рішення для інтелектуальної навчальної системи з інформатики для учнів 7–9 класів?",
+  "points": [
+   {
+    "value": 1,
+    "label": "Зовсім недоцільно",
+    "description": "Рішення не варто застосовувати: його недоліки або ризики неприйнятні."
+   },
+   {
+    "value": 2,
+    "label": "Радше недоцільно",
+    "description": "Недоліки рішення переважають його переваги."
+   },
+   {
+    "value": 3,
+    "label": "Ні доцільно, ні недоцільно",
+    "description": "Переваги й недоліки рішення приблизно врівноважені."
+   },
+   {
+    "value": 4,
+    "label": "Радше доцільно",
+    "description": "Переваги рішення переважають його недоліки."
+   },
+   {
+    "value": 5,
+    "label": "Цілком доцільно",
+    "description": "Рішення варто застосовувати в запропонованому вигляді; суттєвих недоліків не виявлено."
+   }
+  ]
+ },
+ "limits": {
+  "comment_max": 600,
+  "main_risk_min": 20,
+  "main_risk_max": 600,
+  "what_to_change_min": 20,
+  "what_to_change_max": 600,
+  "new_items_max": 3,
+  "new_item_text_min": 10,
+  "new_item_text_max": 300,
+  "new_item_rationale_max": 300
+ },
+ "reading_order": [
+  "00-instructions.md",
+  "01-context.md",
+  "P2.md",
+  "P7.md",
+  "P3.md",
+  "P6.md",
+  "P5.md",
+  "P4.md",
+  "P1.md"
+ ],
+ "proposals": [
+  {
+   "proposal_id": "P2",
+   "position": 1,
+   "title": "Критерії вибору навчального змісту та обрані теми",
+   "packet_file": "P2.md",
+   "items": [
+    {
+     "item_id": "P2.5",
+     "position": 1,
+     "text": "Система охоплює ланцюжок тем «Розгалуження» (7 клас), «Повторення» (7 клас) і «Опрацювання списків як наборів однотипних об’єктів» (9 клас).",
+     "origin": "initial",
+     "packet_refs": [
+      "P2-§1.8"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P2.4",
+     "position": 2,
+     "text": "Обирають 2–3 теми, що за всіма чотирма варіантами підрахунку входять до трійки найвищих.",
+     "origin": "initial",
+     "packet_refs": [
+      "P2-§1.7"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P2.6",
+     "position": 3,
+     "text": "Вебзміст (HTML і CSS) оцінюють за тими самими критеріями й порогами, що й інші змістові лінії, без окремого критерію для вебдизайну.",
+     "origin": "initial",
+     "packet_refs": [
+      "P2-§1.9"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P2.2",
+     "position": 4,
+     "text": "Сумарний бал теми – сума балів за шістьма критеріями (K1–K5 і K7) з однаковими вагами, кожен за шкалою 0–3.",
+     "origin": "initial",
+     "packet_refs": [
+      "P2-§1.3",
+      "P2-§1.4"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P2.1",
+     "position": 5,
+     "text": "Теми порівнюють у два етапи: спершу змістові лінії Державного стандарту, потім теми всередині лінії, що перемогла.",
+     "origin": "initial",
+     "packet_refs": [
+      "P2-§1.6"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P2.3",
+     "position": 6,
+     "text": "Тему вилучають незалежно від суми балів, якщо за перевірюваністю, діагностованістю помилок, нормативною вагою чи здійсненністю вона має менше 2 балів.",
+     "origin": "initial",
+     "packet_refs": [
+      "P2-§1.5"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    }
+   ],
+   "own_previous": null,
+   "panel_risks": null
+  },
+  {
+   "proposal_id": "P7",
+   "position": 2,
+   "title": "Приватність, етика, прозорість і людський нагляд",
+   "packet_file": "P7.md",
+   "items": [
+    {
+     "item_id": "P7.1",
+     "position": 1,
+     "text": "Перед надсиланням тексту учня мовній моделі сервер замінює в ньому адреси електронної пошти, номери телефонів і відомі імена позначкою «[приховано]».",
+     "origin": "initial",
+     "packet_refs": [
+      "P7-§1.1"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P7.3",
+     "position": 2,
+     "text": "Сторінка «Як працює ШІ» показує поточні значення налаштувань, узяті з робочої конфігурації системи.",
+     "origin": "initial",
+     "packet_refs": [
+      "P7-§1.3"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P7.5",
+     "position": 3,
+     "text": "До кожного запиту мовній моделі сервер додає повне ім’я учня та назву його класу.",
+     "origin": "initial",
+     "packet_refs": [
+      "P7-§1.3"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P7.4",
+     "position": 4,
+     "text": "Учитель бачить для кожного учня своїх класів повний розрахунок оцінок, записи рішень, спроби з кодом і листування з тьютором.",
+     "origin": "initial",
+     "packet_refs": [
+      "P7-§1.4"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P7.2",
+     "position": 5,
+     "text": "Перед першим використанням кожен користувач бачить повідомлення про використання ШІ в системі й підтверджує, що прочитав його.",
+     "origin": "initial",
+     "packet_refs": [
+      "P7-§1.2"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P7.6",
+     "position": 6,
+     "text": "Учитель може призначити учневі своїх класів завдання замість рекомендованого системою.",
+     "origin": "initial",
+     "packet_refs": [
+      "P7-§1.6"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    }
+   ],
+   "own_previous": null,
+   "panel_risks": null
+  },
+  {
+   "proposal_id": "P3",
+   "position": 3,
+   "title": "Модель пояснень E0–E5 і політика позначення",
+   "packet_file": "P3.md",
+   "items": [
+    {
+     "item_id": "P3.6",
+     "position": 1,
+     "text": "Для рекомендованого завдання учень може відкрити причину, чому система не рекомендувала будь-яке інше завдання курсу.",
+     "origin": "initial",
+     "packet_refs": [
+      "P3-§1.5"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P3.1",
+     "position": 2,
+     "text": "Пояснення кожного детермінованого рішення система формує лише із запису того самого обчислення, за яким ухвалено це рішення.",
+     "origin": "initial",
+     "packet_refs": [
+      "P3-§1.2"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P3.3",
+     "position": 3,
+     "text": "Пояснення того самого рішення для учня й для вчителя різні: учень бачить назву рівня, причину й наступний крок, учитель – повний покроковий розрахунок.",
+     "origin": "initial",
+     "packet_refs": [
+      "P3-§1.4"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P3.4",
+     "position": 4,
+     "text": "Учням 7 класу рівень опанування пояснюють через значення параметрів моделі, наприклад імовірність помилки через неуважність 0,10 і вгадування 0,20.",
+     "origin": "initial",
+     "packet_refs": [
+      "P3-§1.1"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P3.5",
+     "position": 5,
+     "text": "Кожна частина пояснення для учня має до двох речень, а кожне речення – до 25 слів.",
+     "origin": "initial",
+     "packet_refs": [
+      "P3-§1.4"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P3.7",
+     "position": 6,
+     "text": "Текст діагнозу помилки для учня починається з назви класу помилки: синтаксична, логічна або помилка під час виконання.",
+     "origin": "initial",
+     "packet_refs": [
+      "P3-§1.6"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P3.2",
+     "position": 7,
+     "text": "Кожну відповідь мовної моделі в чаті супроводжує постійно видимий напис «Згенеровано ШІ, може бути неточним».",
+     "origin": "initial",
+     "packet_refs": [
+      "P3-§1.7"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    }
+   ],
+   "own_previous": null,
+   "panel_risks": null
+  },
+  {
+   "proposal_id": "P6",
+   "position": 4,
+   "title": "Методика використання системи на уроках",
+   "packet_file": "P6.md",
+   "items": [
+    {
+     "item_id": "P6.4",
+     "position": 1,
+     "text": "На уроках учні вчаться розрізняти пояснення, складені правилами системи, і позначені відповіді ШІ-тьютора за написами та способом перевірки.",
+     "origin": "initial",
+     "packet_refs": [
+      "P6-§1.5"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P6.6",
+     "position": 2,
+     "text": "Тривалість етапу роботи з ШІ-тьютором зростає від 7 до 9 класу.",
+     "origin": "initial",
+     "packet_refs": [
+      "P6-§1.7"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P6.7",
+     "position": 3,
+     "text": "Під час самостійної роботи учнів учитель визначає за оглядом класу в системі, кому першому потрібна індивідуальна допомога.",
+     "origin": "initial",
+     "packet_refs": [
+      "P6-§1.8"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P6.2",
+     "position": 4,
+     "text": "Учень звертається до ШІ-тьютора лише після того, як створив і запустив власну першу версію програми.",
+     "origin": "initial",
+     "packet_refs": [
+      "P6-§1.3"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P6.1",
+     "position": 5,
+     "text": "Урок практики із системою містить етап парного або фронтального обговорення одного пояснення системи.",
+     "origin": "initial",
+     "packet_refs": [
+      "P6-§1.2"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P6.5",
+     "position": 6,
+     "text": "Рівні опанування із системи вчитель використовує лише для формувального оцінювання, а не для виставлення оцінок.",
+     "origin": "initial",
+     "packet_refs": [
+      "P6-§1.6"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P6.3",
+     "position": 7,
+     "text": "Перед відкриттям пояснення учень записує власний прогноз вердикту перевірки або типу помилки.",
+     "origin": "initial",
+     "packet_refs": [
+      "P6-§1.4"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    }
+   ],
+   "own_previous": null,
+   "panel_risks": null
+  },
+  {
+   "proposal_id": "P5",
+   "position": 5,
+   "title": "Запобіжники ШІ-тьютора та тьютор на правилах",
+   "packet_file": "P5.md",
+   "items": [
+    {
+     "item_id": "P5.6",
+     "position": 1,
+     "text": "Сервер позначає межі тексту учня в запиті до мовної моделі випадковими маркерами, новими для кожного запиту.",
+     "origin": "initial",
+     "packet_refs": [
+      "P5-§1.7"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P5.7",
+     "position": 2,
+     "text": "Коли мовна модель недоступна або її відповідь відхилено, у чаті відповідає тьютор на правилах із написом «Підказка системи (без ШІ)».",
+     "origin": "initial",
+     "packet_refs": [
+      "P5-§1.9"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P5.2",
+     "position": 3,
+     "text": "Напис «Згенеровано ШІ, може бути неточним» прибирають з відповіді тьютора, коли самооцінка впевненості мовної моделі перевищує 90 %.",
+     "origin": "initial",
+     "packet_refs": [
+      "P5-§1.3"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P5.5",
+     "position": 4,
+     "text": "Сервер блокує відповідь тьютора з ознаками готового розв’язку: понад 3 рядки коду, схожість з еталонним розв’язком або вивід прихованого тесту.",
+     "origin": "initial",
+     "packet_refs": [
+      "P5-§1.6"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P5.3",
+     "position": 5,
+     "text": "Перед показом відповіді учневі сервер перевіряє її посилання на дані пакета та на рядки коду учня.",
+     "origin": "initial",
+     "packet_refs": [
+      "P5-§1.4"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P5.1",
+     "position": 6,
+     "text": "Мовна модель отримує лише пакет даних для тьютора про поточне завдання, повідомлення учня та останні 6 обмінів репліками в цій темі.",
+     "origin": "initial",
+     "packet_refs": [
+      "P5-§1.2"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P5.4",
+     "position": 7,
+     "text": "Підказки тьютора мають чотири рівні: рівень 2 доступний після однієї відповіді тьютора, рівень 3 – після двох відповідей і невдалої спроби, рівень 4 – після трьох відповідей і двох невдалих спроб.",
+     "origin": "initial",
+     "packet_refs": [
+      "P5-§1.5"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    }
+   ],
+   "own_previous": null,
+   "panel_risks": null
+  },
+  {
+   "proposal_id": "P4",
+   "position": 6,
+   "title": "Модель учня (BKT) і правила вибору завдання",
+   "packet_file": "P4.md",
+   "items": [
+    {
+     "item_id": "P4.1",
+     "position": 1,
+     "text": "Рівень опанування кожного поняття оцінює модель баєсівського відстеження знань (BKT) із чотирма параметрами й без забування.",
+     "origin": "initial",
+     "packet_refs": [
+      "P4-§1.1"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P4.5",
+     "position": 2,
+     "text": "Після 5 невдалих різних спроб поспіль у неопанованому понятті система пропонує перше завдання передумови з найнижчою оцінкою, а за відсутності передумови – звернутися до вчителя.",
+     "origin": "initial",
+     "packet_refs": [
+      "P4-§1.5"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P4.4",
+     "position": 3,
+     "text": "Поняття вважають опанованим, коли оцінка ймовірності опанування досягає 0,95.",
+     "origin": "initial",
+     "packet_refs": [
+      "P4-§1.4"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P4.3",
+     "position": 4,
+     "text": "Кожне завдання дає моделі не більше одного спостереження: успіх, якщо його розв’язано за 1–3 різні спроби, неуспіх – на третій різній невдалій спробі.",
+     "origin": "initial",
+     "packet_refs": [
+      "P4-§1.3"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P4.6",
+     "position": 5,
+     "text": "Учень може відкрити будь-яке завдання курсу, а не лише рекомендоване системою.",
+     "origin": "initial",
+     "packet_refs": [
+      "P4-§1.6"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P4.2",
+     "position": 6,
+     "text": "Параметри моделі учня задано апріорно (початкове опанування 0,20, навчання 0,10, вгадування 0,20, неуважність 0,10), без підбору за даними учнів.",
+     "origin": "initial",
+     "packet_refs": [
+      "P4-§1.2"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    }
+   ],
+   "own_previous": null,
+   "panel_risks": null
+  },
+  {
+   "proposal_id": "P1",
+   "position": 7,
+   "title": "Вимоги до системи",
+   "packet_file": "P1.md",
+   "items": [
+    {
+     "item_id": "P1.2",
+     "position": 1,
+     "text": "Оцінку опанування, рекомендацію завдання й діагноз помилки обчислюють детерміновані процедури, а не велика мовна модель.",
+     "origin": "initial",
+     "packet_refs": [
+      "P1-§1.3"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P1.5",
+     "position": 2,
+     "text": "Перед завантаженням навчального змісту система автоматично перевіряє його файл за 14 правилами структурної коректності.",
+     "origin": "initial",
+     "packet_refs": [
+      "P1-§1.6"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P1.3",
+     "position": 3,
+     "text": "Оцінки опанування, рівні, рекомендації й діагнози система щоразу обчислює заново з журналу спроб і в базі даних не зберігає.",
+     "origin": "initial",
+     "packet_refs": [
+      "P1-§1.4"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P1.4",
+     "position": 4,
+     "text": "Програмний код учня виконується лише в браузері учня, а не на сервері.",
+     "origin": "initial",
+     "packet_refs": [
+      "P1-§1.5"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    },
+    {
+     "item_id": "P1.1",
+     "position": 5,
+     "text": "Кожне адаптивне рішення системи – оцінка опанування, рекомендація завдання, діагноз помилки – має пояснення, яке користувач може відкрити на вимогу.",
+     "origin": "initial",
+     "packet_refs": [
+      "P1-§1.2"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    }
+   ],
+   "own_previous": null,
+   "panel_risks": null
+  }
+ ]
+}

@@ -1,0 +1,645 @@
+{
+  "schema": "curriculum/1",
+  "version": "2026-11-27",
+  "meta": {
+    "language": "uk",
+    "grades": [
+      7,
+      8,
+      9
+    ],
+    "status": "fixture",
+    "note": "Тестова фікстура WP2a: відтворює сід застосунку до WP2a. Це не реальний зміст курсу; каталог хибних уявлень — той самий, що в content/curriculum.json (WP5b)."
+  },
+  "topics": [
+    {
+      "id": "python-basics",
+      "title": "Основи Python",
+      "description": "Змінні, типи даних, виведення.",
+      "position": 1
+    },
+    {
+      "id": "conditions",
+      "title": "Умови",
+      "description": "Розгалуження: if / elif / else, логічні оператори.",
+      "position": 2
+    },
+    {
+      "id": "loops",
+      "title": "Цикли",
+      "description": "Цикли for та while, break і continue.",
+      "position": 3
+    },
+    {
+      "id": "lists",
+      "title": "Списки",
+      "description": "Створення списків, індекси, перебір елементів.",
+      "position": 4
+    },
+    {
+      "id": "algorithms",
+      "title": "Алгоритми",
+      "description": "Класичні алгоритми: факторіал, пошук мінімуму.",
+      "position": 5
+    }
+  ],
+  "concepts": [
+    {
+      "id": "output-and-vars",
+      "topic": "python-basics",
+      "position": 1,
+      "title": "Виведення та змінні",
+      "description": "Виведення значень і робота зі змінними.",
+      "prereqs": [],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1-2"
+      ],
+      "sources": []
+    },
+    {
+      "id": "if-else",
+      "topic": "conditions",
+      "position": 2,
+      "title": "Умови та розгалуження",
+      "description": "Вибір дії залежно від умови.",
+      "prereqs": [
+        "output-and-vars"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1"
+      ],
+      "sources": []
+    },
+    {
+      "id": "for-range",
+      "topic": "loops",
+      "position": 3,
+      "title": "Цикл for",
+      "description": "Повторення дій із лічильником.",
+      "prereqs": [
+        "if-else"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1-3"
+      ],
+      "sources": []
+    },
+    {
+      "id": "list-iteration",
+      "topic": "lists",
+      "position": 4,
+      "title": "Перебір списку",
+      "description": "Обхід елементів списку циклом.",
+      "prereqs": [
+        "for-range"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.2"
+      ],
+      "sources": []
+    },
+    {
+      "id": "algorithms",
+      "topic": "algorithms",
+      "position": 5,
+      "title": "Класичні алгоритми",
+      "description": "Факторіал, пошук найменшого.",
+      "prereqs": [
+        "for-range",
+        "list-iteration"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1-4"
+      ],
+      "sources": []
+    }
+  ],
+  "tasks": [
+    {
+      "id": "output-and-vars-01",
+      "concept": "output-and-vars",
+      "position": 1,
+      "title": "Привіт, світе",
+      "statement": "Виведи на екран рядок «Привіт, світ!».",
+      "starter_code": "# Напиши свій код тут\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "Привіт, світ!",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Яка функція виводить текст на екран?"
+        },
+        {
+          "level": 2,
+          "text": "Текст у дужках має бути в лапках."
+        }
+      ],
+      "reference_solution": "print(\"Привіт, світ!\")\n",
+      "misconceptions": []
+    },
+    {
+      "id": "output-and-vars-02",
+      "concept": "output-and-vars",
+      "position": 2,
+      "title": "Сума змінних",
+      "statement": "Створи змінні a = 7 і b = 5 та виведи їхню суму.",
+      "starter_code": "a = 7\nb = 5\n# виведи суму\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "12",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Над змінними можна виконувати арифметичні дії."
+        },
+        {
+          "level": 2,
+          "text": "Результат дії можна передати прямо у print."
+        }
+      ],
+      "reference_solution": "a = 7\nb = 5\nprint(a + b)\n",
+      "misconceptions": []
+    },
+    {
+      "id": "output-and-vars-03",
+      "concept": "output-and-vars",
+      "position": 3,
+      "title": "Довжина рядка",
+      "statement": "Виведи кількість символів у рядку word.",
+      "starter_code": "word = \"Python\"\n# виведи довжину рядка\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "6",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "У Python є вбудована функція, що рахує елементи послідовності."
+        },
+        {
+          "level": 2,
+          "text": "Рядок теж є послідовністю символів."
+        }
+      ],
+      "reference_solution": "word = \"Python\"\nprint(len(word))\n",
+      "misconceptions": []
+    },
+    {
+      "id": "if-else-01",
+      "concept": "if-else",
+      "position": 1,
+      "title": "Парне чи непарне",
+      "statement": "Виведи «парне», якщо n парне, інакше «непарне». Число n зчитай командою input().",
+      "starter_code": "n = int(input())\n# перевір парність n\n",
+      "tests": [
+        {
+          "stdin": "14",
+          "expected": "парне",
+          "visible": true
+        },
+        {
+          "stdin": "7",
+          "expected": "непарне",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Число парне, якщо воно ділиться на 2 без остачі."
+        },
+        {
+          "level": 2,
+          "text": "Остачу від ділення дає операція «відсоток»."
+        }
+      ],
+      "reference_solution": "n = int(input())\nif n % 2 == 0:\n    print(\"парне\")\nelse:\n    print(\"непарне\")\n",
+      "misconceptions": []
+    },
+    {
+      "id": "if-else-02",
+      "concept": "if-else",
+      "position": 2,
+      "title": "Найбільше з трьох",
+      "statement": "Виведи найбільше з чисел a, b, c, не використовуючи max(). Числа записано в одному рядку через пропуск.",
+      "starter_code": "a, b, c = map(int, input().split())\n# знайди найбільше\n",
+      "tests": [
+        {
+          "stdin": "4 9 2",
+          "expected": "9",
+          "visible": true
+        },
+        {
+          "stdin": "10 3 8",
+          "expected": "10",
+          "visible": false
+        },
+        {
+          "stdin": "1 2 3",
+          "expected": "3",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Порівняй числа між собою; запам'ятовуй найбільше з уже переглянутих."
+        },
+        {
+          "level": 2,
+          "text": "Можна завести змінну для відповіді й оновлювати її в умовах."
+        }
+      ],
+      "reference_solution": "a, b, c = map(int, input().split())\nbiggest = a\nif b > biggest:\n    biggest = b\nif c > biggest:\n    biggest = c\nprint(biggest)\n",
+      "misconceptions": []
+    },
+    {
+      "id": "for-range-01",
+      "concept": "for-range",
+      "position": 1,
+      "title": "Від 1 до 5",
+      "statement": "Виведи числа від 1 до 5, кожне з нового рядка.",
+      "starter_code": "# використай цикл for\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "1\n2\n3\n4\n5",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки разів має повторитися дія?"
+        },
+        {
+          "level": 2,
+          "text": "Подумай, яке число має бути другим у range."
+        }
+      ],
+      "reference_solution": "for i in range(1, 6):\n    print(i)\n",
+      "misconceptions": [
+        "M-RANGE-01"
+      ]
+    },
+    {
+      "id": "for-range-02",
+      "concept": "for-range",
+      "position": 2,
+      "title": "Сума до 100",
+      "statement": "Обчисли та виведи суму всіх чисел від 1 до 100 за допомогою циклу.",
+      "starter_code": "total = 0\n# додай числа циклом\nprint(total)\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "5050",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Потрібен лічильник, який змінюється на кожному кроці."
+        },
+        {
+          "level": 2,
+          "text": "Сума накопичується в змінній total."
+        }
+      ],
+      "reference_solution": "total = 0\nfor i in range(1, 101):\n    total += i\nprint(total)\n",
+      "misconceptions": [
+        "M-RANGE-01"
+      ]
+    },
+    {
+      "id": "for-range-03",
+      "concept": "for-range",
+      "position": 3,
+      "title": "Таблиця множення",
+      "statement": "Виведи таблицю множення на 3 від 1 до 5 у форматі «3 x 1 = 3».",
+      "starter_code": "# використай цикл і f-рядок\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "3 x 1 = 3\n3 x 2 = 6\n3 x 3 = 9\n3 x 4 = 12\n3 x 5 = 15",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "У кожному рядку змінюється лише другий множник."
+        },
+        {
+          "level": 2,
+          "text": "У f-рядку значення змінних записують у фігурних дужках."
+        }
+      ],
+      "reference_solution": "for i in range(1, 6):\n    print(f\"3 x {i} = {3 * i}\")\n",
+      "misconceptions": [
+        "M-RANGE-01"
+      ]
+    },
+    {
+      "id": "list-iteration-01",
+      "concept": "list-iteration",
+      "position": 1,
+      "title": "Сума списку",
+      "statement": "Виведи суму елементів списку nums, не використовуючи sum().",
+      "starter_code": "nums = [3, 8, 1, 6]\n# порахуй суму циклом\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "18",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Переглянь елементи списку по одному."
+        },
+        {
+          "level": 2,
+          "text": "Додавай кожен елемент до змінної, що накопичує суму."
+        }
+      ],
+      "reference_solution": "nums = [3, 8, 1, 6]\ntotal = 0\nfor x in nums:\n    total += x\nprint(total)\n",
+      "misconceptions": []
+    },
+    {
+      "id": "list-iteration-02",
+      "concept": "list-iteration",
+      "position": 2,
+      "title": "Парні числа",
+      "statement": "Створи список парних чисел від 1 до 10 і виведи його.",
+      "starter_code": "evens = []\n# заповни список\nprint(evens)\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "[2, 4, 6, 8, 10]",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Спершу вирішуй, які числа перебирати."
+        },
+        {
+          "level": 2,
+          "text": "Додати елемент у кінець списку можна методом append."
+        }
+      ],
+      "reference_solution": "evens = []\nfor i in range(1, 11):\n    if i % 2 == 0:\n        evens.append(i)\nprint(evens)\n",
+      "misconceptions": [
+        "M-RANGE-01"
+      ]
+    },
+    {
+      "id": "algorithms-01",
+      "concept": "algorithms",
+      "position": 1,
+      "title": "Факторіал",
+      "statement": "Обчисли та виведи 5! (факторіал числа 5).",
+      "starter_code": "n = 5\n# обчисли n!\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "120",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Факторіал — це добуток усіх натуральних чисел до n."
+        },
+        {
+          "level": 2,
+          "text": "Накопичуй добуток у змінній, початкове значення якої не нуль."
+        }
+      ],
+      "reference_solution": "n = 5\nresult = 1\nfor i in range(2, n + 1):\n    result *= i\nprint(result)\n",
+      "misconceptions": [
+        "M-RANGE-01"
+      ]
+    },
+    {
+      "id": "algorithms-02",
+      "concept": "algorithms",
+      "position": 2,
+      "title": "Пошук мінімуму",
+      "statement": "Знайди та виведи найменший елемент списку, не використовуючи min().",
+      "starter_code": "nums = [7, 3, 9, 1, 4]\n# знайди мінімум\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "1",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Запам'ятовуй найменше з уже переглянутих чисел."
+        },
+        {
+          "level": 2,
+          "text": "За початкове значення візьми перший елемент списку."
+        }
+      ],
+      "reference_solution": "nums = [7, 3, 9, 1, 4]\nsmallest = nums[0]\nfor x in nums:\n    if x < smallest:\n        smallest = x\nprint(smallest)\n",
+      "misconceptions": []
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "M-ASSIGN-01",
+      "title": "Присвоєння в умові",
+      "error_class": "syntax",
+      "priority": 10,
+      "concepts": [],
+      "sources": [
+        "radakovic2024",
+        "altadmri2015",
+        "qian2017"
+      ],
+      "student_hint": "В умові порівняння записують двома знаками рівності.",
+      "teacher_note": "Учень пише «=» замість «==» в умові if/elif/while. Дані: школярі близько 15 років (C#), студенти (Java), огляд."
+    },
+    {
+      "id": "M-IND-01",
+      "title": "Відступи",
+      "error_class": "syntax",
+      "priority": 15,
+      "concepts": [],
+      "sources": [
+        "kohn2019"
+      ],
+      "student_hint": "Перевір відступи: усі рядки тіла блоку мають бути зсунуті однаково.",
+      "teacher_note": "IndentationError або TabError. Дані: гімназисти 9–12 класів, Python."
+    },
+    {
+      "id": "M-SYN-01",
+      "title": "Синтаксична помилка",
+      "error_class": "syntax",
+      "priority": 20,
+      "concepts": [],
+      "sources": [
+        "kohn2019",
+        "altadmri2015",
+        "radakovic2024",
+        "denny2012"
+      ],
+      "student_hint": "Перевір дужки, лапки й двокрапки в рядку з помилкою.",
+      "teacher_note": "Інша синтаксична помилка: двокрапка, дужка, лапки. Коли шаблон повідомлення невідомий, показується загальна підказка, бо хибна конкретна підказка шкодить (kohn2019)."
+    },
+    {
+      "id": "M-NAME-01",
+      "title": "Невідоме ім’я",
+      "error_class": "runtime",
+      "priority": 30,
+      "concepts": [],
+      "sources": [
+        "kohn2019",
+        "denny2012"
+      ],
+      "student_hint": "Перевір, чи змінну створено до її використання і чи правильно записано її ім’я.",
+      "teacher_note": "NameError: описка в імені, текст без лапок або змінна, створена пізніше."
+    },
+    {
+      "id": "M-IDXVAL-01",
+      "title": "Значення замість номера",
+      "error_class": "logic",
+      "priority": 85,
+      "concepts": [],
+      "sources": [
+        "duboulay1986"
+      ],
+      "student_hint": "У циклі for x in список змінна x уже містить сам елемент, а не його номер.",
+      "teacher_note": "Шаблон: for x in a: … a[x] … — учень плутає номер комірки зі значенням у ній. Джерело описує BASIC і Pascal без кількісних даних."
+    },
+    {
+      "id": "M-INDEX-01",
+      "title": "Вихід за межі списку",
+      "error_class": "runtime",
+      "priority": 34,
+      "concepts": [],
+      "sources": [
+        "ettles2018"
+      ],
+      "student_hint": "Номери елементів списку починаються з нуля, тому останній номер на одиницю менший за довжину.",
+      "teacher_note": "IndexError разом із межею «на один за довжину»: range(len(a) + 1), <= len(a) або a[len(a)]. Дані: студенти, мова C (≤ замість <)."
+    },
+    {
+      "id": "M-ACC-01",
+      "title": "Накопичувач скидається в циклі",
+      "error_class": "logic",
+      "priority": 36,
+      "concepts": [],
+      "sources": [],
+      "design_assumption": "Прямого джерела немає; найближче — загальне твердження про хибну ініціалізацію сум і лічильників (qian2017). Правило — проєктне припущення автора.",
+      "student_hint": "Початкове значення суми чи лічильника задають один раз, ще до циклу.",
+      "teacher_note": "У тілі циклу змінній присвоюється стала, а далі в тому самому циклі вона накопичується (x += …). Обнулення для вкладеного циклу не вважається помилкою."
+    },
+    {
+      "id": "M-LOOPOUT-01",
+      "title": "Виведення всередині циклу",
+      "error_class": "logic",
+      "priority": 38,
+      "concepts": [],
+      "sources": [
+        "qian2017",
+        "swidan2018"
+      ],
+      "design_assumption": "Джерела описують нерозуміння того, що саме повторюється в циклі, а swidan2018 — суміжне хибне уявлення (Scratch); сам шаблон друку підсумку в циклі — інтерпретація автора.",
+      "student_hint": "Подумай, які рядки мають повторюватися, а які — виконатися один раз після циклу.",
+      "teacher_note": "print накопиченої змінної стоїть у тілі циклу: вивід довший за очікуваний і закінчується ним."
+    },
+    {
+      "id": "M-RANGE-01",
+      "title": "Межі range",
+      "error_class": "logic",
+      "priority": 40,
+      "concepts": [
+        "for-range"
+      ],
+      "sources": [
+        "ettles2018",
+        "radakovic2024",
+        "qian2017"
+      ],
+      "design_assumption": "Джерела описують помилки меж циклу «на одиницю» в C і C#; те, що range(a, b) у Python не містить b, — інтерпретація автора.",
+      "student_hint": "Перевір, з якого числа починається і на якому закінчується range.",
+      "teacher_note": "Цикл виконався на один раз більше чи менше: вивід відрізняється першим або останнім рядком."
+    },
+    {
+      "id": "M-BOUND-01",
+      "title": "Межове значення умови",
+      "error_class": "logic",
+      "priority": 42,
+      "concepts": [],
+      "sources": [
+        "qian2017",
+        "radakovic2024"
+      ],
+      "design_assumption": "Джерела кажуть, що новачки не перевіряють меж умов і інтервалів; звуження до вибору між «>» і «>=» — проєктне припущення автора.",
+      "student_hint": "Перевір програму саме на межовому числі: чи має воно задовольняти умову?",
+      "teacher_note": "Тест із вхідним числом, що дорівнює сталій у порівнянні (<, <=, >, >=), дає хибний вивід."
+    },
+    {
+      "id": "M-ELIF-01",
+      "title": "Окремі if замість elif",
+      "error_class": "logic",
+      "priority": 44,
+      "concepts": [],
+      "sources": [
+        "ettles2018"
+      ],
+      "student_hint": "Якщо має виконатися лише одна гілка, поєднуй умови через elif.",
+      "teacher_note": "Шаблон if-if-else замість if-elif-else: дві сусідні умови про ту саму змінну, і вивід має зайві рядки. Дані: студенти, мова C."
+    },
+    {
+      "id": "M-RUN-01",
+      "title": "Помилка виконання",
+      "error_class": "runtime",
+      "priority": 80,
+      "concepts": [],
+      "sources": [
+        "keuning2018",
+        "kohn2019",
+        "ettles2018"
+      ],
+      "design_assumption": "Джерела підтверджують клас помилок виконання, NameError і TypeError (kohn2019) та вихід за межі масиву (ettles2018); підказки для інших винятків і для перевищення часу — проєктне припущення.",
+      "student_hint": "Програма зупинилася з помилкою: прочитай останній рядок повідомлення.",
+      "teacher_note": "Інша помилка виконання або перевищення часу."
+    },
+    {
+      "id": "M-OUT-01",
+      "title": "Вивід не збігається",
+      "error_class": "logic",
+      "priority": 90,
+      "concepts": [],
+      "sources": [
+        "keuning2018",
+        "ettles2018"
+      ],
+      "design_assumption": "Класи відмінностей (регістр, пробіли, формат числа, бракує чи зайві рядки) — проєктні категорії, а не літературні.",
+      "student_hint": "Порівняй свій вивід із прикладом: пробіли, регістр, порядок рядків.",
+      "teacher_note": "Програма відпрацювала, але вивід відрізняється від очікуваного."
+    }
+  ]
+}

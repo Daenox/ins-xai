@@ -1,0 +1,91 @@
+{
+  "key": "becker2019",
+  "type": "inproceedings",
+  "title": "Compiler Error Messages Considered Unhelpful: The Landscape of Text-Based Programming Error Message Research",
+  "authors": [
+    {
+      "family": "Becker",
+      "given": "Brett A."
+    },
+    {
+      "family": "Denny",
+      "given": "Paul"
+    },
+    {
+      "family": "Pettit",
+      "given": "Raymond"
+    },
+    {
+      "family": "Bouchard",
+      "given": "Durell"
+    },
+    {
+      "family": "Bouvier",
+      "given": "Dennis J."
+    },
+    {
+      "family": "Harrington",
+      "given": "Brian"
+    },
+    {
+      "family": "Kamil",
+      "given": "Amir"
+    },
+    {
+      "family": "Karkare",
+      "given": "Amey"
+    },
+    {
+      "family": "McDonald",
+      "given": "Chris"
+    },
+    {
+      "family": "Osera",
+      "given": "Peter-Michael"
+    },
+    {
+      "family": "Pearce",
+      "given": "Janice L."
+    },
+    {
+      "family": "Prather",
+      "given": "James"
+    }
+  ],
+  "year": 2019,
+  "container": "Proceedings of the Working Group Reports on Innovation and Technology in Computer Science Education",
+  "volume": "",
+  "issue": "",
+  "pages": "177-210",
+  "publisher": "ACM",
+  "doi": "10.1145/3344429.3372508",
+  "url": "https://doi.org/10.1145/3344429.3372508",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "age-novice",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; local file becker2019.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "cb1fae2dc85b238c4788bb61ae34eb080414b91e3b1965de404e4682909c609e",
+      "size": 2194834
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:37+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE)' (venue/series name, not checked)"
+    ]
+  }
+}

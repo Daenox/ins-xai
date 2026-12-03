@@ -1,0 +1,66 @@
+{
+  "key": "lim2009",
+  "type": "inproceedings",
+  "title": "Assessing demand for intelligibility in context-aware applications",
+  "authors": [
+    {
+      "family": "Lim",
+      "given": "Brian Y."
+    },
+    {
+      "family": "Dey",
+      "given": "Anind K."
+    }
+  ],
+  "year": 2009,
+  "container": "Proceedings of the 11th international conference on Ubiquitous computing",
+  "volume": "",
+  "issue": "",
+  "pages": "195-204",
+  "publisher": "ACM",
+  "doi": "10.1145/1620545.1620576",
+  "url": "https://doi.org/10.1145/1620545.1620576",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1145/1620545.1620576 (playwright-headless); author copy of camera-ready (ACM copyright block, no printed page numbers) https://www.cs.cmu.edu/~byl/publications/ubi205-lim.pdf (pw_fetch 2026-11-27; linked from https://www.cs.cmu.edu/~byl/intelligibility.html)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "6acd915cd3f195d4fd71ff9fcaccd1086e41a3d33bd4f44a9f3254d116cfc595",
+      "size": 954193
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "81a51e5b4d5038310972cf4695beab190b00449272749d27a90e8cf8d3353a79",
+      "size": 871730
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "4ffe040f6688163c59fa82ad8e0172e8d217d3bbc39e4cf202063fc1f33c9506",
+      "size": 9419
+    },
+    {
+      "name": "file.pdf",
+      "sha256": "1756883053accda0da1be96212f1afcd64594d324add622aa365afa26dcba53e",
+      "size": 836258
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:15+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)' (venue/series name, not checked)"
+    ]
+  }
+}

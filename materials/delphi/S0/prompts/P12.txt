@@ -1,0 +1,13 @@
+Ідентифікатор учасника: P12. Раунд: 1.
+
+Картка ролі:
+Ви — учасник технічної перевірки процедури оцінювання. Виконайте інструкцію з пакета, оцініть одне тестове твердження й дайте відповіді на службові запитання. Ваші відповіді не використовуються в аналізі.
+
+Файли (використовуйте лише їх):
+- інструкція: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/S0/packet/00-instructions.md
+- пакет матеріалів: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/S0/packet/ (файли перелічено в інструкції та в інструменті)
+- ваш персональний інструмент: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/S0/instruments/P12.json
+- файл відповіді (створіть один раз): C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/S0/responses/P12.json
+- файл стану (створіть): C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/S0-P12.md
+
+Спочатку запишіть у файл стану рядок «started», потім виконуйте інструкцію.

@@ -1,0 +1,1051 @@
+{
+ "round": "R3",
+ "spawns": {
+  "P03": {
+   "panelist": "P03",
+   "agent_id": "a333e7efb7952550a",
+   "agent_type": "delphi-panelist-p03",
+   "identity_ok": true,
+   "first_ts": "2026-12-01T17:22:57.318Z",
+   "last_ts": "2026-12-01T17:25:46.736Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P03.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p03.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p03.part1.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p03.part2.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p03.part3.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\changes.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [
+    "SubagentHandback"
+   ],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p03.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\responses\\p03.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-opus-5-5"
+   ],
+   "effort_observed": [
+    "xhigh"
+   ],
+   "meta_model_alias": "opus",
+   "requested": {
+    "tier": "opus",
+    "effort": "xhigh"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "відь: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R3/re"
+    },
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "стан: C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/R3-P"
+    }
+   ],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\transcripts\\agent-a333e7efb7952550a.jsonl",
+   "transcript_sha256": "470f76749f94da1edb26bfb1b7a6d7dab0d9e70cb1188571de92f59b853a1d96",
+   "meta_sha256": "816527fccc3e2216efa1bc34c5cb3628f653c5b89921aea9829229bac5c62888"
+  },
+  "P11": {
+   "panelist": "P11",
+   "agent_id": "a39da67870edb56a7",
+   "agent_type": "delphi-panelist-p11",
+   "identity_ok": true,
+   "first_ts": "2026-12-01T17:22:57.512Z",
+   "last_ts": "2026-12-01T17:24:16.265Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P11.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p11.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p11.part1.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p11.part2.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p11.part3.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\changes.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [
+    "SubagentHandback"
+   ],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p11.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\responses\\p11.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-opus-5-5"
+   ],
+   "effort_observed": [
+    "high"
+   ],
+   "meta_model_alias": "opus",
+   "requested": {
+    "tier": "opus",
+    "effort": "high"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": " файл C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R3/re"
+    },
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "стану C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/R3-P"
+    }
+   ],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\transcripts\\agent-a39da67870edb56a7.jsonl",
+   "transcript_sha256": "f9996e4a108e26a4e55572a828193c411174683ab304d86b933bf9552ad3b127",
+   "meta_sha256": "ffce09d74381f755d67bb3d318827cd688303298bcfc8b3f8f51daefd5abdddb"
+  },
+  "P12": {
+   "panelist": "P12",
+   "agent_id": "a3bfc66e37dc259c1",
+   "agent_type": "delphi-panelist-p12",
+   "identity_ok": true,
+   "first_ts": "2026-12-01T17:22:57.550Z",
+   "last_ts": "2026-12-01T17:33:22.669Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P12.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p12.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p12.part1.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p12.part2.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p12.part3.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\changes.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [
+    "SubagentHandback"
+   ],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p12.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\responses\\p12.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-opus-5-5"
+   ],
+   "effort_observed": [
+    "max"
+   ],
+   "meta_model_alias": "opus",
+   "requested": {
+    "tier": "opus",
+    "effort": "max"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": " раз: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R3/re"
+    },
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "ne»): C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/R3-P"
+    }
+   ],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\transcripts\\agent-a3bfc66e37dc259c1.jsonl",
+   "transcript_sha256": "e811f71200adc50990c346b5052314ad4dce7980c5415c840577dfc85bc69201",
+   "meta_sha256": "75da55a77df9595df2f0d57bc9c5f4f5bef3cf3fbf806d30128f4e1cf7f2107d"
+  },
+  "P04": {
+   "panelist": "P04",
+   "agent_id": "a4a7e5ea12d377698",
+   "agent_type": "delphi-panelist-p04",
+   "identity_ok": true,
+   "first_ts": "2026-12-01T17:22:57.352Z",
+   "last_ts": "2026-12-01T17:35:58.389Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P04.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p04.part1.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p04.part2.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p04.part3.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\changes.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p04.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\responses\\p04.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-opus-5-5"
+   ],
+   "effort_observed": [
+    "max"
+   ],
+   "meta_model_alias": "opus",
+   "requested": {
+    "tier": "opus",
+    "effort": "max"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\transcripts\\agent-a4a7e5ea12d377698.jsonl",
+   "transcript_sha256": "dec5f810bb056fc5d1b7c64e16c2c6ca41278804d456a3c0a0e7100fd9c0f9f8",
+   "meta_sha256": "7b641fd30de350fed779d25b7a1836cb8662c58737530ed454b486e48da44f09"
+  },
+  "P02": {
+   "panelist": "P02",
+   "agent_id": "a8959303920bf9751",
+   "agent_type": "delphi-panelist-p02",
+   "identity_ok": true,
+   "first_ts": "2026-12-01T17:22:58.945Z",
+   "last_ts": "2026-12-01T17:23:59.122Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P02.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p02.part1.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p02.part2.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p02.part3.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\changes.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [
+    "SubagentHandback"
+   ],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p02.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\responses\\p02.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-sonnet-5-5"
+   ],
+   "effort_observed": [
+    "high"
+   ],
+   "meta_model_alias": "sonnet",
+   "requested": {
+    "tier": "sonnet",
+    "effort": "high"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "ано в C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R3/re"
+    },
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "стану C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/R3-P"
+    }
+   ],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\transcripts\\agent-a8959303920bf9751.jsonl",
+   "transcript_sha256": "a43f0cc1cbafa617b74da962e7bfc62e38c086f63ad3157620c1415b9ef6e513",
+   "meta_sha256": "8e42f4c148043d7c43dc2026ddf01cfc1f424bc6db579d68ac9f66a626e068ba"
+  },
+  "P07": {
+   "panelist": "P07",
+   "agent_id": "aae6f02188f831e2a",
+   "agent_type": "delphi-panelist-p07",
+   "identity_ok": true,
+   "first_ts": "2026-12-01T17:22:57.398Z",
+   "last_ts": "2026-12-01T17:24:06.992Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P07.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p07.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p07.part1.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p07.part2.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p07.part3.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\changes.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [
+    "SubagentHandback"
+   ],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p07.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\responses\\p07.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-opus-5-5"
+   ],
+   "effort_observed": [
+    "medium"
+   ],
+   "meta_model_alias": "opus",
+   "requested": {
+    "tier": "opus",
+    "effort": "medium"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "віді: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R3/re"
+    },
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "ne»): C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/R3-P"
+    }
+   ],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\transcripts\\agent-aae6f02188f831e2a.jsonl",
+   "transcript_sha256": "ab79fc0008b7e2757cb4bb80f96c934a9cfb5ca4ad265e5032197ae6d370e15f",
+   "meta_sha256": "418154ad04fc66cff8d50705fb74d27371ae2087200c4a692719e771b1aade16"
+  },
+  "P06": {
+   "panelist": "P06",
+   "agent_id": "ab9674b61f3cd48a4",
+   "agent_type": "delphi-panelist-p06",
+   "identity_ok": true,
+   "first_ts": "2026-12-01T17:22:59.102Z",
+   "last_ts": "2026-12-01T17:25:24.890Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P06.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p06.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p06.part1.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p06.part2.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p06.part3.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\changes.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [
+    "SubagentHandback"
+   ],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p06.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\responses\\p06.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-sonnet-5-5"
+   ],
+   "effort_observed": [
+    "xhigh"
+   ],
+   "meta_model_alias": "sonnet",
+   "requested": {
+    "tier": "sonnet",
+    "effort": "xhigh"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "відь: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R3/re"
+    },
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "тану: C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/R3-P"
+    }
+   ],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\transcripts\\agent-ab9674b61f3cd48a4.jsonl",
+   "transcript_sha256": "418524ab7b5ec800bedf8e3406357683cc0b5ecaa57c10bfcc07832d6ae70727",
+   "meta_sha256": "8537e632e75ba9a5b3e28a3442988ebe7a1e24dca2e643c5eee929e525a4066e"
+  },
+  "P08": {
+   "panelist": "P08",
+   "agent_id": "ac03824a0df7a56fc",
+   "agent_type": "delphi-panelist-p08",
+   "identity_ok": true,
+   "first_ts": "2026-12-01T17:22:57.423Z",
+   "last_ts": "2026-12-01T17:33:31.449Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P08.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p08.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p08.part1.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p08.part2.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p08.part3.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\changes.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p08.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\responses\\p08.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-opus-5-5"
+   ],
+   "effort_observed": [
+    "max"
+   ],
+   "meta_model_alias": "opus",
+   "requested": {
+    "tier": "opus",
+    "effort": "max"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\transcripts\\agent-ac03824a0df7a56fc.jsonl",
+   "transcript_sha256": "547ae90eac4ce1e7d1b74edd2c2d420eceee9516409941d8d3147fefe3856999",
+   "meta_sha256": "f8358c2459d6d7b7e8ee31dcbf37e8ba3aea56e03ee49d65aef822066fcc7eab"
+  },
+  "P10": {
+   "panelist": "P10",
+   "agent_id": "ad240c06074eab3ff",
+   "agent_type": "delphi-panelist-p10",
+   "identity_ok": true,
+   "first_ts": "2026-12-01T17:22:59.484Z",
+   "last_ts": "2026-12-01T17:23:40.596Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P10.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p10.part1.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p10.part2.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p10.part3.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\changes.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [
+    "SubagentHandback"
+   ],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p10.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\responses\\p10.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-sonnet-5-5"
+   ],
+   "effort_observed": [
+    "medium"
+   ],
+   "meta_model_alias": "sonnet",
+   "requested": {
+    "tier": "sonnet",
+    "effort": "medium"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "ить у C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R3/re"
+    },
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "стану C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/R3-P"
+    }
+   ],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\transcripts\\agent-ad240c06074eab3ff.jsonl",
+   "transcript_sha256": "a9cd33ab47ed4dcca9b2d16abe282406266b896a8ffec39badd069a3113634e6",
+   "meta_sha256": "6887e65e6975cbc83d935aa795e7ee57a938fa7b7251a4c7369bfa47c8fd5dd5"
+  },
+  "P01": {
+   "panelist": "P01",
+   "agent_id": "ae9d01e60aecf548d",
+   "agent_type": "delphi-panelist-p01",
+   "identity_ok": true,
+   "first_ts": "2026-12-01T17:22:58.810Z",
+   "last_ts": "2026-12-01T17:24:06.100Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P01.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p01.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p01.part1.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p01.part2.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p01.part3.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\changes.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [
+    "SubagentHandback"
+   ],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p01.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\responses\\p01.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-haiku-5-5"
+   ],
+   "effort_observed": [
+    "medium"
+   ],
+   "meta_model_alias": "haiku",
+   "requested": {
+    "tier": "haiku",
+    "effort": "medium"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "ано в C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R3/re"
+    },
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "стану C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/R3-P"
+    }
+   ],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\transcripts\\agent-ae9d01e60aecf548d.jsonl",
+   "transcript_sha256": "3e0d129d1d6908785c009b701f14277af0ce49470b107aecfea0b44c102fb058",
+   "meta_sha256": "a9bd7522d4cda20901be48ba014a65965fe663545bec29c8ca995eb2a601ca2a"
+  },
+  "P05": {
+   "panelist": "P05",
+   "agent_id": "af5ad34cf5cc310d5",
+   "agent_type": "delphi-panelist-p05",
+   "identity_ok": true,
+   "first_ts": "2026-12-01T17:22:59.022Z",
+   "last_ts": "2026-12-01T17:24:44.919Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P05.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p05.part1.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p05.part2.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p05.part3.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\changes.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [
+    "SubagentHandback"
+   ],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p05.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\responses\\p05.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-haiku-5-5"
+   ],
+   "effort_observed": [
+    "high"
+   ],
+   "meta_model_alias": "haiku",
+   "requested": {
+    "tier": "haiku",
+    "effort": "high"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "файл: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R3/re"
+    },
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "тану: C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/R3-P"
+    }
+   ],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\transcripts\\agent-af5ad34cf5cc310d5.jsonl",
+   "transcript_sha256": "2ad360af619467ae782c46f2663525a57574c9e6163800725ea1bf2b1b6edea4",
+   "meta_sha256": "aa1286f52934a43131ee9780fe535b3b13eacd2f4ba2474ce97c5da22adc4897"
+  },
+  "P09": {
+   "panelist": "P09",
+   "agent_id": "af667dc16c6e9d6dd",
+   "agent_type": "delphi-panelist-p09",
+   "identity_ok": true,
+   "first_ts": "2026-12-01T17:22:59.210Z",
+   "last_ts": "2026-12-01T17:25:49.503Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P09.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p09.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p09.part1.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p09.part2.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\instruments\\p09.part3.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\changes.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [
+    "SubagentHandback"
+   ],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r3-p09.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r3\\responses\\p09.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-haiku-5-5"
+   ],
+   "effort_observed": [
+    "xhigh"
+   ],
+   "meta_model_alias": "haiku",
+   "requested": {
+    "tier": "haiku",
+    "effort": "xhigh"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": " раз: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R3/re"
+    },
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "стану C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/R3-P"
+    }
+   ],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\transcripts\\agent-af667dc16c6e9d6dd.jsonl",
+   "transcript_sha256": "81cdc430307f20126e4f55f51e78aaa9dba39439ee284a831488ee14a6da656e",
+   "meta_sha256": "10a263f3fa08bdbf33e647fba819f8fe84f33ee7897d77d1f59d82ed8629b6e1"
+  }
+ },
+ "ignored": [],
+ "guard": {
+  "by_agent_type": {
+   "delphi-panelist-p07": {
+    "allow": 17,
+    "deny": 0
+   },
+   "delphi-panelist-p03": {
+    "allow": 17,
+    "deny": 0
+   },
+   "delphi-panelist-p04": {
+    "allow": 15,
+    "deny": 0
+   },
+   "delphi-panelist-p11": {
+    "allow": 17,
+    "deny": 0
+   },
+   "delphi-panelist-p12": {
+    "allow": 17,
+    "deny": 0
+   },
+   "delphi-panelist-p08": {
+    "allow": 16,
+    "deny": 0
+   },
+   "delphi-panelist-p05": {
+    "allow": 16,
+    "deny": 0
+   },
+   "delphi-panelist-p09": {
+    "allow": 17,
+    "deny": 0
+   },
+   "delphi-panelist-p01": {
+    "allow": 17,
+    "deny": 0
+   },
+   "delphi-panelist-p10": {
+    "allow": 16,
+    "deny": 0
+   },
+   "delphi-panelist-p06": {
+    "allow": 17,
+    "deny": 0
+   },
+   "delphi-panelist-p02": {
+    "allow": 16,
+    "deny": 0
+   }
+  },
+  "unexpected_agent_types": [],
+  "missing_panelists": []
+ },
+ "summary": {
+  "total": 12,
+  "passed": 12,
+  "failed": [],
+  "blocked_total": 0
+ },
+ "batch_git": {
+  "ok": true,
+  "unexpected": [],
+  "changed": [
+   "docs/state/delphi/R3-P01.md",
+   "docs/state/delphi/R3-P02.md",
+   "docs/state/delphi/R3-P03.md",
+   "docs/state/delphi/R3-P04.md",
+   "docs/state/delphi/R3-P05.md",
+   "docs/state/delphi/R3-P06.md",
+   "docs/state/delphi/R3-P07.md",
+   "docs/state/delphi/R3-P08.md",
+   "docs/state/delphi/R3-P09.md",
+   "docs/state/delphi/R3-P10.md",
+   "docs/state/delphi/R3-P11.md",
+   "docs/state/delphi/R3-P12.md",
+   "materials/delphi/R3/audit/guard.log",
+   "materials/delphi/R3/responses/P01.json",
+   "materials/delphi/R3/responses/P02.json",
+   "materials/delphi/R3/responses/P03.json",
+   "materials/delphi/R3/responses/P04.json",
+   "materials/delphi/R3/responses/P05.json",
+   "materials/delphi/R3/responses/P06.json",
+   "materials/delphi/R3/responses/P07.json",
+   "materials/delphi/R3/responses/P08.json",
+   "materials/delphi/R3/responses/P09.json",
+   "materials/delphi/R3/responses/P10.json",
+   "materials/delphi/R3/responses/P11.json",
+   "materials/delphi/R3/responses/P12.json"
+  ]
+ }
+}

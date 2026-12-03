@@ -1,0 +1,226 @@
+{% extends "base.html" %}
+{% block title %}Панель вчителя{% endblock %}
+
+{% macro score_cell(score) -%}
+    {%- if score >= 70 %}bg-emerald-100 text-emerald-800
+    {%- elif score >= 40 %}bg-amber-100 text-amber-800
+    {%- elif score > 0 %}bg-rose-100 text-rose-800
+    {%- else %}text-slate-400{% endif -%}
+{%- endmacro %}
+
+{% block content %}
+<div class="space-y-6">
+
+    <!-- Таблиця прогресу учнів -->
+    <section class="bg-white rounded-lg shadow p-5">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-3">
+            <h2 class="text-lg font-semibold">Прогрес учнів за курсами</h2>
+            <form method="get" class="flex items-center gap-2 text-sm">
+                <label for="classFilter">Клас:</label>
+                <select id="classFilter" name="class_id" onchange="this.form.submit()" class="border rounded px-2 py-1">
+                    <option value="">усі класи</option>
+                    {% for c in classes %}
+                        <option value="{{ c.id }}" {% if c.id == class_id %}selected{% endif %}>{{ c.name }} ({{ c.students }})</option>
+                    {% endfor %}
+                </select>
+            </form>
+        </div>
+
+        {% if students %}
+        <div class="overflow-x-auto">
+            <table class="min-w-full text-sm">
+                <thead>
+                    <tr class="border-b text-left">
+                        <th class="py-2 pr-4">Учень</th>
+                        <th class="py-2 pr-4">Клас</th>
+                        {% for t in topics %}<th class="py-2 px-2 text-center">{{ t.title }}</th>{% endfor %}
+                        <th class="py-2 px-2 text-center">Середній</th>
+                        <th class="py-2 px-2"></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for s in students %}
+                    {% set scores = progress.get(s.id, {}) %}
+                    <tr class="border-b {% if selected and selected.id == s.id %}bg-indigo-50{% endif %}">
+                        <td class="py-2 pr-4 font-medium">{{ s.username }}</td>
+                        <td class="py-2 pr-4">
+                            <!-- Призначення учня до класу -->
+                            <form method="post" action="{{ url_for('assign_class', user_id=s.id) }}"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                                <select name="class_id" onchange="this.form.submit()" class="border rounded px-1 py-0.5">
+                                    <option value="">— без класу —</option>
+                                    {% for c in classes %}
+                                        <option value="{{ c.id }}" {% if c.id == s.class_id %}selected{% endif %}>{{ c.name }}</option>
+                                    {% endfor %}
+                                </select>
+                            </form>
+                        </td>
+                        {% set ns = namespace(total=0) %}
+                        {% for t in topics %}
+                            {% set score = scores.get(t.id, 0) %}
+                            {% set ns.total = ns.total + score %}
+                            <td class="py-2 px-2 text-center"><span class="rounded px-2 py-0.5 {{ score_cell(score) }}">{{ score }}%</span></td>
+                        {% endfor %}
+                        <td class="py-2 px-2 text-center font-semibold">{{ (ns.total / (topics | length or 1)) | round | int }}%</td>
+                        <td class="py-2 px-2 whitespace-nowrap">
+                            <a href="{{ url_for('teacher_student', user_id=s.id) }}" class="text-indigo-600 hover:underline">Трасування</a> ·
+                            <a href="{{ url_for('teacher', student_id=s.id, class_id=class_id) }}#chat" class="text-indigo-600 hover:underline">Історія чату</a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        {% else %}
+            <p class="text-slate-500">У цьому класі поки немає учнів.</p>
+        {% endif %}
+    </section>
+
+    <!-- Матриця «учень × поняття»: рівні з моделі учня (відтворено зі спроб), P(L) — у підказці -->
+    {% if students and concepts %}
+    {% set badge = {"not_started": "bg-slate-100 text-slate-500", "learning": "bg-amber-100 text-amber-800",
+                    "almost": "bg-sky-100 text-sky-800", "mastered": "bg-emerald-100 text-emerald-800"} %}
+    <section class="bg-white rounded-lg shadow p-5">
+        <h2 class="text-lg font-semibold mb-1">Рівні опанування понять</h2>
+        <p class="text-sm text-slate-500 mb-3">Оцінка — припущення системи за спробами учня (BKT з апріорними параметрами), а не оцінка вчителя. Наведіть курсор, щоб побачити P(L).
+            <a href="{{ url_for('export_csv') }}" class="text-indigo-600 hover:underline">Завантажити CSV</a> (клас, логін, рівні й оцінки; без коду та чатів).</p>
+        <div class="overflow-x-auto">
+            <table class="min-w-full text-sm">
+                <thead>
+                    <tr class="border-b text-left">
+                        <th class="py-2 pr-4">Учень</th>
+                        {% for c in concepts %}<th class="py-2 px-2 text-center">{{ c.title }}</th>{% endfor %}
+                        <th class="py-2 px-2">Прапорці</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for s in students %}
+                    {% set row = matrix[s.id] %}
+                    <tr class="border-b">
+                        <td class="py-2 pr-4 font-medium"><a href="{{ url_for('teacher_student', user_id=s.id) }}" class="hover:underline">{{ s.username }}</a></td>
+                        {% for c in concepts %}
+                        {% set m = row.mastery[c.id] %}
+                        <td class="py-2 px-2 text-center">
+                            <span class="rounded px-2 py-0.5 whitespace-nowrap {{ badge[m.level] }}" title="P(L) = {{ m.estimate | num2 }}">{{ level_labels[m.level] }}</span>
+                        </td>
+                        {% endfor %}
+                        <td class="py-2 px-2 text-xs text-rose-700">{{ row.flags | join(", ") }}</td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </section>
+    {% endif %}
+
+    <div class="grid lg:grid-cols-2 gap-6">
+        <!-- Типові помилки: головні діагнози невдалих спроб (детерміновані правила каталогу, а не ШІ) -->
+        <section class="bg-white rounded-lg shadow p-5">
+            <h2 class="text-lg font-semibold mb-1">Типові помилки (за правилами каталогу)</h2>
+            <p class="text-sm text-slate-500 mb-3">Скільки невдалих спроб учнів цього списку мали таку головну помилку.</p>
+            {% if typical %}
+                <canvas id="typicalChart" height="200"></canvas>
+                <ol class="mt-4 space-y-2 text-sm list-decimal list-inside">
+                    {% for rule_id, count in typical %}
+                        <li><b>{{ catalogue[rule_id].title }}</b>
+                            <span class="text-slate-500">— {{ class_labels[catalogue[rule_id].error_class] }}, {{ rule_id }}: {{ count }}</span></li>
+                    {% endfor %}
+                </ol>
+            {% else %}
+                <p class="text-slate-500">Даних поки немає — невдалих перевірок із розпізнаною помилкою ще не було.</p>
+            {% endif %}
+        </section>
+
+        <!-- Курси та завдання -->
+        <section class="bg-white rounded-lg shadow p-5">
+            <h2 class="text-lg font-semibold mb-3">Курси</h2>
+            <ul class="text-sm space-y-2 mb-5">
+                {% for t in topics %}
+                <li>
+                    <details>
+                        <summary class="cursor-pointer"><b>{{ t.title }}</b> <span class="text-slate-500">— {{ t.task_count }} завд.</span></summary>
+                        <ol class="list-decimal list-inside ml-4 mt-1 text-slate-600">
+                            {% for k in tasks[t.id] %}<li>{{ k.title }}</li>{% else %}<li class="list-none">завдань немає</li>{% endfor %}
+                        </ol>
+                    </details>
+                </li>
+                {% endfor %}
+            </ul>
+
+            <details class="border rounded p-3 mb-3">
+                <summary class="cursor-pointer font-medium">➕ Новий курс</summary>
+                <form method="post" action="{{ url_for('add_topic') }}" class="space-y-2 mt-3"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <input name="title" placeholder="Назва курсу, напр. «Функції»" required class="w-full border rounded px-3 py-2">
+                    <textarea name="description" rows="2" placeholder="Короткий опис" class="w-full border rounded px-3 py-2"></textarea>
+                    <button class="bg-indigo-600 hover:bg-indigo-700 text-white rounded px-4 py-2">Додати курс</button>
+                </form>
+            </details>
+
+            <details class="border rounded p-3">
+                <summary class="cursor-pointer font-medium">➕ Нове завдання</summary>
+                <form method="post" action="{{ url_for('add_task') }}" class="space-y-2 mt-3"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                    <select name="topic_id" required class="w-full border rounded px-3 py-2">
+                        {% for t in topics %}<option value="{{ t.id }}">{{ t.title }}</option>{% endfor %}
+                    </select>
+                    <input name="title" placeholder="Назва завдання" required class="w-full border rounded px-3 py-2">
+                    <textarea name="body" rows="2" placeholder="Умова завдання" class="w-full border rounded px-3 py-2"></textarea>
+                    <textarea name="starter_code" rows="3" placeholder="Стартовий код (необов'язково)" class="w-full border rounded px-3 py-2 font-mono text-sm"></textarea>
+                    <textarea name="expected_output" rows="2" placeholder="Очікуваний вивід (порожньо — зарахувати будь-який запуск без помилок)" class="w-full border rounded px-3 py-2 font-mono text-sm"></textarea>
+                    <button class="bg-indigo-600 hover:bg-indigo-700 text-white rounded px-4 py-2">Додати завдання</button>
+                </form>
+            </details>
+        </section>
+    </div>
+
+    <!-- Історія чату обраного учня -->
+    {% if selected %}
+    <section id="chat" class="bg-white rounded-lg shadow p-5">
+        <div class="flex items-center justify-between mb-3">
+            <h2 class="text-lg font-semibold">Історія чату: {{ selected.username }}</h2>
+            <a href="{{ url_for('teacher', class_id=class_id) }}" class="text-sm text-slate-500 hover:underline">Закрити</a>
+        </div>
+        {% if history %}
+        <div class="space-y-4">
+            {% for item in history %}
+            <div class="border rounded p-3 space-y-2">
+                <p class="text-xs text-slate-400">
+                    {{ item.created_at }}
+                    {% if item.course_title %} · {{ item.course_title }}{% endif %}
+                    {% if item.task_title %} → {{ item.task_title }}{% endif %}
+                </p>
+                <p class="whitespace-pre-wrap"><b>Учень:</b> {{ item.user_message }}</p>
+                <div class="bg-indigo-50 border border-indigo-200 rounded p-2">
+                    {% with e5 = item.e5 %}{% include "_tutor_reply.html" %}{% endwith %}
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        {% else %}
+            <p class="text-slate-500">Цей учень ще не писав тьютору.</p>
+        {% endif %}
+    </section>
+    {% endif %}
+</div>
+{% endblock %}
+
+{% block scripts %}
+{% if typical %}
+<script>
+new Chart(document.getElementById("typicalChart"), {
+    type: "bar",
+    data: {
+        labels: {{ typical | map(attribute=0) | list | tojson }},
+        datasets: [{
+            label: "Невдалих спроб",
+            data: {{ typical | map(attribute=1) | list | tojson }},
+            backgroundColor: "rgba(225, 29, 72, 0.6)",
+        }],
+    },
+    options: {
+        indexAxis: "y",
+        scales: { x: { beginAtZero: true, ticks: { precision: 0 } } },
+        plugins: { legend: { display: false } },
+    },
+});
+</script>
+{% endif %}
+{% endblock %}

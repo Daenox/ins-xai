@@ -1,0 +1,55 @@
+{
+  "key": "panickssery2024",
+  "type": "inproceedings",
+  "title": "LLM Evaluators Recognize and Favor Their Own Generations",
+  "authors": [
+    {
+      "family": "Panickssery",
+      "given": "Arjun"
+    },
+    {
+      "family": "Bowman",
+      "given": "Samuel"
+    },
+    {
+      "family": "Feng",
+      "given": "Shi"
+    }
+  ],
+  "year": 2024,
+  "container": "Advances in Neural Information Processing Systems 37",
+  "volume": "",
+  "issue": "",
+  "pages": "68772-68802",
+  "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+  "doi": "10.52202/079017-2197",
+  "url": "https://doi.org/10.52202/079017-2197",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; NeurIPS 2024 proceedings PDF (VoR) https://proceedings.neurips.cc/paper_files/paper/2024/file/7f1f0218e45f5414c79c0679633e47bc-Paper-Conference.pdf (curl, 2026-11-29); DOI and pages 68772-68802 from NeurIPS BibTeX",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "e52e3e3bfa8a1c002b33008711ddbe4a250b46cea2256ad3bab028109dd9db76",
+      "size": 981738
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:28+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'neural information processing systems' (venue/series name, not checked)"
+    ]
+  }
+}

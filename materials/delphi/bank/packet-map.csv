@@ -1,0 +1,72 @@
+anchor,spec_file,spec_section,spec_commit
+01-context.md#1,docs/specs/thesis-framing.md;docs/specs/curriculum-survey.md;docs/logs/decisions.md,§5 (system);§5 (topics by grade);D17 D18,c401f4881243645e7485ba350b39d29d56262a7c
+01-context.md#2,docs/specs/xai-design.md,§1.1;§3;§7.11,c401f4881243645e7485ba350b39d29d56262a7c
+01-context.md#3,docs/specs/software-spec.md;docs/specs/xai-design.md,SDD-0.2;§4.3;§4.8;§12,c401f4881243645e7485ba350b39d29d56262a7c
+01-context.md#glossary,docs/specs/xai-design.md;docs/specs/lesson-methodology.md,§1.2;§4;§5;§6;§7;§5 (formative assessment),c401f4881243645e7485ba350b39d29d56262a7c
+P1-§1.1,docs/specs/xai-design.md;docs/specs/software-spec.md,§2;SDD-0.3,c401f4881243645e7485ba350b39d29d56262a7c
+P1-§1.2,docs/specs/xai-design.md,§2 RQ-01;§3,c401f4881243645e7485ba350b39d29d56262a7c
+P1-§1.3,docs/specs/xai-design.md,§1.1,c401f4881243645e7485ba350b39d29d56262a7c
+P1-§1.4,docs/specs/xai-design.md;docs/specs/software-spec.md,§2 RQ-05;§1.3 F3;SDD-2.4,c401f4881243645e7485ba350b39d29d56262a7c
+P1-§1.5,docs/specs/software-spec.md;docs/specs/xai-design.md,SDD-0.1;SDD-0.2;§6.1;§6.6,c401f4881243645e7485ba350b39d29d56262a7c
+P1-§1.6,docs/specs/software-spec.md,SDD-3.1;SDD-3.2 (V-C-01..V-C-14),c401f4881243645e7485ba350b39d29d56262a7c
+P1-table,docs/specs/xai-design.md,§2 (RQ-01..RQ-13),c401f4881243645e7485ba350b39d29d56262a7c
+P1-§3..§5,docs/specs/xai-design.md;docs/specs/software-spec.md,§1.1;§6.6;§4.9;SDD-0.2;SDD-3.2 known limitation,c401f4881243645e7485ba350b39d29d56262a7c
+P2-§1.1,docs/specs/topic-criteria.md,§1,c401f4881243645e7485ba350b39d29d56262a7c
+P2-§1.2,docs/specs/topic-criteria.md,§2,c401f4881243645e7485ba350b39d29d56262a7c
+P2-§1.3,docs/specs/topic-criteria.md,§3 (K1..K7 level 3),c401f4881243645e7485ba350b39d29d56262a7c
+P2-§1.4,docs/specs/topic-criteria.md,§4,c401f4881243645e7485ba350b39d29d56262a7c
+P2-§1.5,docs/specs/topic-criteria.md,§3.8,c401f4881243645e7485ba350b39d29d56262a7c
+P2-§1.6,docs/specs/topic-criteria.md,§5 items 1-2,c401f4881243645e7485ba350b39d29d56262a7c
+P2-§1.7,docs/specs/topic-criteria.md,§5 item 3,c401f4881243645e7485ba350b39d29d56262a7c
+P2-§1.8,docs/specs/topic-criteria.md;docs/logs/decisions.md,§6.1;§6.3;§7;§7.1;D18,c401f4881243645e7485ba350b39d29d56262a7c
+P2-§1.9,docs/specs/topic-criteria.md,§3.9;§6.1 (L11);§7.1,c401f4881243645e7485ba350b39d29d56262a7c
+P2-§3..§5,docs/specs/topic-criteria.md,§3.9;§4;§5;§6.3;§7.1;§7.2;K6 'Why not scored',c401f4881243645e7485ba350b39d29d56262a7c
+P3-§1.1,docs/specs/xai-design.md,§3 (table),c401f4881243645e7485ba350b39d29d56262a7c
+P3-§1.2,docs/specs/xai-design.md,§1.2 key consequence;§1.3 F1-F4,c401f4881243645e7485ba350b39d29d56262a7c
+P3-§1.3,docs/specs/xai-design.md,§1.3 last line;§7.9,c401f4881243645e7485ba350b39d29d56262a7c
+P3-§1.4,docs/specs/xai-design.md,§3 audience rules;§9.2;§9.4,c401f4881243645e7485ba350b39d29d56262a7c
+P3-§1.5,docs/specs/xai-design.md,§5.4;§5.6,c401f4881243645e7485ba350b39d29d56262a7c
+P3-§1.6,docs/specs/xai-design.md,§6.2;§6.3 rules for detector texts;§6.4,c401f4881243645e7485ba350b39d29d56262a7c
+P3-§1.7,docs/specs/xai-design.md,§7.8;§3 (confidence),c401f4881243645e7485ba350b39d29d56262a7c
+P3-example,docs/specs/xai-design.md,§9.3 E1 (illustrative),c401f4881243645e7485ba350b39d29d56262a7c
+P3-§3..§5,docs/specs/xai-design.md,§1.1;§4.8;§6.5;§9.2;§13 T-7 T-11 T-12,c401f4881243645e7485ba350b39d29d56262a7c
+P4-§1.1,docs/specs/xai-design.md,§4.2;§4.9,c401f4881243645e7485ba350b39d29d56262a7c
+P4-§1.2,docs/specs/xai-design.md,§4.3 (A-BKT-1..5; C-1..C-4),c401f4881243645e7485ba350b39d29d56262a7c
+P4-§1.3,docs/specs/xai-design.md,§4.1 (A-OBS-1),c401f4881243645e7485ba350b39d29d56262a7c
+P4-§1.4,docs/specs/xai-design.md,§4.5;§4.6 (A-LVL-1);A-CNT-1,c401f4881243645e7485ba350b39d29d56262a7c
+P4-§1.5,docs/specs/xai-design.md,§5.2 (R-T R-3 R-1 R-2 R-END; A-SEL-1);§5.5,c401f4881243645e7485ba350b39d29d56262a7c
+P4-§1.6,docs/specs/xai-design.md,§5.2 notes;§5.7,c401f4881243645e7485ba350b39d29d56262a7c
+P4-table,docs/specs/xai-design.md,§14 assumptions register,c401f4881243645e7485ba350b39d29d56262a7c
+P4-example,docs/specs/xai-design.md,§4.7 worked example (rounded),c401f4881243645e7485ba350b39d29d56262a7c
+P4-§3..§5,docs/specs/xai-design.md,§4.1;§4.6;§4.8;§15 DX-3 DX-5;§16 Q2 Q6,c401f4881243645e7485ba350b39d29d56262a7c
+P5-§1.1,docs/specs/xai-design.md,§7.1,c401f4881243645e7485ba350b39d29d56262a7c
+P5-§1.2,docs/specs/xai-design.md,§7.2,c401f4881243645e7485ba350b39d29d56262a7c
+P5-§1.3,docs/specs/xai-design.md,§7.3,c401f4881243645e7485ba350b39d29d56262a7c
+P5-§1.4,docs/specs/xai-design.md,§7.4,c401f4881243645e7485ba350b39d29d56262a7c
+P5-§1.5,docs/specs/xai-design.md,§7.5 (A-HINT-1),c401f4881243645e7485ba350b39d29d56262a7c
+P5-§1.6,docs/specs/xai-design.md;docs/specs/software-spec.md,§7.6 (A-GUARD-1..3);WP7a,c401f4881243645e7485ba350b39d29d56262a7c
+P5-§1.7,docs/specs/xai-design.md,§7.7,c401f4881243645e7485ba350b39d29d56262a7c
+P5-§1.8,docs/specs/xai-design.md,§7.3;§7.8;§7.9,c401f4881243645e7485ba350b39d29d56262a7c
+P5-§1.9,docs/specs/xai-design.md,§7.10;§7.11,c401f4881243645e7485ba350b39d29d56262a7c
+P5-table,docs/specs/xai-design.md,§7.5 table,c401f4881243645e7485ba350b39d29d56262a7c
+P5-§3..§5,docs/specs/xai-design.md;docs/specs/lesson-methodology.md,§7.6 limits;§7.7 honest limit;§7.9;§7.10;§1.6 (pupil text reaches provider);§4.3 risk R-Q,c401f4881243645e7485ba350b39d29d56262a7c
+P6-§1.1,docs/specs/lesson-methodology.md,§1.9;§3.1;§3.2,c401f4881243645e7485ba350b39d29d56262a7c
+P6-§1.2,docs/specs/lesson-methodology.md,§6 M-1;§3.2 stage 4;§3.3,c401f4881243645e7485ba350b39d29d56262a7c
+P6-§1.3,docs/specs/lesson-methodology.md,§6 M-2 M-3;§2;§3.5,c401f4881243645e7485ba350b39d29d56262a7c
+P6-§1.4,docs/specs/lesson-methodology.md,§6 M-4;§3.3 ПР-1,c401f4881243645e7485ba350b39d29d56262a7c
+P6-§1.5,docs/specs/lesson-methodology.md,§6 M-6;§1.4,c401f4881243645e7485ba350b39d29d56262a7c
+P6-§1.6,docs/specs/lesson-methodology.md,§6 M-8;§5,c401f4881243645e7485ba350b39d29d56262a7c
+P6-§1.7,docs/specs/lesson-methodology.md,§6 M-10;§1.7;§6 values adopted,c401f4881243645e7485ba350b39d29d56262a7c
+P6-§1.8,docs/specs/lesson-methodology.md,§6 M-11;§1.5,c401f4881243645e7485ba350b39d29d56262a7c
+P6-§1.9,docs/specs/lesson-methodology.md,§3.5;§4.1-§4.3 fallbacks (a) (b),c401f4881243645e7485ba350b39d29d56262a7c
+P6-table,docs/specs/lesson-methodology.md,§3.2 (grade-8 defaults),c401f4881243645e7485ba350b39d29d56262a7c
+P6-§2..§5,docs/specs/lesson-methodology.md,§1.1;§1.2 M-P2;§2;§6 (risks; alternatives);§7,c401f4881243645e7485ba350b39d29d56262a7c
+P7-§1.1,docs/specs/xai-design.md;docs/specs/software-spec.md,§7.1;§7.2;§8.2 «Твої дані»;WP7a redact_pii;SDD-4 S-19,c401f4881243645e7485ba350b39d29d56262a7c
+P7-§1.2,docs/specs/xai-design.md;docs/specs/software-spec.md,§8.4;WP8,c401f4881243645e7485ba350b39d29d56262a7c
+P7-§1.3,docs/specs/xai-design.md;docs/specs/software-spec.md,§8.1-§8.3;WP8,c401f4881243645e7485ba350b39d29d56262a7c
+P7-§1.4,docs/specs/xai-design.md,§10.4;§5.5 (teacher also sees),c401f4881243645e7485ba350b39d29d56262a7c
+P7-§1.5,docs/specs/software-spec.md,SDD-4 S-03..S-07 S-10;WP1,c401f4881243645e7485ba350b39d29d56262a7c
+P7-§1.6,docs/specs/xai-design.md;docs/specs/software-spec.md,§5.8;WP8,c401f4881243645e7485ba350b39d29d56262a7c
+P7-§1.7,docs/specs/xai-design.md;docs/specs/software-spec.md;docs/logs/decisions.md,§16 Q4;SDD-0.2;D20 (3),c401f4881243645e7485ba350b39d29d56262a7c
+P7-§1.8,docs/specs/xai-design.md;docs/specs/software-spec.md,§12;SDD-0.2,c401f4881243645e7485ba350b39d29d56262a7c
+P7-§3..§5,docs/specs/xai-design.md;docs/specs/lesson-methodology.md,§8.4 legal status;§16 Q4;§1.6 OQ-4,c401f4881243645e7485ba350b39d29d56262a7c

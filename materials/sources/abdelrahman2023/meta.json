@@ -1,0 +1,61 @@
+{
+  "key": "abdelrahman2023",
+  "type": "article",
+  "title": "Knowledge Tracing: A Survey",
+  "authors": [
+    {
+      "family": "Abdelrahman",
+      "given": "Ghodai"
+    },
+    {
+      "family": "Wang",
+      "given": "Qing"
+    },
+    {
+      "family": "Nunes",
+      "given": "Bernardo"
+    }
+  ],
+  "year": 2023,
+  "container": "ACM Computing Surveys",
+  "volume": "55",
+  "issue": "11",
+  "pages": "1-37",
+  "publisher": "Association for Computing Machinery (ACM)",
+  "doi": "10.1145/3569576",
+  "url": "https://doi.org/10.1145/3569576",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; oa-pdf https://arxiv.org/pdf/2201.06953 (submittedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "ec01ecde5d990216b6acc87c30bf87fcb44e327048b5d27dd3173aa8210744fc",
+      "size": 2046976
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:27+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "its-sm",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): proposed for s2-6 (no forgetting in BKT), but only the arXiv preprint was read while the bib entry is the ACM journal version; corbett1995 already supports the sentence; restore the cluster if a sentence that the notes support cites it"
+  }
+}

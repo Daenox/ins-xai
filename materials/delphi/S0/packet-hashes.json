@@ -1,0 +1,10 @@
+{
+ "round": "S0",
+ "files": {
+  "00-instructions.md": "b94393901fb61ada1c8cfe18622bd9a2975650755facf97fb749fdcaffd5fce1",
+  "01-context.md": "b300b5f7549c7d617f6a5b0c8081a14fc900fd090c364e4b1a36141ed497ac38",
+  "img/probe.png": "a0a2db9e895699b510312883e418ee0620d34b48be96b368261c6bde061bba86",
+  "X1.md": "8875c5901a559408b96f7c402050ce9f4f1d27be9cd1bef98c2b104b1de65ceb"
+ },
+ "packet_sha256": "e6dabfcb6ac66cd467df31f2877ad2b351197bf37249a21b4b2572e45c3911b0"
+}

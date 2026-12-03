@@ -1,0 +1,14 @@
+{
+  "url": "https://osvita.ua/doc/files/news/978/97810/Inform_2026.pdf",
+  "final_url": "https://osvita.ua/doc/files/news/978/97810/Inform_2026.pdf",
+  "title": "",
+  "accessed": "2026-11-26",
+  "how_obtained": "playwright-headless:pdf",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "file.pdf": {
+      "sha256": "69240c57e0b9cd2a7e16c72ae8cb53b49940868c55343611364da7695fcecd73",
+      "bytes": 261182
+    }
+  }
+}

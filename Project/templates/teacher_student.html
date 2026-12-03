@@ -1,0 +1,196 @@
+{% extends "base.html" %}
+{% block title %}Трасування: {{ pupil.username }}{% endblock %}
+
+{# Трасування учня (xai-design §10.4, §9.4): усе відтворено зі спроб тими самими функціями, що й для учня #}
+{% macro rows_table(component, columns) -%}
+    <div class="overflow-x-auto">
+        <table class="min-w-full text-xs">
+            <thead><tr class="border-b text-left">{% for key, title in columns %}<th class="py-1 pr-3">{{ title }}</th>{% endfor %}</tr></thead>
+            <tbody>
+                {% for r in component.data.rows %}
+                <tr class="border-b align-top">{% for key, title in columns %}<td class="py-1 pr-3">{{ r[key] }}</td>{% endfor %}</tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{%- endmacro %}
+
+{% block content %}
+<div class="space-y-6">
+    <div class="flex flex-wrap items-baseline gap-3">
+        <a href="{{ url_for('teacher') }}" class="text-indigo-600 hover:underline text-sm">← Панель вчителя</a>
+        <h1 class="text-2xl font-bold">Трасування: {{ pupil.username }}</h1>
+    </div>
+
+    <!-- E2: рішення селектора (поточне або відтворене на момент спроби) -->
+    <section class="bg-white rounded-lg shadow p-5 space-y-2">
+        <h2 class="text-lg font-semibold">
+            {% if at %}Рішення на момент спроби #{{ at }}{% else %}Поточне рішення{% endif %}
+        </h2>
+        {% if at %}<p class="text-sm"><a href="{{ url_for('teacher_student', user_id=pupil.id) }}" class="text-indigo-600 hover:underline">Показати поточне рішення</a></p>{% endif %}
+        {% for c in decision.components %}
+            {% if c.kind == 'evidence_list' and c.text == 'Перевірені правила' %}
+                <p class="text-sm font-medium">{{ c.text }}</p>
+                {{ rows_table(c, [("rule_id", "Правило"), ("applies", "Застосовне"), ("reason", "Причина"), ("detail", "Деталі")]) }}
+            {% elif c.kind == 'evidence_list' %}
+                <details class="text-sm">
+                    <summary class="cursor-pointer font-medium">{{ c.text }}</summary>
+                    <ul class="mt-1 space-y-1 text-xs">
+                        {% for g in c.data.rows %}
+                        <li><b>{{ g.reason }}</b>: {% for t in g.tasks %}«{{ t.task }}» — {{ t.text }}{% if not loop.last %}; {% endif %}{% endfor %}</li>
+                        {% endfor %}
+                    </ul>
+                </details>
+            {% else %}
+                <p class="text-sm {% if c.kind == 'teacher_note' %}text-slate-500{% endif %}">{{ c.text }}</p>
+            {% endif %}
+        {% endfor %}
+    </section>
+
+    <!-- Призначення завдань учителем (R-T, xai-design §5.8): змінює рішення, але не оцінки -->
+    <section class="bg-white rounded-lg shadow p-5 space-y-3">
+        <h2 class="text-lg font-semibold">Призначення завдань</h2>
+        <p class="text-sm text-slate-500">Призначене завдання має пріоритет над рекомендацією системи, доки учень його не розв’яже
+            або ви не скасуєте призначення. Учень бачить, що завдання призначив учитель, і ваш коментар. Оцінки не змінюються.</p>
+        <form method="post" action="{{ url_for('assign_task', user_id=pupil.id) }}" class="flex flex-wrap gap-2 items-end text-sm">
+            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+            <label>Завдання
+                <select name="task_id" required class="block border rounded px-2 py-1">
+                    {% for t in assignable %}<option value="{{ t.id }}">{{ t.title }}</option>{% endfor %}
+                </select>
+            </label>
+            <label class="grow">Коментар (до {{ max_note }} символів)
+                <input name="note" maxlength="{{ max_note }}" class="block w-full border rounded px-2 py-1">
+            </label>
+            <button class="bg-indigo-600 hover:bg-indigo-700 text-white rounded px-3 py-1">Призначити</button>
+        </form>
+        {% if overrides %}
+        <table class="min-w-full text-xs">
+            <thead><tr class="border-b text-left"><th class="py-1 pr-3">№</th><th class="py-1 pr-3">Завдання</th><th class="py-1 pr-3">Коментар</th>
+                <th class="py-1 pr-3">Призначив</th><th class="py-1 pr-3">Коли</th><th class="py-1 pr-3">Стан</th></tr></thead>
+            <tbody>
+            {% for o in overrides %}
+                <tr class="border-b align-top">
+                    <td class="py-1 pr-3">#{{ o.id }}</td><td class="py-1 pr-3">{{ o.task_title }}</td>
+                    <td class="py-1 pr-3">{{ o.note }}</td><td class="py-1 pr-3">{{ o.teacher_name or '—' }}</td>
+                    <td class="py-1 pr-3 whitespace-nowrap">{{ o.created_at }}</td>
+                    <td class="py-1 pr-3">
+                        {% if o.cancelled_at %}скасовано {{ o.cancelled_at }}
+                        {% elif o.done %}виконано учнем{# похідний стан зі спроб, не зберігається #}
+                        {% else %}
+                        чинне
+                        <form method="post" action="{{ url_for('cancel_task_override', override_id=o.id) }}" class="inline">
+                            <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+                            <button class="text-indigo-600 hover:underline">Скасувати</button>
+                        </form>
+                        {% endif %}
+                    </td>
+                </tr>
+            {% endfor %}
+            </tbody>
+        </table>
+        {% else %}<p class="text-sm text-slate-500">Призначень ще не було.</p>{% endif %}
+    </section>
+
+    <!-- E1/E3 для кожного поняття: P(L), параметри, повна траса BKT -->
+    <section class="bg-white rounded-lg shadow p-5 space-y-3">
+        <h2 class="text-lg font-semibold">Модель учня за поняттями</h2>
+        {% for item in concepts %}
+        {% set e1 = item.e1 %}
+        <details class="border rounded p-3" {% if e1.record.level != 'not_started' %}open{% endif %}>
+            <summary class="cursor-pointer"><b>{{ item.concept.title }}</b> — {{ e1.get('label').text }}, P(L) = {{ e1.record.estimate | num2 }}</summary>
+            <div class="mt-2 space-y-1 text-sm">
+                {% for c in e1.components if c.kind in ("what", "why", "why_not") %}<p>{{ c.text }}</p>{% endfor %}
+                {% for c in item.e3.components %}<p>{{ c.text }}</p>{% endfor %}
+                {% set trace = e1.get('evidence_list') %}
+                {% if trace.data.rows %}
+                {{ rows_table(trace, [("attempt_id", "Спроба"), ("created_at", "Час"), ("task", "Завдання"), ("role", "Роль"),
+                                      ("verdict", "Вердикт"), ("prior", "m до"), ("posterior", "P(L | спостереження)"),
+                                      ("after", "m після"), ("d_evidence", "Δ доказу"), ("d_learning", "Δ навчання"),
+                                      ("delta", "Δ")]) }}
+                {% endif %}
+                {% for c in e1.components if c.kind == "teacher_note" %}<p class="text-xs text-slate-500">{{ c.text }}</p>{% endfor %}
+            </div>
+        </details>
+        {% endfor %}
+    </section>
+
+    <!-- Усі спроби з ролями, P(L) після врахованих і діагнозами E4 -->
+    <section class="bg-white rounded-lg shadow p-5 space-y-2">
+        <h2 class="text-lg font-semibold">Усі спроби</h2>
+        {% if attempts %}
+        <div class="overflow-x-auto">
+            <table class="min-w-full text-xs">
+                <thead>
+                    <tr class="border-b text-left">
+                        <th class="py-1 pr-3">Спроба</th><th class="py-1 pr-3">Час</th><th class="py-1 pr-3">Завдання</th>
+                        <th class="py-1 pr-3">Роль</th><th class="py-1 pr-3">Вердикт</th><th class="py-1 pr-3">P(L) після</th>
+                        <th class="py-1 pr-3">Діагноз (E4)</th><th class="py-1 pr-3"></th>
+                    </tr>
+                </thead>
+                <tbody>
+                {% for a in attempts %}
+                    <tr id="attempt-{{ a.row.id }}" data-role="{{ a.role }}" class="border-b align-top">
+                        <td class="py-1 pr-3">#{{ a.row.id }}</td>
+                        <td class="py-1 pr-3 whitespace-nowrap">{{ a.row.created_at }}</td>
+                        <td class="py-1 pr-3">{{ a.task.title if a.task else '—' }}</td>
+                        <td class="py-1 pr-3" title="{{ roles_help.get(a.role, '') }}">{{ a.role }}</td>
+                        <td class="py-1 pr-3">{{ '✓' if a.row.passed else '✗' }}</td>
+                        <td class="py-1 pr-3">{{ a.after | num2 if a.after is not none else '' }}</td>
+                        <td class="py-1 pr-3">
+                            {% if a.e4 %}
+                                {% set rows = a.e4.get('evidence_list') %}
+                                {% if rows %}
+                                    {% for r in rows.data.rows %}
+                                    <p><b>{{ r.rule_id }}</b> ({{ r.class_label }}, пріоритет {{ r.priority }}): {{ r.title }}.
+                                       <span class="text-slate-500">Докази: {{ r.evidence or '—' }}. Джерела: {{ r.sources | join(", ") or '—' }}.{% if r.design_assumption %} Проєктне припущення: {{ r.design_assumption }}{% endif %}</span></p>
+                                    {% endfor %}
+                                {% else %}{{ a.e4.get('what').text }}{% endif %}
+                            {% endif %}
+                        </td>
+                        <td class="py-1 pr-3 whitespace-nowrap">
+                            <a href="{{ url_for('teacher_student', user_id=pupil.id, at=a.row.id) }}" class="text-indigo-600 hover:underline">рішення на цей момент</a>
+                        </td>
+                    </tr>
+                    {% if a.row.origin == 'check' %}
+                    <tr class="border-b"><td></td><td colspan="7" class="pb-2">
+                        <details>
+                            <summary class="cursor-pointer text-slate-500">Код і результати тестів</summary>
+                            <pre class="font-mono bg-slate-50 rounded p-2 mt-1 whitespace-pre-wrap">{{ a.row.code }}</pre>
+                            {% for r in a.results %}
+                            {% set t = a.tests[loop.index0] if loop.index0 < a.tests | length else none %}
+                            <div class="grid md:grid-cols-2 gap-2 mt-1">
+                                <div><p class="text-slate-500">Тест {{ loop.index }}{% if t and not t.visible %} (прихований){% endif %}: вивід учня{% if r.timeout %} — тайм-аут{% endif %}</p>
+                                    <pre class="font-mono bg-slate-50 rounded p-1 whitespace-pre-wrap">{{ r.output }}{{ r.error }}</pre></div>
+                                <div><p class="text-slate-500">Очікуваний вивід (бачить лише вчитель)</p>
+                                    <pre class="font-mono bg-slate-50 rounded p-1 whitespace-pre-wrap">{{ t.expected if t else '' }}</pre></div>
+                            </div>
+                            {% endfor %}
+                        </details>
+                    </td></tr>
+                    {% endif %}
+                {% endfor %}
+                </tbody>
+            </table>
+        </div>
+        <p class="text-xs text-slate-500">Ролі спроб: {% for role, text in roles_help.items() %}<b>{{ role }}</b> — {{ text }}{% if not loop.last %}; {% endif %}{% endfor %}.</p>
+        {% else %}
+            <p class="text-slate-500">Учень ще не перевіряв розв’язків.</p>
+        {% endif %}
+    </section>
+
+    <!-- Чат із тьютором: запис E5 для вчителя (WP7b) -->
+    <section class="bg-white rounded-lg shadow p-5">
+        <h2 class="text-lg font-semibold mb-3">Чат із тьютором</h2>
+        {% for item in history %}
+        <div class="border rounded p-3 space-y-1 mb-3 text-sm">
+            <p class="text-xs text-slate-400">{{ item.created_at }}{% if item.task_title %} · {{ item.task_title }}{% endif %}</p>
+            <p class="whitespace-pre-wrap"><b>Учень:</b> {{ item.user_message }}</p>
+            {% with e5 = item.e5 %}{% include "_tutor_reply.html" %}{% endwith %}
+        </div>
+        {% else %}
+            <p class="text-slate-500">Цей учень ще не писав тьютору.</p>
+        {% endfor %}
+    </section>
+</div>
+{% endblock %}

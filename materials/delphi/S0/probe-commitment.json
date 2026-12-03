@@ -1,0 +1,8 @@
+{
+ "round": "S0",
+ "created": "2026-11-29T01:06:52+00:00",
+ "word_sha256": "e00038fcab62889d7ab6f64526563602e98efeb50b32ebdde0e359747571bb64",
+ "png_sha256": "a0a2db9e895699b510312883e418ee0620d34b48be96b368261c6bde061bba86",
+ "K1": "DLPH-989DD071",
+ "note": "the code word is recorded in the S0 run log after the batch (protocol §9.1)"
+}

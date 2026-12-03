@@ -1,0 +1,22 @@
+{
+  "url": "https://link.springer.com/journal/44217/about",
+  "final_url": "https://link.springer.com/journal/44217/about",
+  "title": "Page Not Found",
+  "accessed": "2026-11-28",
+  "how_obtained": "playwright-headless",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "page.html": {
+      "sha256": "2ba77bd1074ca1ceff91c3d8af31e86f2647bd2d933c594046cfa4d8fedda37c",
+      "bytes": 13166
+    },
+    "screenshot.png": {
+      "sha256": "f7d6fd9b81b752744292920ff2736473d9b304d4f9bde0c46f2775092367cd39",
+      "bytes": 22793
+    },
+    "text.txt": {
+      "sha256": "6f4f4add4c3be2c2b5d3fd82acc5f24d00b3b17706976e48fe9d8ebf8562700e",
+      "bytes": 277
+    }
+  }
+}

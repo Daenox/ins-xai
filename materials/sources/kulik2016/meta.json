@@ -1,0 +1,61 @@
+{
+  "key": "kulik2016",
+  "type": "article",
+  "title": "Effectiveness of Intelligent Tutoring Systems: A Meta-Analytic Review",
+  "authors": [
+    {
+      "family": "Kulik",
+      "given": "James A."
+    },
+    {
+      "family": "Fletcher",
+      "given": "J. D."
+    }
+  ],
+  "year": 2016,
+  "container": "Review of Educational Research",
+  "volume": "86",
+  "issue": "1",
+  "pages": "42-78",
+  "publisher": "American Educational Research Association (AERA)",
+  "doi": "10.3102/0034654315581420",
+  "url": "https://doi.org/10.3102/0034654315581420",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "its-sm",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.3102/0034654315581420 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "3da8f3b08e15684234b216027115601993a9b43fd3031e574e6d0774d43bbbc6",
+      "size": 45324
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "44247bb4279bb95109ede70e4307693f8a860cbae0103d5733f13ac6833d48f3",
+      "size": 26088
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "912c69c8af81a9219b7c15e8d446a4ab7a39005c275fa513df530b3e25771dbd",
+      "size": 474
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:12+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

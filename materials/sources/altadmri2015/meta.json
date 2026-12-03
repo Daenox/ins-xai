@@ -1,0 +1,51 @@
+{
+  "key": "altadmri2015",
+  "type": "inproceedings",
+  "title": "37 Million Compilations: Investigating Novice Programming Mistakes in Large-Scale Student Data",
+  "authors": [
+    {
+      "family": "Altadmri",
+      "given": "Amjad"
+    },
+    {
+      "family": "Brown",
+      "given": "Neil C.C."
+    }
+  ],
+  "year": 2015,
+  "container": "Proceedings of the 46th ACM Technical Symposium on Computer Science Education",
+  "volume": "",
+  "issue": "",
+  "pages": "522-527",
+  "publisher": "ACM",
+  "doi": "10.1145/2676723.2677258",
+  "url": "https://doi.org/10.1145/2676723.2677258",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "age-novice",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; oa-pdf https://kar.kent.ac.uk/46742/1/fp1187-altadmri.pdf (submittedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "f78f6eacd92b53bc58c3db8fe6592b3918f6d0547e82cd50de2d3438cb6b8e59",
+      "size": 471196
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:30+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'ACM Technical Symposium on Computer Science Education (SIGCSE)' (venue/series name, not checked)"
+    ]
+  }
+}

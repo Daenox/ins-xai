@@ -1,0 +1,68 @@
+{
+  "key": "beck2013",
+  "type": "incollection",
+  "title": "Wheel-Spinning: Students Who Fail to Master a Skill",
+  "authors": [
+    {
+      "family": "Beck",
+      "given": "Joseph E."
+    },
+    {
+      "family": "Gong",
+      "given": "Yue"
+    }
+  ],
+  "year": 2013,
+  "container": "Artificial Intelligence in Education",
+  "volume": "",
+  "issue": "",
+  "pages": "431-440",
+  "publisher": "Springer Berlin Heidelberg",
+  "doi": "10.1007/978-3-642-39112-5_44",
+  "url": "https://doi.org/10.1007/978-3-642-39112-5_44",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1007/978-3-642-39112-5_44 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "546929c875a1e176d4e2434afc8583614b62ec0b5a39ff09815ede1dca0dea49",
+      "size": 339077
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "cf77e2d2d3d48f2835e06f6f787a318a908daf28944b6a68bd393aa75fe11c29",
+      "size": 936503
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "645b21fed8e54e2856f90416b68eb731eb8a57acd5d4a0dabf24399285cec319",
+      "size": 8447
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:37+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'Lecture notes in computer science' (venue/series name, not checked)"
+    ]
+  },
+  "series": "Lecture Notes in Computer Science",
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "its-sm",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): Only candidate is rule R-3 (5 failed attempts) in s2-3:63 / s3-3:70, which is the project's own rule; notes say the Beck–Gong definition is abstract-only and must not be linked to it without full text.; restore the cluster if a sentence that the notes support cites it"
+  }
+}

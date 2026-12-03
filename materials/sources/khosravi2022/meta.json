@@ -1,0 +1,83 @@
+{
+  "key": "khosravi2022",
+  "type": "article",
+  "title": "Explainable Artificial Intelligence in education",
+  "authors": [
+    {
+      "family": "Khosravi",
+      "given": "Hassan"
+    },
+    {
+      "family": "Buckingham Shum",
+      "given": "Simon"
+    },
+    {
+      "family": "Chen",
+      "given": "Guanliang"
+    },
+    {
+      "family": "Conati",
+      "given": "Cristina"
+    },
+    {
+      "family": "Tsai",
+      "given": "Yi-Shan"
+    },
+    {
+      "family": "Kay",
+      "given": "Judy"
+    },
+    {
+      "family": "Knight",
+      "given": "Simon"
+    },
+    {
+      "family": "Martinez-Maldonado",
+      "given": "Roberto"
+    },
+    {
+      "family": "Sadiq",
+      "given": "Shazia"
+    },
+    {
+      "family": "Gašević",
+      "given": "Dragan"
+    }
+  ],
+  "year": 2022,
+  "container": "Computers and Education: Artificial Intelligence",
+  "volume": "3",
+  "issue": "",
+  "pages": "",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.caeai.2022.100074",
+  "url": "https://doi.org/10.1016/j.caeai.2022.100074",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xaied",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; local file: publisher VoR PDF (CC BY-NC-ND 4.0, gold OA) downloaded 2026-11-27 from UTS OPUS repository https://opus.lib.uts.edu.au/bitstream/10453/157545/4/1-s2.0-S2666920X22000297-main.pdf (title confirmed on first pages); second author corrected from Crossref split 'Shum, Simon Buckingham' to 'Buckingham Shum, Simon' per the VoR byline (p. 1) and the paper's own self-citations ('Buckingham Shum, 2019')",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "06147c36d82fcdfc53b728c1d7af95f34fb91ee675f2dbdf7987be06e75734fb",
+      "size": 12703633
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:09+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "article_number": "100074"
+}

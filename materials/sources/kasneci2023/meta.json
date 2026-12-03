@@ -1,0 +1,142 @@
+{
+  "key": "kasneci2023",
+  "type": "article",
+  "title": "ChatGPT for good? On opportunities and challenges of large language models for education",
+  "authors": [
+    {
+      "family": "Kasneci",
+      "given": "Enkelejda"
+    },
+    {
+      "family": "Sessler",
+      "given": "Kathrin"
+    },
+    {
+      "family": "Küchemann",
+      "given": "Stefan"
+    },
+    {
+      "family": "Bannert",
+      "given": "Maria"
+    },
+    {
+      "family": "Dementieva",
+      "given": "Daryna"
+    },
+    {
+      "family": "Fischer",
+      "given": "Frank"
+    },
+    {
+      "family": "Gasser",
+      "given": "Urs"
+    },
+    {
+      "family": "Groh",
+      "given": "Georg"
+    },
+    {
+      "family": "Günnemann",
+      "given": "Stephan"
+    },
+    {
+      "family": "Hüllermeier",
+      "given": "Eyke"
+    },
+    {
+      "family": "Krusche",
+      "given": "Stephan"
+    },
+    {
+      "family": "Kutyniok",
+      "given": "Gitta"
+    },
+    {
+      "family": "Michaeli",
+      "given": "Tilman"
+    },
+    {
+      "family": "Nerdel",
+      "given": "Claudia"
+    },
+    {
+      "family": "Pfeffer",
+      "given": "Jürgen"
+    },
+    {
+      "family": "Poquet",
+      "given": "Oleksandra"
+    },
+    {
+      "family": "Sailer",
+      "given": "Michael"
+    },
+    {
+      "family": "Schmidt",
+      "given": "Albrecht"
+    },
+    {
+      "family": "Seidel",
+      "given": "Tina"
+    },
+    {
+      "family": "Stadler",
+      "given": "Matthias"
+    },
+    {
+      "family": "Weller",
+      "given": "Jochen"
+    },
+    {
+      "family": "Kuhn",
+      "given": "Jochen"
+    },
+    {
+      "family": "Kasneci",
+      "given": "Gjergji"
+    }
+  ],
+  "year": 2023,
+  "container": "Learning and Individual Differences",
+  "volume": "103",
+  "issue": "",
+  "pages": "",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.lindif.2023.102274",
+  "url": "https://doi.org/10.1016/j.lindif.2023.102274",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "llm-cs",
+  "accessed": "2026-11-29",
+  "how_obtained": "копія, надана автором роботи (VoR, PDF видавця); попередній запис: article, копія LMU OA (submittedVersion/авторська версія, 13 с.; файл oa-lmu-copy.pdf)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "ae1870d42054e293b240551fac3a28ff65527159d91cbf55e7c2084b7e611abc",
+      "size": 602408
+    },
+    {
+      "name": "oa-lmu-copy.pdf",
+      "sha256": "3431b50680acf7cb7830c2138b060da2fc9eb3743ed47a49fa998caaa2ed80eb",
+      "size": 192080
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:03+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "article_number": "102274",
+  "version_read": "VoR",
+  "oa_copy_note": "Раніше читано відкриту копію LMU (https://epub.ub.uni-muenchen.de/125071/, 13 с., «A Position Paper»); її розбиття на розділи й тип матеріалу («position paper») відрізняються від VoR («Commentary», 9 с.)."
+}

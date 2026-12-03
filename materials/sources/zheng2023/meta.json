@@ -1,0 +1,95 @@
+{
+  "key": "zheng2023",
+  "type": "inproceedings",
+  "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+  "authors": [
+    {
+      "family": "Zheng",
+      "given": "Lianmin"
+    },
+    {
+      "family": "Chiang",
+      "given": "Wei-Lin"
+    },
+    {
+      "family": "Sheng",
+      "given": "Ying"
+    },
+    {
+      "family": "Zhuang",
+      "given": "Siyuan"
+    },
+    {
+      "family": "Wu",
+      "given": "Zhanghao"
+    },
+    {
+      "family": "Zhuang",
+      "given": "Yonghao"
+    },
+    {
+      "family": "Lin",
+      "given": "Zi"
+    },
+    {
+      "family": "Li",
+      "given": "Zhuohan"
+    },
+    {
+      "family": "Li",
+      "given": "Dacheng"
+    },
+    {
+      "family": "Xing",
+      "given": "Eric"
+    },
+    {
+      "family": "Zhang",
+      "given": "Hao"
+    },
+    {
+      "family": "Gonzalez",
+      "given": "Joseph"
+    },
+    {
+      "family": "Stoica",
+      "given": "Ion"
+    }
+  ],
+  "year": 2023,
+  "container": "Advances in Neural Information Processing Systems 36",
+  "volume": "",
+  "issue": "",
+  "pages": "46595-46623",
+  "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+  "doi": "10.52202/075280-2020",
+  "url": "https://doi.org/10.52202/075280-2020",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; NeurIPS proceedings PDF (VoR, Datasets and Benchmarks Track) https://proceedings.neurips.cc/paper_files/paper/2023/file/91f18a1287b398d378ef22505bf41832-Paper-Datasets_and_Benchmarks.pdf (curl, 2026-11-29); pages 46595-46623 from NeurIPS BibTeX/Crossref",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "1574982845157569b85c1214bfa9987000384d7a5e3b5fbdcc5a29afec59cb81",
+      "size": 1580141
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:54+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'neural information processing systems' (venue/series name, not checked)"
+    ]
+  }
+}

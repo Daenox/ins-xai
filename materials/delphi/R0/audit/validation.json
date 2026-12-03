@@ -1,0 +1,30 @@
+{
+ "PL1": {
+  "status": "valid",
+  "attempt": 1,
+  "file": "materials\\delphi\\R0\\responses\\PL1.json",
+  "warnings": [],
+  "attempts": [
+   {
+    "file": "materials\\delphi\\R0\\responses\\PL1.json",
+    "status": "valid",
+    "errors": [],
+    "warnings": []
+   }
+  ]
+ },
+ "PL2": {
+  "status": "valid",
+  "attempt": 1,
+  "file": "materials\\delphi\\R0\\responses\\PL2.json",
+  "warnings": [],
+  "attempts": [
+   {
+    "file": "materials\\delphi\\R0\\responses\\PL2.json",
+    "status": "valid",
+    "errors": [],
+    "warnings": []
+   }
+  ]
+ }
+}

@@ -1,0 +1,55 @@
+{
+  "key": "keuning2018",
+  "type": "article",
+  "title": "A Systematic Literature Review of Automated Feedback Generation for Programming Exercises",
+  "authors": [
+    {
+      "family": "Keuning",
+      "given": "Hieke"
+    },
+    {
+      "family": "Jeuring",
+      "given": "Johan"
+    },
+    {
+      "family": "Heeren",
+      "given": "Bastiaan"
+    }
+  ],
+  "year": 2018,
+  "container": "ACM Transactions on Computing Education",
+  "volume": "19",
+  "issue": "1",
+  "pages": "1-43",
+  "publisher": "Association for Computing Machinery (ACM)",
+  "doi": "10.1145/3231711",
+  "url": "https://doi.org/10.1145/3231711",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "age-novice",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; local file keuning.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "51fd25a48b04611128fa0fa2772ee5d1d0271216b9495b106e15ed0b7ba09f78",
+      "size": 5678435
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:07+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

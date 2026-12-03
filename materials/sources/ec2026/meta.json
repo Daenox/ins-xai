@@ -1,0 +1,83 @@
+{
+  "key": "ec2026",
+  "type": "report",
+  "title": "Guidelines on the ethical use of artificial intelligence and data in teaching and learning for educators",
+  "authors": [
+    {
+      "family": "European Commission, Directorate-General for Education, Youth, Sport and Culture",
+      "given": ""
+    }
+  ],
+  "year": 2026,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "Publications Office of the European Union",
+  "doi": "",
+  "url": "https://doi.org/10.2766/7967834",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "reg-intl",
+  "accessed": "2026-11-29",
+  "how_obtained": "EU Publications Office: record https://op.europa.eu/en/publication-detail/-/publication/f692aa0b-17a7-11f1-8870-01aa75ed71a1/language-en (op-record/) and PDF via download-handler (file.pdf, 48 pp., text.md), pw_fetch 2026-11-29; record of the superseded 2022 edition in op-record-2022/",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "55d0405f57317b53316423c1f0b197b2892f2294c787d8cab02ba0bd5b3d003d",
+      "size": 9568723
+    },
+    {
+      "name": "op-record/meta.json",
+      "sha256": "f7d7a3e27ecf1775e49ce7c933eab8e610594b676a189ff8246e15baede2c5e5",
+      "size": 1027
+    },
+    {
+      "name": "op-record/page.html",
+      "sha256": "b23d9bc9143ee608f5757cf3cdcdc07687539904e3a65348981d10a37665ef9c",
+      "size": 583670
+    },
+    {
+      "name": "op-record/text.txt",
+      "sha256": "42c1bd1b78dc88ceaefc4d6dee737281aebfe1b6e4b0b12f27b6068f022c9f30",
+      "size": 4380
+    },
+    {
+      "name": "op-record-2022/meta.json",
+      "sha256": "9155a5e5da081be07dbaf435149aecb68aba99051237fc023edfb81ee43b26ef",
+      "size": 1032
+    },
+    {
+      "name": "op-record-2022/page.html",
+      "sha256": "9069f581aa555c29436ff2c7544bf8e4f3642b32795c0697d3ca4429058b8c65",
+      "size": 586272
+    },
+    {
+      "name": "op-record-2022/text.txt",
+      "sha256": "d5e54cbf0d10d656d77f84794641e0cb6b175a80338ca6577656c0e9e7b3ac76",
+      "size": 4293
+    },
+    {
+      "name": "text.md",
+      "sha256": "1486c4b2252d955e1f1602879aa98a49b95fd188a8b583259ca76cf6beee54a7",
+      "size": 140516
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:52+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "place": "Luxembourg",
+  "isbn": "978-92-68-33189-7",
+  "doi_registered": "10.2766/7967834 (PDF edition; resolves via doi.org to op.europa.eu; not found in Crossref, OpenAlex or DataCite APIs, so kept out of the doi field)",
+  "edition": "updated edition («Latest edition»), manuscript completed November 2025, released on EU publications website 2026-06-12; supersedes the 2022 edition (DOI 10.2766/153756)",
+  "catalogue_number": "NC-01-25-186-EN-N",
+  "status_ua": "рекомендаційні настанови Європейської комісії; не обов’язкові, для України — орієнтир"
+}

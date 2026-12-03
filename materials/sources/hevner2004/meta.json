@@ -1,0 +1,59 @@
+{
+  "key": "hevner2004",
+  "type": "article",
+  "title": "Design Science in Information Systems Research",
+  "authors": [
+    {
+      "family": "Hevner",
+      "given": "Alan R."
+    },
+    {
+      "family": "March",
+      "given": "Salvatore T."
+    },
+    {
+      "family": "Park",
+      "given": "Jinsoo"
+    },
+    {
+      "family": "Ram",
+      "given": "Sudha"
+    }
+  ],
+  "year": 2004,
+  "container": "MIS Quarterly",
+  "volume": "28",
+  "issue": "1",
+  "pages": "75-106",
+  "publisher": "MIS Quarterly",
+  "doi": "10.2307/25148625",
+  "url": "https://doi.org/10.2307/25148625",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "methods",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; local file hevner.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "ea06fb3e18ccf0f7cf57bfdce49dd2e3d10e863f77a3fbc6e46a799f23258686",
+      "size": 262651
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:55+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

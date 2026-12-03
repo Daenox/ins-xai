@@ -1,0 +1,47 @@
+{
+  "key": "linstone2002",
+  "type": "book",
+  "title": "The Delphi Method: Techniques and Applications",
+  "year": 2002,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://web.archive.org/web/20191128162519/https://web.njit.edu/~turoff/pubs/delphibook/delphibook.pdf",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "Digital edition '©2002 Murray Turoff and Harold A. Linstone' (618 PDF pp., printed page numbers), distributed by the editors on M. Turoff's NJIT site https://web.njit.edu/~turoff/pubs/delphibook/delphibook.pdf (now 404); copy retrieved 2026-11-29 from the Internet Archive capture https://web.archive.org/web/20191128162519/https://web.njit.edu/~turoff/pubs/delphibook/delphibook.pdf; editors H. A. Linstone, M. Turoff; 2026-12-02 (bib-r1, R1-038): Linstone and Turoff moved from authors to editors (title page, file.pdf p. 1: «Edited by Harold A. Linstone … Murray Turoff»), so the description starts with the title and gives «/ ed. by H. A. Linstone, M. Turoff» (ДСТУ 8302 form for an edited collection)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "61f5a048ebbb99e0e440fdcbe1809ffcf9d943c63de01544603fb7ae385acd83",
+      "size": 11700935
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:16+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "editors": [
+    {
+      "family": "Linstone",
+      "given": "Harold A."
+    },
+    {
+      "family": "Turoff",
+      "given": "Murray"
+    }
+  ],
+  "authors": []
+}

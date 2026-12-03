@@ -1,0 +1,54 @@
+{
+  "date": "2026-11-27",
+  "verified": [
+    "baker2008",
+    "corbett1995",
+    "pelanek2017"
+  ],
+  "failed": [],
+  "results": {
+    "baker2008": {
+      "checked_at": "2026-11-27T18:58:42+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "corbett1995": {
+      "checked_at": "2026-11-27T18:58:43+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "pelanek2017": {
+      "checked_at": "2026-11-27T18:58:43+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    }
+  }
+}

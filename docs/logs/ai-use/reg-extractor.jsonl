@@ -1,0 +1,1 @@
+{"ts": "2026-11-26T18:20:01+00:00", "actor": "reg-extractor", "model": "claude-opus-5-5", "effort": "high", "kind": "analysis", "inputs": "materials/regulations/kdpu-kr-2026/text.md", "outputs": "docs/specs/regulation-requirements.md", "commit": "", "human_review": "pending"}

@@ -1,0 +1,28 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local database
+*.db
+
+# Office temp files
+~$*
+
+
+# Tooling / build outputs
+.venv/
+.pytest_cache/
+materials/**/_tmp/
+
+
+# TeX smoke-test build directories (scripts/setup/tex_smoke/run_smoke.py)
+materials/data/tests/tex-smoke-*/
+
+
+# Playwright MCP session logs (console, page snapshots)
+.playwright-mcp/

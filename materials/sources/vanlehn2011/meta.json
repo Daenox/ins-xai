@@ -1,0 +1,57 @@
+{
+  "key": "vanlehn2011",
+  "type": "article",
+  "title": "The Relative Effectiveness of Human Tutoring, Intelligent Tutoring Systems, and Other Tutoring Systems",
+  "authors": [
+    {
+      "family": "VanLehn",
+      "given": "Kurt"
+    }
+  ],
+  "year": 2011,
+  "container": "Educational Psychologist",
+  "volume": "46",
+  "issue": "4",
+  "pages": "197-221",
+  "publisher": "Informa UK Limited",
+  "doi": "10.1080/00461520.2011.611369",
+  "url": "https://doi.org/10.1080/00461520.2011.611369",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "its-sm",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1080/00461520.2011.611369 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "5917039beb6af67961394439df9187864ba0a1917def25fed0a6a472c1fcc5a5",
+      "size": 45344
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "9613617cd440ca9d29881e10af930a5d38baefb0649471686c7c01e43610652b",
+      "size": 25279
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "5a13f004ce77a127248342a7fd3bbfacad750bad383adcefeee604d2d29fbe7a",
+      "size": 473
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:48+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

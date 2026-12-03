@@ -1,0 +1,63 @@
+{
+  "key": "schmidt1997",
+  "type": "article",
+  "title": "Managing Delphi Surveys Using Nonparametric Statistical Techniques*",
+  "authors": [
+    {
+      "family": "Schmidt",
+      "given": "Roy C."
+    }
+  ],
+  "year": 1997,
+  "container": "Decision Sciences",
+  "volume": "28",
+  "issue": "3",
+  "pages": "763-774",
+  "publisher": "Wiley",
+  "doi": "10.1111/j.1540-5915.1997.tb01330.x",
+  "url": "https://doi.org/10.1111/j.1540-5915.1997.tb01330.x",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-30",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1111/j.1540-5915.1997.tb01330.x (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "81b305985d90057cc61647450007a5818ff0a00efc466ff8a5c9b00a53d770ed",
+      "size": 46565
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "9fd11b9a00bc0088076210660ae993917010f9d094de1f1b22c2fc696849ef47",
+      "size": 46554
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "db83d02e29232774e5d35cad1231625abca7c04e62028416aba818d2f959ae7d",
+      "size": 1352
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:36+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "delphi",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): Rows only say the paper offers a nonparametric method for ranking-type Delphi; no thesis sentence states that, and the notes do not support W's meaning (s3-2:87).; restore the cluster if a sentence that the notes support cites it"
+  }
+}

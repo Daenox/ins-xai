@@ -1,0 +1,28 @@
+# TT-13: S, F, F на трьох різних завданнях одного поняття (Project/student_model.py, без змін коду)
+concept: if-else «Розгалуження if та else»
+tasks_per_concept: 5
+tasks_per_concept_all: output-and-vars=5, input-types=5, if-else=5, elif-chains=5, logic-ops=5, for-range=5, accumulators=5, while-loop=5, list-iteration=5, list-filter-sum=5, list-search=5
+params: P(L0) = 0.2; P(T) = 0.1; P(G) = 0.2; P(S) = 0.1; threshold = 0.95; K_TRIES = 3
+sequence: S F F
+
+# ролі всіх спроб (A-OBS-1)
+attempt 1 task if-else-01 passed=True role=obs_correct
+attempt 2 task if-else-02 passed=False role=try
+attempt 3 task if-else-02 passed=False role=try
+attempt 4 task if-else-02 passed=False role=obs_incorrect
+attempt 5 task if-else-03 passed=False role=try
+attempt 6 task if-else-03 passed=False role=try
+attempt 7 task if-else-03 passed=False role=obs_incorrect
+
+# P(L) після кожного врахованого спостереження
+start P(L) = 0.2000
+obs 1 task if-else-01 S prior = 0.2000 posterior = 0.5294 P(L) = 0.5765
+obs 2 task if-else-02 F prior = 0.5765 posterior = 0.1454 P(L) = 0.2309
+obs 3 task if-else-03 F prior = 0.2309 posterior = 0.0362 P(L) = 0.1325
+
+estimate: 0.1325
+level: learning
+k: 3
+tasks_status: if-else-01=solved, if-else-02=failed_out, if-else-03=failed_out, if-else-04=new, if-else-05=new
+tasks_left: 2
+pool_short: True

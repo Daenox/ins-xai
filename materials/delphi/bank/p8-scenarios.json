@@ -1,0 +1,50 @@
+{
+ "schema": "p8-scenarios/1",
+ "frozen_by": "amendment A1 (delphi-protocol.md 3.2, 4.7, 17 A1 item 5)",
+ "status": "Defined before any explain.py output exists. Only INPUTS (synthetic traces, selection rules) are fixed here; the texts and screenshots are produced later by scripts/delphi/build_p8_packet.py at the tag delphi-p8-freeze and are never edited by hand.",
+ "general_rules": {
+  "data": "Every trace is a deterministic synthetic learner trace of a synthetic pupil «Учень N» (no real names), seeded into a temporary database through the real modules (WP10 demo-seed machinery), labelled «синтетичні демонстраційні дані; згенеровано системою» in the packet.",
+  "content": "Concepts and tasks are those of the content file at the freeze tag. C_A = the first concept by position that has at least one prerequisite and at least 4 tasks; C_0 = the first prerequisite of C_A by position; T_A1, T_A2, ... = the tasks of C_A by position. «Distinct submission» and «failed out» are as in xai-design.md §4.1 (K_TRIES distinct failed submissions).",
+  "submissions": "A correct submission is the task's reference solution; a failed submission number j of a task is the reference solution with the comment line «# спроба j» prepended and the last output line removed from the browser-reported output (a distinct, failing submission).",
+  "texts": "Each scenario's explanation texts are included verbatim, for the audience named; the teacher rendering is included only where the audience says teacher.",
+  "omission": "A scenario that cannot be produced at the freeze tag (e.g. the feature is missing or the rule never fires) is omitted, never replaced or edited; coverage is reported as «k з 11» in A2.",
+  "seeded_lot": "lot(name, n) = int(sha256(f\"{MASTER_SEED}|P8|{name}\".encode()).hexdigest()[:8], 16) % n, with MASTER_SEED from A1.",
+  "screens": "Screens are captured with scripts/screens/capture_screens.py at 1280x800 from the scenario states named below; each image is accompanied in P8.md by the visible text of that screen extracted mechanically (innerText), with no author-written description (delphi-protocol.md 9.1 rule 6). Images go to P8-img/<file>.png, PNG, at most 1 600 px wide."
+ },
+ "dropped": [
+  {"id": "SC04", "reason": "Protocol 4.7 keeps SC04 (a wrong answer that raises the estimate at low mastery) only if the approved spec keeps this case. xai-design.md §4.3 constraint C-4 (monotonicity, P(L0) > L*) makes every counted incorrect observation lower the estimate, so the case cannot occur. The ID SC04 is retired and never reused."}
+ ],
+ "scenarios": [
+  {"id": "SC01", "anchor": "P8-§1.1", "explanation": "E1", "audience": ["student"], "situation": "concept mastered after a run of correct attempts",
+   "trace": "«Учень 1»: T_A1, T_A2, T_A3 each solved with the first submission (three correct observations in C_A).", "render": "E1 student components for C_A (label, why, why_not), as on the dashboard.", "p8_items": ["P8.1"]},
+  {"id": "SC02", "anchor": "P8-§1.2", "explanation": "E1", "audience": ["student"], "situation": "not mastered; mixed attempts",
+   "trace": "«Учень 2»: T_A1 solved with the first submission; T_A2 failed out (3 distinct failed submissions); T_A3 solved with the second submission (one failed submission first).", "render": "E1 student components for C_A.", "p8_items": ["P8.1"]},
+  {"id": "SC03", "anchor": "P8-§1.3", "explanation": "E1", "audience": ["teacher"], "situation": "full trace of SC02 (per-attempt contributions)",
+   "trace": "the state of SC02 («Учень 2»).", "render": "E1 teacher rendering for C_A: estimate, parameters, full attempt trace with per-attempt changes and the rounding footnote.", "p8_items": ["P8.2"]},
+  {"id": "SC05", "anchor": "P8-§1.4", "explanation": "E2", "audience": ["student"], "situation": "rule «продовжити поточне поняття» (R-1), with the contrastive «чому не …» lines",
+   "trace": "«Учень 3»: T_A1 solved with the first submission; T_A2 one failed submission (in progress).", "render": "E2 student components of the current decision (main line and the default «Чому не …?» foils).", "p8_items": ["P8.3"]},
+  {"id": "SC06", "anchor": "P8-§1.5", "explanation": "E2", "audience": ["student"], "situation": "rule «наступне відкрите поняття» (R-2)",
+   "trace": "«Учень 4»: the first three tasks of C_0 each solved with the first submission (C_0 mastered); no attempt elsewhere.", "render": "E2 student components of the current decision.", "p8_items": ["P8.3"]},
+  {"id": "SC07", "anchor": "P8-§1.6", "explanation": "E2", "audience": ["student", "teacher"], "situation": "rule «застряг → повторення або вчитель» (R-3)",
+   "trace": "«Учень 5»: T_A1 failed out (3 distinct failed submissions), then 2 distinct failed submissions of T_A2 (5 trailing failures in C_A, no correct observation in C_A).", "render": "E2 student components and E2 teacher rendering of the current decision.", "p8_items": ["P8.3"]},
+  {"id": "SC08", "anchor": "P8-§1.7", "explanation": "E3", "audience": ["student"], "situation": "«ще k правильних», k = 1",
+   "trace": "«Учень 6»: T_A1 and T_A2 each solved with the first submission (under the A1 parameters k = 1, xai-design §4.7).", "render": "E3 student «next» component for C_A.", "p8_items": ["P8.4"]},
+  {"id": "SC09", "anchor": "P8-§1.8", "explanation": "E3", "audience": ["student"], "situation": "k >= 3",
+   "trace": "«Учень 7»: T_A1 failed out (3 distinct failed submissions); no other observation (under the A1 parameters the estimate falls below P(L0), so k >= 3).", "render": "E3 student «next» component for C_A (default text, or the pool_short text if k exceeds the unresolved tasks; whichever the system renders).", "p8_items": ["P8.4"]},
+  {"id": "SC10", "anchor": "P8-§1.9", "explanation": "E4", "audience": ["student"], "situation": "syntax error (rule detector)",
+   "trace": "«Учень 8»: one submission of the first task (by position) of topic «Розгалуження» whose reference solution has an «if» line, equal to that reference solution with the final colon of its first «if» line removed.", "render": "E4 student components (what, next) of the check panel.", "p8_items": ["P8.5"]},
+  {"id": "SC11", "anchor": "P8-§1.10", "explanation": "E4", "audience": ["student"], "situation": "logic or output error from the error catalogue",
+   "trace": "detector D = sorted(ids of catalogue detectors with error_class «logic» registered at the freeze tag)[lot(\"SC11\", n)]; «Учень 9»: one submission whose code and browser-reported outputs are the first positive (+) example of D in the Project test suite at the freeze tag (file order), on the first task (by position) of a concept D applies to.", "render": "E4 student components (what, next) of the check panel.", "p8_items": ["P8.5"]},
+  {"id": "SC12", "anchor": "P8-§1.11", "explanation": "E5", "audience": ["student"], "situation": "tutor reply with its label",
+   "trace": "If materials/data/llm-samples/ holds logged real responses at the freeze tag: candidates = samples whose stored record has source «llm» and was shown (not replaced), sorted by file name; the sample is candidates[lot(\"SC12\", n)], rendered for its stored state. Otherwise: the rule-based tutor reply for the state of SC10 with the LLM disabled, captioned as the rule-based reply.", "render": "E5 student components: reply, label, «На що спирався тьютор», «Пояснення від ШІ» (LLM case only).", "p8_items": ["P8.6"]}
+ ],
+ "screens": [
+  {"id": "S1", "anchor": "P8-§1.12", "wp10_file": "course-check-e4", "image": "P8-img/course-check-e4.png", "state": "course page of «Учень 8» (SC10) after the check", "p8_items": ["P8.5"]},
+  {"id": "S2", "anchor": "P8-§1.13", "wp10_file": "dashboard", "image": "P8-img/dashboard.png", "state": "pupil dashboard of «Учень 2» (SC02)", "p8_items": ["P8.1"]},
+  {"id": "S3", "anchor": "P8-§1.14", "wp10_file": "why-task-e2", "image": "P8-img/why-task-e2.png", "state": "«Чому це завдання?» of «Учень 3» (SC05)", "p8_items": ["P8.3"]},
+  {"id": "S4", "anchor": "P8-§1.15", "wp10_file": "chat-labels", "image": "P8-img/chat-labels.png", "state": "chat of the SC12 state", "p8_items": ["P8.6"]},
+  {"id": "S5", "anchor": "P8-§1.16", "wp10_file": "teacher-trace", "image": "P8-img/teacher-trace.png", "state": "teacher trace view of «Учень 2» (SC03), seen by the teacher of that pupil's class", "p8_items": ["P8.2"]},
+  {"id": "S6", "anchor": "P8-§1.17", "wp10_file": "about-ai", "image": "P8-img/about-ai.png", "state": "public page /about-ai with the default configuration (no login), pupil level and the expanded «Для вчителів і батьків — докладніше» level", "p8_items": ["P8.7"]}
+ ],
+ "p8_md_layout": "P8.md follows the 4.2 template with the status «реалізовано й перевірено тестами». Section 1 holds one element per scenario ([P8-§1.1]..[P8-§1.11], in the order above, with the verbatim texts), then one element per screen ([P8-§1.12]..[P8-§1.17] for S1..S6, image plus innerText). The rest of the layout is fixed in build_p8_packet.py and recorded in A2."
+}

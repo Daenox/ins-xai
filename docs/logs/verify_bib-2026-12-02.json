@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-02",
+  "verified": [
+    "agarwal2024",
+    "barrett2025",
+    "bertolotti2025",
+    "conati2018",
+    "dalkey1962",
+    "doshi-velez2017",
+    "ec2026",
+    "holstein2019",
+    "khajah2016",
+    "kharchenko2026",
+    "kharchenko2026b",
+    "kobylnyk2022",
+    "linstone2002",
+    "nobrega2025",
+    "pelanek2017",
+    "phillips2021",
+    "piech2015",
+    "scheibe2002",
+    "unesco2023",
+    "vondergracht2012",
+    "xu2013"
+  ],
+  "failed": [],
+  "results": {
+    "agarwal2024": {
+      "checked_at": "2026-12-02T19:09:30+00:00",
+      "source": "arxiv",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "barrett2025": {
+      "checked_at": "2026-12-02T19:10:16+00:00",
+      "source": "arxiv",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": [
+        "arXiv comment: 48 pages, 10 figures, 6 tables"
+      ]
+    },
+    "bertolotti2025": {
+      "checked_at": "2026-12-02T19:10:28+00:00",
+      "source": "arxiv",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "conati2018": {
+      "checked_at": "2026-12-02T19:10:41+00:00",
+      "source": "arxiv",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": [
+        "arXiv comment: presented at 2018 ICML Workshop on Human Interpretability in Machine Learning (WHI 2018), Stockholm, Sweden"
+      ]
+    },
+    "dalkey1962": {
+      "checked_at": "2026-12-02T19:10:51+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "doshi-velez2017": {
+      "checked_at": "2026-12-02T19:10:51+00:00",
+      "source": "arxiv",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "ec2026": {
+      "checked_at": "2026-12-02T19:11:01+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "holstein2019": {
+      "checked_at": "2026-12-02T19:11:01+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue"
+      ],
+      "mismatches": [],
+      "flags": [
+        "pages '27-52' not confirmed by crossref"
+      ]
+    },
+    "khajah2016": {
+      "checked_at": "2026-12-02T19:11:02+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "kharchenko2026": {
+      "checked_at": "2026-12-02T19:11:02+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "kharchenko2026b": {
+      "checked_at": "2026-12-02T19:11:03+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "year differs by 1 (crossref: 2025, meta: 2026); online vs print?",
+        "year differs by 1 (openalex: 2025, meta: 2026); online vs print?"
+      ]
+    },
+    "kobylnyk2022": {
+      "checked_at": "2026-12-02T19:11:04+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "linstone2002": {
+      "checked_at": "2026-12-02T19:11:05+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "nobrega2025": {
+      "checked_at": "2026-12-02T19:11:05+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "pelanek2017": {
+      "checked_at": "2026-12-02T19:11:05+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "phillips2021": {
+      "checked_at": "2026-12-02T19:11:07+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": [
+        "issue 'NISTIR 8312' not confirmed by crossref"
+      ]
+    },
+    "piech2015": {
+      "checked_at": "2026-12-02T19:11:08+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "scheibe2002": {
+      "checked_at": "2026-12-02T19:11:08+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "unesco2023": {
+      "checked_at": "2026-12-02T19:11:08+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": [
+        "override: first_author (openalex) found 'miao'; The title page (file.pdf p. 1, 4) names no personal author; OpenAlex takes Miao F. and Holmes W. from the acknowledgements («the drafting of the publication was led by Fengchun Miao … Wayne Holmes … who co-drafted»); Crossref lists no authors. Corporate author UNESCO. Checked by the main session on 2026-11-29."
+      ]
+    },
+    "vondergracht2012": {
+      "checked_at": "2026-12-02T19:11:09+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "first_author: compound family name 'von der gracht' vs openalex 'gracht' (name split)"
+      ]
+    },
+    "xu2013": {
+      "checked_at": "2026-12-02T19:11:10+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "key": "morze2023",
+  "type": "online",
+  "title": "Модельна навчальна програма «Інформатика. 7–9 класи» для закладів загальної середньої освіти",
+  "authors": [
+    {
+      "family": "Морзе",
+      "given": "Н. В."
+    },
+    {
+      "family": "Барна",
+      "given": "О. В."
+    }
+  ],
+  "year": 2023,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://osvita.ua/doc/files/news/901/90146/Informatyka_7-9_kl_Morze_ta_in_12_09_202.pdf",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "norm-ua",
+  "accessed": "2026-11-26",
+  "how_obtained": "osvita.ua PDF https://osvita.ua/doc/files/news/901/90146/Informatyka_7-9_kl_Morze_ta_in_12_09_202.pdf (fetched 2026-11-26 with pw_fetch, copied from materials/curriculum/mp-morze; title confirmed on first pages); text.md = PyMuPDF text layer",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "2c84a705e5a77eea583aa5094e0559b41a2b437c0b3330997eb766a9b0a45ac3",
+      "size": 423319
+    },
+    {
+      "name": "text.md",
+      "sha256": "2e6b64a59fdd44f1f1894ff281818dbeac3a37ea7964dd820ecc5c9ccfbb0ceb",
+      "size": 108243
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:23+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "grif": "«Рекомендовано Міністерством освіти і науки України» (наказ МОН від 06.09.2023 № 1090)",
+  "status_ua": "рекомендаційний: модельна навчальна програма з грифом МОН; заклад обирає модельну програму",
+  "mirror": "osvita.ua (не звірено з оригіналом на mon.gov.ua / imzo.gov.ua)"
+}

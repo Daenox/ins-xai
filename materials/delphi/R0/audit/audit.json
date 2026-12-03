@@ -1,0 +1,195 @@
+{
+ "round": "R0",
+ "spawns": {
+  "PL1": {
+   "panelist": "PL1",
+   "agent_id": "a40b15aa7f5fe4173",
+   "agent_type": "delphi-panelist-pl1",
+   "identity_ok": true,
+   "first_ts": "2026-11-29T12:01:16.237Z",
+   "last_ts": "2026-11-29T12:02:36.871Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R0\\prompts\\PL1.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r0-pl1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\instruments\\pl1.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [
+    "SubagentHandback"
+   ],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r0-pl1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\responses\\pl1.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-haiku-5-5"
+   ],
+   "effort_observed": [
+    "medium"
+   ],
+   "meta_model_alias": "haiku",
+   "requested": {
+    "tier": "haiku",
+    "effort": "medium"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "віді: C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R0/re"
+    },
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "тану: C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/R0-P"
+    }
+   ],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R0\\transcripts\\agent-a40b15aa7f5fe4173.jsonl",
+   "transcript_sha256": "ce1e7142978e91962d8979306932ef5b18c01e5a7efc9dc6812110bcd5bc8cbc",
+   "meta_sha256": "753af2cef771cd5fd8f370879afd58949ef75da68e5c269934fc5f58ba2acc6d"
+  },
+  "PL2": {
+   "panelist": "PL2",
+   "agent_id": "aa628b3c63c7c8fff",
+   "agent_type": "delphi-panelist-pl2",
+   "identity_ok": true,
+   "first_ts": "2026-11-29T12:01:27.087Z",
+   "last_ts": "2026-11-29T12:03:44.712Z",
+   "notes": [],
+   "attempt": 1,
+   "prompt_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R0\\prompts\\PL2.txt",
+   "prompt_match": true,
+   "server_tool_calls": [],
+   "blocked_calls": [],
+   "guard_blocked_attempts": 0,
+   "read_audit": {
+    "ok": true,
+    "breaches": [],
+    "executed_reads": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r0-pl2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\instruments\\pl2.json",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\00-instructions.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\01-context.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p1.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p3.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p4.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p5.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p6.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\packet\\p7.md"
+    ]
+   },
+   "harness_calls": [
+    "SubagentHandback"
+   ],
+   "coverage": {
+    "ok": true,
+    "missing": []
+   },
+   "write_audit": {
+    "ok": true,
+    "breaches": [],
+    "missing": [],
+    "executed_writes": [
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\docs\\state\\delphi\\r0-pl2.md",
+     "c:\\users\\daenox\\desktop\\kharchenko_thesis\\materials\\delphi\\r0\\responses\\pl2.json"
+    ]
+   },
+   "model_id_observed": [
+    "claude-opus-5-5"
+   ],
+   "effort_observed": [
+    "high"
+   ],
+   "meta_model_alias": "opus",
+   "requested": {
+    "tier": "opus",
+    "effort": "high"
+   },
+   "tier_matches": true,
+   "effort_matches": true,
+   "canaries": {},
+   "canary_ok": true,
+   "leakage_hits": [
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "ли:\n- C:/Users/Daenox/Desktop/Kharchenko_thesis/materials/delphi/R0/re"
+    },
+    {
+     "term": "Kharchenko",
+     "where": "tool_input",
+     "snippet": "son\n- C:/Users/Daenox/Desktop/Kharchenko_thesis/docs/state/delphi/R0-P"
+    }
+   ],
+   "passed": true,
+   "transcript_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R0\\transcripts\\agent-aa628b3c63c7c8fff.jsonl",
+   "transcript_sha256": "97c67927ad44c41bfce017915db1689ebea52cef5756e36564947afe688e9c11",
+   "meta_sha256": "ef8e82d360d398df847bd3306bfdc520f3772ebd4f211707d77da88633d6cc16"
+  }
+ },
+ "ignored": [],
+ "guard": {
+  "by_agent_type": {
+   "delphi-panelist-pl1": {
+    "allow": 14,
+    "deny": 0
+   },
+   "delphi-panelist-pl2": {
+    "allow": 14,
+    "deny": 0
+   }
+  },
+  "unexpected_agent_types": [],
+  "missing_panelists": []
+ },
+ "summary": {
+  "total": 2,
+  "passed": 2,
+  "failed": [],
+  "blocked_total": 0
+ },
+ "batch_git": {
+  "ok": true,
+  "unexpected": [],
+  "changed": [
+   "docs/state/delphi/R0-PL1.md",
+   "docs/state/delphi/R0-PL2.md",
+   "materials/delphi/R0/audit/guard.log",
+   "materials/delphi/R0/responses/PL1.json",
+   "materials/delphi/R0/responses/PL2.json"
+  ]
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "P01": {
+  "tier": "haiku",
+  "effort": "medium"
+ },
+ "P02": {
+  "tier": "sonnet",
+  "effort": "high"
+ },
+ "P03": {
+  "tier": "opus",
+  "effort": "xhigh"
+ },
+ "P04": {
+  "tier": "opus",
+  "effort": "max"
+ },
+ "P05": {
+  "tier": "haiku",
+  "effort": "high"
+ },
+ "P06": {
+  "tier": "sonnet",
+  "effort": "xhigh"
+ },
+ "P07": {
+  "tier": "opus",
+  "effort": "medium"
+ },
+ "P08": {
+  "tier": "opus",
+  "effort": "max"
+ },
+ "P09": {
+  "tier": "haiku",
+  "effort": "xhigh"
+ },
+ "P10": {
+  "tier": "sonnet",
+  "effort": "medium"
+ },
+ "P11": {
+  "tier": "opus",
+  "effort": "high"
+ },
+ "P12": {
+  "tier": "opus",
+  "effort": "max"
+ }
+}

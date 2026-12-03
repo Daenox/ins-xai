@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-28",
+  "verified": [
+    "denny2024",
+    "greshake2023",
+    "kasneci2023",
+    "kazemitabaar2023",
+    "prather2023",
+    "prather2024"
+  ],
+  "failed": [],
+  "results": {
+    "denny2024": {
+      "checked_at": "2026-11-28T20:27:10+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "greshake2023": {
+      "checked_at": "2026-11-28T20:27:10+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Workshop on Artificial Intelligence and Security (AISec)' (venue/series name, not checked)"
+      ]
+    },
+    "kasneci2023": {
+      "checked_at": "2026-11-28T20:27:12+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "kazemitabaar2023": {
+      "checked_at": "2026-11-28T20:27:13+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'CHI Conference on Human Factors in Computing Systems' (venue/series name, not checked)"
+      ]
+    },
+    "prather2023": {
+      "checked_at": "2026-11-28T20:27:14+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE)' (venue/series name, not checked)"
+      ]
+    },
+    "prather2024": {
+      "checked_at": "2026-11-28T20:27:15+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Conference on International Computing Education Research (ICER)' (venue/series name, not checked)"
+      ]
+    }
+  }
+}

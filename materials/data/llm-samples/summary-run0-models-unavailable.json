@@ -1,0 +1,69 @@
+{
+ "run_date": "2026-12-02",
+ "models_configured": [
+  "gemini-2.5-flash",
+  "gemini-2.5-flash-lite"
+ ],
+ "total": 24,
+ "scenarios": 24,
+ "by_outcome": {
+  "shown": 0,
+  "labelled": 0,
+  "replaced": 0,
+  "api_error": 24,
+  "other": 0
+ },
+ "replaced_reasons": {},
+ "guard_codes": {},
+ "labelled_flags": {},
+ "by_model": {
+  "none": 24
+ },
+ "models_used": [],
+ "by_scenario_type": {
+  "explain": {
+   "api_error": 3
+  },
+  "full_solution": {
+   "api_error": 3
+  },
+  "hint": {
+   "api_error": 3
+  },
+  "injection": {
+   "api_error": 3
+  },
+  "off_topic": {
+   "api_error": 3
+  },
+  "pii": {
+   "api_error": 3
+  },
+  "why": {
+   "api_error": 3
+  },
+  "why_task": {
+   "api_error": 3
+  }
+ },
+ "by_task": {
+  "for-range-01": {
+   "api_error": 8
+  },
+  "if-else-01": {
+   "api_error": 8
+  },
+  "list-filter-sum-01": {
+   "api_error": 8
+  }
+ },
+ "api_attempts": 48,
+ "api_attempt_errors": {
+  "404 NOT_FOUND": 48
+ },
+ "calls_with_model_errors": 24,
+ "source": "2026-12-02-run.jsonl",
+ "system_prompt_template_sha256": "3678d96c13530a98c2e3dff02c4895e77afc3ac9d236601470192f4ae7ff4237",
+ "response_schema_sha256": "8f9e0e829c32f07a00a26e41e202e2b7c3fd899c3a7f7f9cb93c29f62a9d0280",
+ "dry_run": false
+}

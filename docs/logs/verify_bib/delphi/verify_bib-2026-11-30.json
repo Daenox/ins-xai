@@ -1,0 +1,357 @@
+{
+  "date": "2026-11-30",
+  "verified": [
+    "aher2023",
+    "argyle2023",
+    "barrett2025",
+    "bertolotti2025",
+    "cohen1968",
+    "dalkey1962",
+    "dalkey1963",
+    "diamond2014",
+    "dillion2023",
+    "hsu2007",
+    "hyndman1996",
+    "junger2017",
+    "kendall1939",
+    "linstone2002",
+    "nobrega2025",
+    "okoli2004",
+    "panickssery2024",
+    "scheibe2002",
+    "schmidt1997",
+    "sclar2024",
+    "sharma2024",
+    "vondergracht2012",
+    "wang2025",
+    "zheng2023"
+  ],
+  "failed": [],
+  "results": {
+    "aher2023": {
+      "checked_at": "2026-11-30T09:48:31+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "argyle2023": {
+      "checked_at": "2026-11-30T09:48:31+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "barrett2025": {
+      "checked_at": "2026-11-30T09:48:32+00:00",
+      "source": "arxiv",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": [
+        "arXiv comment: 48 pages, 10 figures, 6 tables"
+      ]
+    },
+    "bertolotti2025": {
+      "checked_at": "2026-11-30T09:48:32+00:00",
+      "source": "arxiv",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "cohen1968": {
+      "checked_at": "2026-11-30T09:48:33+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "dalkey1962": {
+      "checked_at": "2026-11-30T09:48:34+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "dalkey1963": {
+      "checked_at": "2026-11-30T09:48:34+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "diamond2014": {
+      "checked_at": "2026-11-30T09:48:34+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "dillion2023": {
+      "checked_at": "2026-11-30T09:48:35+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "hsu2007": {
+      "checked_at": "2026-11-30T09:48:36+00:00",
+      "source": "openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container"
+      ],
+      "mismatches": [],
+      "flags": [
+        "DOI not found in Crossref"
+      ]
+    },
+    "hyndman1996": {
+      "checked_at": "2026-11-30T09:48:37+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "junger2017": {
+      "checked_at": "2026-11-30T09:48:37+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "kendall1939": {
+      "checked_at": "2026-11-30T09:48:38+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "linstone2002": {
+      "checked_at": "2026-11-30T09:48:39+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "nobrega2025": {
+      "checked_at": "2026-11-30T09:48:39+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "okoli2004": {
+      "checked_at": "2026-11-30T09:48:40+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "panickssery2024": {
+      "checked_at": "2026-11-30T09:48:41+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'neural information processing systems' (venue/series name, not checked)"
+      ]
+    },
+    "scheibe2002": {
+      "checked_at": "2026-11-30T09:48:41+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "schmidt1997": {
+      "checked_at": "2026-11-30T09:48:41+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "sclar2024": {
+      "checked_at": "2026-11-30T09:48:42+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "sharma2024": {
+      "checked_at": "2026-11-30T09:48:42+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "vondergracht2012": {
+      "checked_at": "2026-11-30T09:48:42+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "first_author: compound family name 'von der gracht' vs openalex 'gracht' (name split)"
+      ]
+    },
+    "wang2025": {
+      "checked_at": "2026-11-30T09:48:43+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "zheng2023": {
+      "checked_at": "2026-11-30T09:48:44+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'neural information processing systems' (venue/series name, not checked)"
+      ]
+    }
+  }
+}

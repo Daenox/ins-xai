@@ -1,0 +1,83 @@
+{
+  "key": "denny2024",
+  "type": "article",
+  "title": "Computing Education in the Era of Generative AI",
+  "authors": [
+    {
+      "family": "Denny",
+      "given": "Paul"
+    },
+    {
+      "family": "Prather",
+      "given": "James"
+    },
+    {
+      "family": "Becker",
+      "given": "Brett A."
+    },
+    {
+      "family": "Finnie-Ansley",
+      "given": "James"
+    },
+    {
+      "family": "Hellas",
+      "given": "Arto"
+    },
+    {
+      "family": "Leinonen",
+      "given": "Juho"
+    },
+    {
+      "family": "Luxton-Reilly",
+      "given": "Andrew"
+    },
+    {
+      "family": "Reeves",
+      "given": "Brent N."
+    },
+    {
+      "family": "Santos",
+      "given": "Eddie Antonio"
+    },
+    {
+      "family": "Sarsa",
+      "given": "Sami"
+    }
+  ],
+  "year": 2024,
+  "container": "Communications of the ACM",
+  "volume": "67",
+  "issue": "2",
+  "pages": "56-67",
+  "publisher": "Association for Computing Machinery (ACM)",
+  "doi": "10.1145/3624720",
+  "url": "https://doi.org/10.1145/3624720",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "llm-cs",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; oa-pdf https://arxiv.org/pdf/2306.02608 (submittedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "9bbc3396dfa4668c2e59cdeeb04ab760d18a1d18a3445296e7fb32d691b0bc74",
+      "size": 690353
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:48+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

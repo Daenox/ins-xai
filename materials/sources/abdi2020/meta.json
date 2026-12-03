@@ -1,0 +1,69 @@
+{
+  "key": "abdi2020",
+  "type": "inproceedings",
+  "title": "Complementing educational recommender systems with open learner models",
+  "authors": [
+    {
+      "family": "Abdi",
+      "given": "Solmaz"
+    },
+    {
+      "family": "Khosravi",
+      "given": "Hassan"
+    },
+    {
+      "family": "Sadiq",
+      "given": "Shazia"
+    },
+    {
+      "family": "Gasevic",
+      "given": "Dragan"
+    }
+  ],
+  "year": 2020,
+  "container": "Proceedings of the Tenth International Conference on Learning Analytics & Knowledge",
+  "volume": "",
+  "issue": "",
+  "pages": "360-365",
+  "publisher": "ACM",
+  "doi": "10.1145/3375462.3375520",
+  "url": "https://doi.org/10.1145/3375462.3375520",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xaied",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1145/3375462.3375520 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "b5b473d7b4d22e0dc089e8b0028eb98d530a9ba9c22ef15c08987b89ecab98fb",
+      "size": 961952
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "ccb496709cf8bcacbd8783747b6a44b49f566c5b79f162f42d0e4c1005ea0f0e",
+      "size": 865472
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "e2b2cfe4a2cda93a3d3e09fb545a83a850e1aa62d30f7a3532df1b30569f528e",
+      "size": 10091
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:28+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'International Conference on Learning Analytics and Knowledge (LAK)' (venue/series name, not checked)"
+    ]
+  }
+}

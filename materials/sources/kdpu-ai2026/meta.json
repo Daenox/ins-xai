@@ -1,0 +1,46 @@
+{
+  "key": "kdpu-ai2026",
+  "type": "legal",
+  "title": "Положення про використання технологій штучного інтелекту в освітній та науковій діяльності Криворізького державного педагогічного університету",
+  "authors": [],
+  "year": 2026,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://drive.google.com/file/d/1gSMF7ne5a3JP22amY9sfXmFc3rNLcW8s/view?usp=sharing",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "norm-ua",
+  "accessed": "2026-12-02",
+  "how_obtained": "local file provided by the user: common/Положення_ШІ.pdf (title confirmed on first pages); text.md = PyMuPDF text copied from materials/regulations/kdpu-ai-policy/text.md. No public URL verified (not searched on kdpu.edu.ua). Public URL provided by the author on 2026-12-02 (Google Drive copy of the regulation).",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "162a8b35836c61a611fd53ce6c4ec25d501065300e1a9259bc028ebc9a5403fa",
+      "size": 345296
+    },
+    {
+      "name": "text.md",
+      "sha256": "dd2d5d6baed326aa7c50a479bf61d28c42926517487153d7d0345c53cf677b90",
+      "size": 33246
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:06+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "legal_type": "затв. Вченою радою Криворізького державного педагогічного університету 31.08.2026, протокол № 1",
+  "date": "2026-08-31",
+  "place": "Кривий Ріг",
+  "status_ua": "обов’язковий у межах КДПУ (поширюється на всіх суб’єктів академічної діяльності університету, п. 1.2)"
+}

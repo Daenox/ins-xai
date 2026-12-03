@@ -1,0 +1,88 @@
+{
+  "key": "prather2024",
+  "type": "inproceedings",
+  "title": "The Widening Gap: The Benefits and Harms of Generative AI for Novice Programmers",
+  "authors": [
+    {
+      "family": "Prather",
+      "given": "James"
+    },
+    {
+      "family": "Reeves",
+      "given": "Brent"
+    },
+    {
+      "family": "Leinonen",
+      "given": "Juho"
+    },
+    {
+      "family": "MacNeil",
+      "given": "Stephen"
+    },
+    {
+      "family": "Randrianasolo",
+      "given": "Arisoa S."
+    },
+    {
+      "family": "Becker",
+      "given": "Brett"
+    },
+    {
+      "family": "Kimmel",
+      "given": "Bailey"
+    },
+    {
+      "family": "Wright",
+      "given": "Jared"
+    },
+    {
+      "family": "Briggs",
+      "given": "Ben"
+    }
+  ],
+  "year": 2024,
+  "container": "Proceedings of the 2024 ACM Conference on International Computing Education Research - Volume 1",
+  "volume": "",
+  "issue": "",
+  "pages": "469-486",
+  "publisher": "ACM",
+  "doi": "10.1145/3632620.3671116",
+  "url": "https://doi.org/10.1145/3632620.3671116",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "llm-cs",
+  "accessed": "2026-11-29",
+  "how_obtained": "копія, надана автором роботи (VoR, PDF видавця); попередній запис: arXiv 2405.17739v1 (online)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "6cb5e420734118aa1657d31fe6badac1cb9a0ba23a21d5da32ec2bdbaa0c8135",
+      "size": 4784635
+    },
+    {
+      "name": "arxiv-preprint.pdf",
+      "sha256": "3ab771a8b99b232481ce094ac9efb36863eafc92f1df36f43748a42daa0953c6",
+      "size": 5001052
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:33+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'ACM Conference on International Computing Education Research (ICER)' (venue/series name, not checked)"
+    ]
+  },
+  "arxiv_preprint": "2405.17739",
+  "arxiv_preprint_version": "v1",
+  "arxiv_preprint_note": "Раніше запис описував препринт arXiv:2405.17739v1 (файл arxiv-preprint.pdf).",
+  "version_read": "VoR"
+}

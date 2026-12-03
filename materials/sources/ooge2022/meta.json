@@ -1,0 +1,53 @@
+{
+  "key": "ooge2022",
+  "type": "inproceedings",
+  "title": "Explaining Recommendations in E-Learning: Effects on Adolescents' Trust",
+  "authors": [
+    {
+      "family": "Ooge",
+      "given": "Jeroen"
+    },
+    {
+      "family": "Kato",
+      "given": "Shotallo"
+    },
+    {
+      "family": "Verbert",
+      "given": "Katrien"
+    }
+  ],
+  "year": 2022,
+  "container": "27th International Conference on Intelligent User Interfaces",
+  "volume": "",
+  "issue": "",
+  "pages": "93-105",
+  "publisher": "ACM",
+  "doi": "10.1145/3490099.3511140",
+  "url": "https://doi.org/10.1145/3490099.3511140",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xaied",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; oa-pdf https://lirias.kuleuven.be/retrieve/960a147d-f9ca-4430-be1e-7973b756882e (publishedVersion, title NOT found on first pages (other version or wrong file? check manually)); VERSION CHECK (lit-xaied 2026-11-28): the Lirias file is the ANONYMISED SUBMISSION (ACM template 'Woodstock 18', '[Anon.]', title '...Adolescents' Initial Trust'), not the VoR; VoR abstract taken from OpenAlex",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "6faf60dbfc49473cf5c09483033eff6c67559106f117b9c9c10d0fa96422dcb4",
+      "size": 1266970
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:26+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

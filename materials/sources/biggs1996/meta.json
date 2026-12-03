@@ -1,0 +1,47 @@
+{
+  "key": "biggs1996",
+  "type": "article",
+  "title": "Enhancing teaching through constructive alignment",
+  "authors": [
+    {
+      "family": "Biggs",
+      "given": "John"
+    }
+  ],
+  "year": 1996,
+  "container": "Higher Education",
+  "volume": "32",
+  "issue": "3",
+  "pages": "347-364",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/bf00138871",
+  "url": "https://doi.org/10.1007/bf00138871",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "pedagogy",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; PDF (VoR reprint) from teaching.helsinki.fi (university teaching site); title confirmed on first page",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "8ac00fcdf876bcb6251a0f96005757c882ca0c2fc668b1a266ec072e26e3455b",
+      "size": 1081357
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:39+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

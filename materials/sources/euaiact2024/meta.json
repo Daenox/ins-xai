@@ -1,0 +1,83 @@
+{
+  "key": "euaiact2024",
+  "type": "legal",
+  "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence and amending Regulations (EC) No 300/2008, (EU) No 167/2013, (EU) No 168/2013, (EU) 2018/858, (EU) 2018/1139 and (EU) 2019/2144 and Directives 2014/90/EU, (EU) 2016/797 and (EU) 2020/1828 (Artificial Intelligence Act)",
+  "authors": [],
+  "year": 2024,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "reg-intl",
+  "accessed": "2026-11-28",
+  "how_obtained": "EUR-Lex: OJ HTML text CELEX:32024R1689 (snapshot/), consolidated text CELEX:02024R1689-20260727 (consolidated/), status page ALL (status/), playwright-headless (scripts/fetch/pw_fetch.py), accessed 2026-11-28; screenshots deleted (12 MB)",
+  "files": [
+    {
+      "name": "consolidated/meta.json",
+      "sha256": "19fdaac4d05df713a20590a3da3f6335a7c843f5203b3a02a161506e1a6c1ed5",
+      "size": 813
+    },
+    {
+      "name": "consolidated/page.html",
+      "sha256": "6aa87e37c0db8e6488bf4fa6bbb70431686d0d9888801702c3d71c471475cb27",
+      "size": 906628
+    },
+    {
+      "name": "consolidated/text.txt",
+      "sha256": "e7eca7af9db4cfc88457c4c6fe18837171955748a90abc7ef827b788bbb4e0bc",
+      "size": 404279
+    },
+    {
+      "name": "snapshot/meta.json",
+      "sha256": "0c73ba7bb014de713669d003d90430f3250fa7a25ac42290e12291e648e1b6ba",
+      "size": 773
+    },
+    {
+      "name": "snapshot/page.html",
+      "sha256": "a0f5ff2c89ac67c084268e0741de3f1af6afc9b43f99e2a235f06adbc70e77c3",
+      "size": 1334058
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "cf7ab1da48a68a39fda466d8680bd621e6a0de0c7e02c9108f8fbb8bc161d773",
+      "size": 601086
+    },
+    {
+      "name": "status/page.html",
+      "sha256": "fc5629eb1fc741acc723b4c406bb7e1b5642ab802b18a0948c4647bf7efb9b74",
+      "size": 1717229
+    },
+    {
+      "name": "status/text.txt",
+      "sha256": "4c5e273c8f899a12087cbfadf34a9701802c5d7170f07b59487bc1782914ecee",
+      "size": 617687
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:53+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "legal_type": "Regulation (EU)",
+  "date": "2024-06-13",
+  "number": "2024/1689",
+  "celex": "32024R1689",
+  "eli": "http://data.europa.eu/eli/reg/2024/1689/oj",
+  "official_publication": "OJ L, 2024/1689, 12.7.2024",
+  "consolidated_version": "02024R1689-20260727 (EUR-Lex, current consolidated version 27/07/2026; documentation tool, no legal effect)",
+  "amended_by": [
+    "euomnibus2026: Regulation (EU) 2026/1744"
+  ],
+  "status_ua": "не є правом України; орієнтир у контексті європейської інтеграції"
+}

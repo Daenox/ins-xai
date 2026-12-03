@@ -1,0 +1,130 @@
+[
+ {
+  "change_id": "C-01",
+  "kind": "passage",
+  "file": "01-context.md",
+  "where": "§1",
+  "trigger": "PL2 (unclear_passages: 01-context.md)",
+  "before": "; завдання для цих тем ще не створено. Поняття «змінні», «типи даних» і «введення та виведення» є вхідними поняттями цього ланцюжка.",
+  "after": ". Поняття «змінні», «типи даних» і «введення та виведення» є вхідними поняттями цього ланцюжка. Для кожної з трьох тем створено 15 навчальних завдань, для вхідних понять – 10.",
+  "reason": "stale statement (tasks exist: Project/content/curriculum.json, 55 tasks: 15 per topic + 10 for the entry concepts); contradicted the P2 status line"
+ },
+ {
+  "change_id": "C-02",
+  "kind": "passage",
+  "file": "01-context.md",
+  "where": "Глосарій",
+  "trigger": "PL2 (unclear_passages: P7.md)",
+  "before": "- **Бажана функція** – функцію заплановано, але вона не є обов’язковою; її використовують, якщо її реалізовано.",
+  "after": "- **Бажана функція** – функція з пріоритетом «бажано», а не «обов’язково»; чи її реалізовано, зазначено в рядку «Статус» файла пропозиції.",
+  "reason": "the definition read as «not implemented» and contradicted status lines that list should-have features as implemented"
+ },
+ {
+  "change_id": "C-03",
+  "kind": "passage",
+  "file": "P3.md",
+  "where": "P3-§1.2",
+  "trigger": "PL1 (unclear_passages: P3.md)",
+  "before": "Ці властивості стосуються відповідності пояснення обчисленню, а не відповідності оцінки справжнім знанням учня.",
+  "after": "Наприклад, число k у поясненні «ще k розв’язаних завдань – і тему буде опановано» отримано тим самим розрахунком, за яким система визначає рівень, і повторний розрахунок за журналом спроб дає те саме k. Ці властивості стосуються відповідності пояснення обчисленню, а не відповідності оцінки справжнім знанням учня.",
+  "reason": "dense passage: one example of properties (1)–(3) added (E3 and the level are computed from the same k; xai-design F1–F3)"
+ },
+ {
+  "change_id": "C-04",
+  "kind": "passage",
+  "file": "P4.md",
+  "where": "P4-§1.4",
+  "trigger": "PL1 (unclear_passages: P4.md)",
+  "before": "Рівень може знизитися після неуспіху.",
+  "after": "Наприклад, «Майже вдається» означає, що за моделлю учневі досить ще одного розв’язаного завдання, щоб поняття вважалося опанованим. Рівень може знизитися після неуспіху.",
+  "reason": "the dependence of level names on k explained in plain words with one example"
+ },
+ {
+  "change_id": "C-05",
+  "kind": "passage",
+  "file": "P5.md",
+  "where": "P5-§1.5",
+  "trigger": "PL1, PL2 (unclear_passages: P5.md)",
+  "before": "Отже, рівень 2 доступний після однієї відповіді, рівень 3 – ще й після невдалої перевірки, рівень 4 – після щонайменше двох невдалих перевірок і трьох відповідей.",
+  "after": "Отже, рівень 2 доступний після однієї відповіді тьютора, рівень 3 – після щонайменше двох відповідей і однієї невдалої спроби, рівень 4 – після щонайменше трьох відповідей і двох невдалих спроб.",
+  "reason": "the verbal reading of the formula was wrong for level 3 (min(4, 1 + min(h, f + 1)) needs h ≥ 2 and f ≥ 1; Project/guards.py allowed_hint_level) and mixed «перевірки» with «спроби» (f = failed distinct attempts)"
+ },
+ {
+  "change_id": "C-06",
+  "kind": "passage",
+  "file": "P6.md",
+  "where": "P6-§5",
+  "trigger": "PL2 (unclear_passages: P6.md)",
+  "before": "- Обговорення пояснення забирає 7–9 хвилин практики й може залишитися поверховим.",
+  "after": "- Обговорення пояснення забирає близько 7 хвилин практики (етап 4 у таблиці) й може залишитися поверховим.",
+  "reason": "inconsistent with the table (stage 4 = 7 min)"
+ },
+ {
+  "change_id": "C-07",
+  "kind": "passage",
+  "file": "P6.md",
+  "where": "P6-§1.8",
+  "trigger": "PL2 (unclear_passages: P7.md, P6-§1.8)",
+  "before": "Учитель може відкрити повний запис рішень учня й, якщо функцію реалізовано, призначити інше завдання.",
+  "after": "Учитель може відкрити повний запис рішень учня й призначити інше завдання (P7-§1.6).",
+  "reason": "stale condition: teacher assignment is implemented (P7 status line; Project tests test_transparency)"
+ },
+ {
+  "change_id": "C-08",
+  "kind": "passage",
+  "file": "00-instructions.md",
+  "where": "§2 п. 4",
+  "trigger": "PL1, PL2 (packet_refs of an item judged off-topic)",
+  "before": "4. Поле packet_refs твердження вказує на пункти пакета: наприклад,",
+  "after": "4. Поле packet_refs твердження вказує на пункти пакета, що стосуються теми твердження: наприклад,",
+  "reason": "clarifies what packet_refs point to (the topic, not necessarily a sentence that states the item)"
+ },
+ {
+  "change_id": "C-09",
+  "kind": "passage",
+  "file": "00-instructions.md",
+  "where": "§5",
+  "trigger": "PL2 (instruction_issues: round)",
+  "before": "- instrument_id, round, panelist_id: скопіюйте з інструмента без змін;",
+  "after": "- instrument_id, round, panelist_id: скопіюйте з інструмента без змін (у зразку нижче вони умовні);",
+  "reason": "the sample's «R1» was read as a value to use"
+ },
+ {
+  "change_id": "C-10",
+  "kind": "passage",
+  "file": "00-instructions.md",
+  "where": "§5",
+  "trigger": "PL2 (instruction_issues: comment)",
+  "before": "item_id, rating (ціле число 1–5, наприклад `4`, а не `4.0`), comment (необов’язково);",
+  "after": "item_id, rating (ціле число 1–5, наприклад `4`, а не `4.0`), comment (необов’язково: якщо коментаря немає, поле можна пропустити, як у другому записі зразка);",
+  "reason": "unclear whether to omit comment or write null (both are valid, A1 §10)"
+ },
+ {
+  "change_id": "C-11",
+  "kind": "passage",
+  "file": "pilot-appendix.md",
+  "where": "§6 (pilot only)",
+  "trigger": "PL2 (instruction_issues: extra field)",
+  "before": "Додайте до файлу відповіді поле pilot_feedback з трьома частинами:",
+  "after": "Додайте до файлу відповіді поле pilot_feedback з трьома частинами (у пробному раунді це виняток із правила розділу 5 «Інших полів не додавайте»):",
+  "reason": "§5 forbids other fields while §6 requires pilot_feedback; affects only the Track B pilot R0-B"
+ },
+ {
+  "change_id": "C-12",
+  "kind": "item",
+  "item_id": "P2.2",
+  "trigger": "PL1 (unclear_items: P2.2)",
+  "before": "Сумарний бал теми – сума балів за шістьма критеріями з однаковими вагами, кожен за шкалою 0–3.",
+  "after": "Сумарний бал теми – сума балів за шістьма критеріями (K1–K5 і K7) з однаковими вагами, кожен за шкалою 0–3.",
+  "reason": "names the six criteria (P2-§1.4)"
+ },
+ {
+  "change_id": "C-13",
+  "kind": "item",
+  "item_id": "P5.4",
+  "trigger": "PL1, PL2 (unclear_items: P5.4)",
+  "before": "Тьютор подає підказки чотирьох рівнів: рівень 2 стає доступним після однієї відповіді тьютора, рівні 3 і 4 – після додаткових відповідей тьютора й невдалих перевірок учня.",
+  "after": "Підказки тьютора мають чотири рівні: рівень 2 доступний після однієї відповіді тьютора, рівень 3 – після двох відповідей і невдалої спроби, рівень 4 – після трьох відповідей і двох невдалих спроб.",
+  "reason": "states the thresholds of P5-§1.5 instead of «додаткових … невдалих перевірок»; same construct"
+ }
+]

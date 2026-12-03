@@ -1,0 +1,51 @@
+{
+  "key": "qian2017",
+  "type": "article",
+  "title": "Students’ Misconceptions and Other Difficulties in Introductory Programming: A Literature Review",
+  "authors": [
+    {
+      "family": "Qian",
+      "given": "Yizhou"
+    },
+    {
+      "family": "Lehman",
+      "given": "James"
+    }
+  ],
+  "year": 2017,
+  "container": "ACM Transactions on Computing Education",
+  "volume": "18",
+  "issue": "1",
+  "pages": "1-24",
+  "publisher": "Association for Computing Machinery (ACM)",
+  "doi": "10.1145/3077618",
+  "url": "https://doi.org/10.1145/3077618",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "age-novice",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; local file qian.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "b0ef226a6366ea870e6997c70638df8563718ad6b8225b004a2006135b372329",
+      "size": 337816
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:33+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

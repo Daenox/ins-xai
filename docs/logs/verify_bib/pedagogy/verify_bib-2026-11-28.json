@@ -1,0 +1,104 @@
+{
+  "date": "2026-11-28",
+  "verified": [
+    "biggs1996",
+    "black1998",
+    "sentance2019",
+    "sentance2019a",
+    "sweller1988",
+    "wood1976"
+  ],
+  "failed": [],
+  "results": {
+    "biggs1996": {
+      "checked_at": "2026-11-28T20:31:11+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "black1998": {
+      "checked_at": "2026-11-28T20:31:12+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "sentance2019": {
+      "checked_at": "2026-11-28T20:31:13+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Technical Symposium on Computer Science Education (SIGCSE)' (venue/series name, not checked)"
+      ]
+    },
+    "sentance2019a": {
+      "checked_at": "2026-11-28T20:31:13+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "sweller1988": {
+      "checked_at": "2026-11-28T20:31:14+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "wood1976": {
+      "checked_at": "2026-11-28T20:31:15+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    }
+  }
+}

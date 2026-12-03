@@ -1,0 +1,57 @@
+{
+  "key": "long2020",
+  "type": "inproceedings",
+  "title": "What is AI Literacy? Competencies and Design Considerations",
+  "authors": [
+    {
+      "family": "Long",
+      "given": "Duri"
+    },
+    {
+      "family": "Magerko",
+      "given": "Brian"
+    }
+  ],
+  "year": 2020,
+  "container": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
+  "volume": "",
+  "issue": "",
+  "pages": "1-16",
+  "publisher": "ACM",
+  "doi": "10.1145/3313831.3376727",
+  "url": "https://doi.org/10.1145/3313831.3376727",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; PDF (AAM, author camera-ready) from static1.squarespace.com (authors' site); title confirmed on first page",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "bab8ee6dfb90e30614c6f88444e099063bf79c0172edfc8722c487214c73ad03",
+      "size": 398217
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:18+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'CHI Conference on Human Factors in Computing Systems' (venue/series name, not checked)"
+    ]
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "pedagogy",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): No sentence defines AI literacy or states its competencies; s3-1:97 only uses the term «ШІ-грамотність».; restore the cluster if a sentence that the notes support cites it"
+  }
+}

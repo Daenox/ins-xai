@@ -1,0 +1,300 @@
+{
+  "version": 1,
+  "description": "Policy for scripts/git/make_public_copy.py (D42 Q3.1). Rules are ordered: the first match wins; a path matched by no rule is excluded. Scan rules run on every included text file. Updated for D45 (2026-12-01).",
+  "large_file_mb": 50,
+  "rules": [
+    {
+      "action": "include",
+      "patterns": [
+        "**/.env.example"
+      ],
+      "reason": "template of environment variables without values"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "**/.env",
+        "**/.env.*"
+      ],
+      "reason": "local secrets (API keys, SECRET_KEY)"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "**/*.db",
+        "**/*.sqlite",
+        "**/*.sqlite3"
+      ],
+      "reason": "local database (pupil, chat and login data)"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "**/settings.local.json",
+        "**/*.lock",
+        "**/~$*",
+        "**/.vscode/**",
+        ".claude/settings.json"
+      ],
+      "reason": "local tool settings, lock and editor files; not needed to reproduce anything"
+    },
+    {
+      "action": "include",
+      "patterns": [
+        "materials/delphi/bank/sentinels.private.json"
+      ],
+      "reason": "Delphi sentinel key, disclosed after the rounds (amendment A1; D45 (4)); lets anyone check the pre-registration sha256"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "**/*.private.*"
+      ],
+      "reason": "any other private file (none tracked besides the published sentinel key)"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "signature.png",
+        "**/signature.png"
+      ],
+      "reason": "scanned handwritten signature of the author"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "my_thesis/**"
+      ],
+      "reason": "the thesis itself is not published (D45 (2)): LaTeX sources, figures, generated files, build and PDF; the official copy is in the university repository"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "<old-draft>",
+        "materials/legacy/**"
+      ],
+      "reason": "legacy low-quality draft (not the thesis; raw material only)"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "common/**"
+      ],
+      "reason": "copies of university regulations and the law (third-party documents; cite by URL)"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "Приклади робіт/**"
+      ],
+      "reason": "other students' works given by the department as examples (third-party, not ours to licence)"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "Методика викладання комп'ютерних наук/**"
+      ],
+      "reason": "copy of the supervisor's course workspace (third-party)"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "publications/**"
+      ],
+      "reason": "publisher PDFs of the author's papers (co-authored; CC BY 4.0 and CC BY-NC-ND 4.0); link by DOI instead"
+    },
+    {
+      "action": "include",
+      "patterns": [
+        "materials/sources/*/meta.json",
+        "materials/sources/*/notes.md"
+      ],
+      "reason": "own bibliographic metadata and reading notes (short quotations, <= 30 words each)"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "materials/sources/**"
+      ],
+      "reason": "third-party full texts: publisher/preprint PDFs, HTML snapshots, screenshots, extracted texts (no redistribution licence recorded)"
+    },
+    {
+      "action": "include",
+      "patterns": [
+        "materials/curriculum/*/meta.json",
+        "materials/curriculum/*/notes.md"
+      ],
+      "reason": "own metadata and notes on curriculum documents"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "materials/curriculum/**"
+      ],
+      "reason": "copies of official and model-curriculum documents (PDF, OCR, page images, extracted text); cite by URL"
+    },
+    {
+      "action": "include",
+      "patterns": [
+        "materials/regulations/*.PROVENANCE.md"
+      ],
+      "reason": "own provenance note"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "materials/regulations/**"
+      ],
+      "reason": "copies of university regulations (text and page images)"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "materials/searches/raw/*/page.html",
+        "materials/searches/raw/*/screenshot.png",
+        "materials/searches/raw/*/text.txt"
+      ],
+      "reason": "snapshots of third-party web pages"
+    },
+    {
+      "action": "exclude",
+      "patterns": [
+        "prompt.txt",
+        "що є.txt",
+        "how to restart.txt"
+      ],
+      "reason": "author's local working notes (prompt.txt: original brief with local paths; see open question)"
+    },
+    {
+      "action": "include",
+      "patterns": [
+        "Project/**"
+      ],
+      "reason": "the tutoring app (code: MIT)"
+    },
+    {
+      "action": "include",
+      "patterns": [
+        "scripts/**"
+      ],
+      "reason": "research and build scripts with tests (code: MIT)"
+    },
+    {
+      "action": "include",
+      "patterns": [
+        "docs/**"
+      ],
+      "reason": "plans, specs, ADRs, decisions, state files, AI-use log and approvals, reviews (AI working records published in full, D45 (6))"
+    },
+    {
+      "action": "include",
+      "patterns": [
+        "materials/delphi/**"
+      ],
+      "reason": "simulated-Delphi study: instruments, packets, responses, transcripts, analysis (data: CC BY 4.0); Windows login paths kept as research records (D45 (3))"
+    },
+    {
+      "action": "include",
+      "patterns": [
+        "materials/data/**"
+      ],
+      "reason": "own data: simulation results, examples, gap screening (CC BY 4.0)"
+    },
+    {
+      "action": "include",
+      "patterns": [
+        "materials/searches/**"
+      ],
+      "reason": "own search logs and raw API responses (Crossref/OpenAlex/arXiv metadata; abstracts stripped)"
+    },
+    {
+      "action": "include",
+      "patterns": [
+        ".claude/agents/**"
+      ],
+      "reason": "agent definitions of the simulated Delphi panel (research record)"
+    },
+    {
+      "action": "include",
+      "patterns": [
+        "CLAUDE.md",
+        "тема.txt",
+        "requirements-dev.txt",
+        ".gitignore",
+        ".gitattributes"
+      ],
+      "reason": "repository-level instructions, topic and configuration"
+    }
+  ],
+  "skip_scan_patterns": [],
+  "scan_rules": [
+    {
+      "id": "email",
+      "action": "redact",
+      "replacement": "<email>",
+      "mask": "<email>",
+      "regex": "[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\\.[A-Za-z0-9-]+)*\\.[A-Za-z]{2,}",
+      "allow_regex": "@(?:[A-Za-z0-9-]+\\.)*(?:example\\.(?:com|org|net)|test|invalid|example|localhost)$",
+      "note": "personal data; RFC 2606 reserved example domains are kept (test fixtures of the PII redactor)"
+    },
+    {
+      "id": "phone",
+      "action": "report",
+      "mask": "<phone>",
+      "regex": "(?<![\\w.+/-])(?:\\+?380[\\s-]?\\(?\\d{2}\\)?[\\s-]?\\d{3}[\\s-]?\\d{2}[\\s-]?\\d{2}|\\(0\\d{2}\\)[\\s-]?\\d{3}[\\s-]?\\d{2}[\\s-]?\\d{2}|0\\d{2}[\\s-]\\d{3}[\\s-]\\d{2}[\\s-]\\d{2}|\\+\\d{1,3}[\\s-]\\(?\\d{1,4}\\)?[\\s-]\\d{2,4}[\\s-]\\d{2,4}(?:[\\s-]\\d{2,4})?)(?![\\w])"
+    },
+    {
+      "id": "api_key",
+      "builtin": "git_guard",
+      "action": "block",
+      "mask": "<secret>",
+      "note": "patterns of scripts/git/git_guard.py (Google, Anthropic, GitHub keys, private keys, *_API_KEY=value)"
+    },
+    {
+      "id": "user_path",
+      "action": "report",
+      "mask": "<user-path>",
+      "regex": "(?i)(?:\\b[A-Z]:[\\\\/]+|(?<![\\w.])/[a-z]/)Users[\\\\/]+[^\\\\/\\s\"'<>`]+|\\b[A-Z]--Users-[A-Za-z0-9_.]+-",
+      "note": "Windows/Git-Bash user home paths and Claude project slugs (they contain the local user name)"
+    },
+    {
+      "id": "name_poiasny",
+      "action": "report",
+      "mask": "«Поясни»",
+      "regex": "[«„\"]Поясни[»“\"]",
+      "note": "former working name (D17), dropped for «ІНС з XAI» (D45 (1)); historical records keep it. Listed, not changed; the bare verb «Поясни, ...» is not counted"
+    },
+    {
+      "id": "old_draft_name",
+      "action": "redact",
+      "replacement": "<old-draft>",
+      "mask": "<old-draft>",
+      "regex": "\u041c\u0430\u0433\u0456\u0441\u0442\u0435\u0440\u0441\u044c\u043a\u0430\\.\\s+\u0425\u0430\u0440\u0447\u0435\u043d\u043a\u043e\\s+\u041e\\.\\s+\u0406\u043c-25\\.docx",
+      "note": "D47 (3): the old draft is not shown; its file name is redacted in every published text (the file and its extracted text are excluded by the rules above). The regex is written with \\u escapes so that this file does not spell the name out"
+    }
+  ],
+  "transforms": [
+    {
+      "id": "strip_abstracts",
+      "kind": "json_drop_keys",
+      "patterns": [
+        "materials/searches/raw/**/*.json"
+      ],
+      "keys": [
+        "abstract",
+        "abstract_inverted_index"
+      ],
+      "reason": "abstracts belong to the papers' rights holders (D45 (7)); search logs and result lists are kept"
+    }
+  ],
+  "expected_absent": [
+    {
+      "patterns": [
+        "**/*.db",
+        ".env",
+        "**/.env"
+      ],
+      "reason": "created locally when the app is set up or run (database, environment file); never in any repository"
+    }
+  ]
+}

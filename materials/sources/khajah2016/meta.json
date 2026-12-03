@@ -1,0 +1,81 @@
+{
+  "key": "khajah2016",
+  "type": "inproceedings",
+  "title": "How Deep is Knowledge Tracing?",
+  "authors": [
+    {
+      "family": "Khajah",
+      "given": "Mohammad"
+    },
+    {
+      "family": "Lindsey",
+      "given": "Robert V."
+    },
+    {
+      "family": "Mozer",
+      "given": "Michael C."
+    }
+  ],
+  "year": 2016,
+  "container": "Proceedings of the 9th International Conference on Educational Data Mining (EDM 2016)",
+  "volume": "",
+  "issue": "",
+  "pages": "94-101",
+  "publisher": "International Educational Data Mining Society",
+  "doi": "",
+  "url": "https://educationaldatamining.org/EDM2016/proceedings/paper_144.pdf",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "its-sm",
+  "accessed": "2026-12-02",
+  "how_obtained": "2026-12-02 (bib-r1, R1-037): switched from the arXiv preprint to the published EDM 2016 version. Paper PDF https://educationaldatamining.org/EDM2016/proceedings/paper_144.pdf (curl, generic User-Agent) = file.pdf: 8 pp., running footer «Proceedings of the 9th International Conference on Educational Data Mining» with printed pages 94-101; authors from its title page. Proceedings page https://educationaldatamining.org/EDM2016/proceedings.html (edm/proceedings.html: «Citation Information: Tiffany Barnes, Min Chi and Mingyu Feng (eds.) Proceedings of the 9th International Conference on Educational Data Mining»); front matter edm/edm2016_frontmatter.pdf (title page: editors T. Barnes, M. Chi, M. Feng, Raleigh, June 29-July 2, 2016; contents: «How Deep is Knowledge Tracing? ... 94»). Publisher: ERIC ED592694 / ED592609 (api.ies.ed.gov) «International Educational Data Mining Society»; the front matter says the conference is held under the auspices of that Society; no ISBN found. No DOI: Crossref/OpenAlex title search finds only the arXiv DataCite DOI 10.48550/arxiv.1604.02416 (preprint, not used); OpenAlex W2964195932 biblio gives pages 94-101. Earlier record: arXiv API, oa-pdf https://arxiv.org/pdf/1604.02416 (now preprint-arxiv.pdf).",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "80913bec7c73cf18b27fe5261bdd5c1cecd243bb5679598e1eab1496f282f7b2",
+      "size": 563988
+    },
+    {
+      "name": "preprint-arxiv.pdf",
+      "sha256": "bf94b958fb0562522b39a9ffa43daff0f4b6113c396f116e328e1fec0f1da6b5",
+      "size": 279030
+    },
+    {
+      "name": "edm/edm2016_frontmatter.pdf",
+      "sha256": "b5eb690e0ff7868016f46c3d2c4e36c0682b993f7a8a00c91521347982225539",
+      "size": 2121975
+    },
+    {
+      "name": "edm/proceedings.html",
+      "sha256": "1d8a392381cdbceaa29cb9c8485a67b56daf609ef5f354123fa6346f63023cdc",
+      "size": 109088
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:07+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "editors": [
+    {
+      "family": "Barnes",
+      "given": "Tiffany"
+    },
+    {
+      "family": "Chi",
+      "given": "Min"
+    },
+    {
+      "family": "Feng",
+      "given": "Mingyu"
+    }
+  ],
+  "arxiv_preprint": "1604.02416",
+  "arxiv_preprint_note": "arXiv v1 (stored as preprint-arxiv.pdf); cited before 2026-12-02; all quotes in notes.md also occur verbatim in the EDM text"
+}

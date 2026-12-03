@@ -1,0 +1,61 @@
+{
+  "key": "morze2022",
+  "type": "article",
+  "title": "СТАН ТА ПЕРСПЕКТИВИ НАВЧАННЯ ІНФОРМАТИКИ В ЗАКЛАДАХ ЗАГАЛЬНОЇ СЕРЕДНЬОЇ ОСВІТИ УКРАЇНІ",
+  "authors": [
+    {
+      "family": "Морзе",
+      "given": "Наталія"
+    },
+    {
+      "family": "Нанаєва",
+      "given": "Тетяна"
+    },
+    {
+      "family": "Пасічник",
+      "given": "Оксана"
+    }
+  ],
+  "year": 2022,
+  "container": "Information Technologies and Learning Tools",
+  "volume": "92",
+  "issue": "6",
+  "pages": "1-20",
+  "publisher": "Institute for Digitalisation of Education of the National Academy of Educational Sciences of Ukraine",
+  "doi": "10.33407/itlt.v92i6.5138",
+  "url": "https://doi.org/10.33407/itlt.v92i6.5138",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "retired",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; oa-pdf https://journal.iitta.gov.ua/index.php/itlt/article/download/5138/2100 (publishedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "0e1b7d8f7e7ade6b2f6a3bfbf18741f4253ed0f25fdc44079f3030cba348a886",
+      "size": 1334024
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:22+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "ua-sci",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): No sentence on the survey, profile-level counts, teacher shortage, or over-theoretical programmes.; restore the cluster if a sentence that the notes support cites it"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "key": "owasp2025",
+  "type": "online",
+  "title": "LLM01:2025 Prompt Injection (OWASP Top 10 for LLM Applications 2025)",
+  "authors": [
+    {
+      "family": "OWASP Gen AI Security Project",
+      "given": ""
+    }
+  ],
+  "year": 2025,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "llm-cs",
+  "accessed": "2026-11-29",
+  "how_obtained": "manual; genai.owasp.org is behind a bot challenge (Playwright snapshot was only 'Checking your browser' and was discarded); text taken from the official OWASP repository file 2_0_vulns/LLM01_PromptInjection.md (github.com/OWASP/www-project-top-10-for-large-language-model-applications, main branch, last commit 93bc8b99da6c4b081ce6d3a4bd3c6a483d9b2a6a of 2025-08-20), fetched via raw.githubusercontent.com on 2026-11-29; registered file",
+  "files": [
+    {
+      "name": "github-LLM01_PromptInjection.md",
+      "sha256": "0b6c84e994ed7e2813ae4d758259adcd6344c20f48b14a65fb1c59e61871a1b9",
+      "size": 10555
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:28+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

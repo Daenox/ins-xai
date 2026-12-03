@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Сповіщення про ШІ{% endblock %}
+
+{# Сповіщення про використання ШІ (xai-design §8.4): це прозорість, а не згода в юридичному сенсі #}
+{% block content %}
+<div class="max-w-xl mx-auto bg-white rounded-lg shadow p-6 space-y-4">
+    <h1 class="text-xl font-bold">Перш ніж почати</h1>
+    <p class="space-y-1">{% for sentence in sentences %}<span class="block">{{ sentence }}</span>{% endfor %}</p>
+    <p><a href="{{ url_for('about_ai') }}" class="text-indigo-700 hover:underline">Як працює ШІ</a></p>
+    <form method="post" action="{{ url_for('ai_notice_ack') }}">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+        <button class="bg-indigo-600 hover:bg-indigo-700 text-white rounded px-5 py-2">Зрозуміло</button>
+    </form>
+</div>
+{% endblock %}

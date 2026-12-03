@@ -1,0 +1,79 @@
+{
+ "schema_version": "1.0",
+ "instrument_id": "S0-P09",
+ "round": "S0",
+ "track": "S",
+ "panelist_id": "P09",
+ "language": "uk",
+ "scale": {
+  "question": "Наскільки доцільним є описане рішення для інтелектуальної навчальної системи з інформатики для учнів 7–9 класів?",
+  "points": [
+   {
+    "value": 1,
+    "label": "Зовсім недоцільно",
+    "description": "Рішення не варто застосовувати: його недоліки або ризики неприйнятні."
+   },
+   {
+    "value": 2,
+    "label": "Радше недоцільно",
+    "description": "Недоліки рішення переважають його переваги."
+   },
+   {
+    "value": 3,
+    "label": "Ні доцільно, ні недоцільно",
+    "description": "Переваги й недоліки рішення приблизно врівноважені."
+   },
+   {
+    "value": 4,
+    "label": "Радше доцільно",
+    "description": "Переваги рішення переважають його недоліки."
+   },
+   {
+    "value": 5,
+    "label": "Цілком доцільно",
+    "description": "Рішення варто застосовувати в запропонованому вигляді; суттєвих недоліків не виявлено."
+   }
+  ]
+ },
+ "limits": {
+  "comment_max": 600,
+  "main_risk_min": 20,
+  "main_risk_max": 600,
+  "what_to_change_min": 20,
+  "what_to_change_max": 600,
+  "new_items_max": 3,
+  "new_item_text_min": 10,
+  "new_item_text_max": 300,
+  "new_item_rationale_max": 300
+ },
+ "reading_order": [
+  "00-instructions.md",
+  "01-context.md",
+  "X1.md"
+ ],
+ "proposals": [
+  {
+   "proposal_id": "X1",
+   "position": 1,
+   "title": "Публікація розкладу уроків",
+   "packet_file": "X1.md",
+   "items": [
+    {
+     "item_id": "X1.1",
+     "position": 1,
+     "text": "Розклад уроків публікують на сайті закладу освіти щодня до 18:00.",
+     "origin": "initial",
+     "packet_refs": [
+      "X1-§1.1"
+     ],
+     "images": [],
+     "change_note": null,
+     "feedback": null,
+     "own_previous": null
+    }
+   ],
+   "own_previous": null,
+   "panel_risks": null
+  }
+ ]
+}

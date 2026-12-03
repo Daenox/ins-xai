@@ -1,0 +1,18 @@
+{
+  "url": "https://osvita.ua/school/metod-rekom/97810/",
+  "final_url": "https://osvita.ua/school/metod-rekom/97810/",
+  "title": "Інформатика. Методичні рекомендації для вчителів на 2026/27 рік – Освіта.UA",
+  "accessed": "2026-11-26",
+  "how_obtained": "playwright-headless",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "page.html": {
+      "sha256": "2ed3494c9f92d9e004560f84259bc79857e7da349d0af5a1d28e02293b903b97",
+      "bytes": 94648
+    },
+    "text.txt": {
+      "sha256": "74da142a051748c0f4177f03c2a66675935012191e419e515e48e2ae60a92cce",
+      "bytes": 5139
+    }
+  }
+}

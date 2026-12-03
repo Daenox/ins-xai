@@ -1,0 +1,49 @@
+{
+  "key": "duboulay1986",
+  "type": "article",
+  "title": "Some Difficulties of Learning to Program",
+  "authors": [
+    {
+      "family": "Du Boulay",
+      "given": "Benedict"
+    }
+  ],
+  "year": 1986,
+  "container": "Journal of Educational Computing Research",
+  "volume": "2",
+  "issue": "1",
+  "pages": "57-73",
+  "publisher": "SAGE Publications",
+  "doi": "10.2190/3lfx-9rrf-67t8-uvk9",
+  "url": "https://doi.org/10.2190/3lfx-9rrf-67t8-uvk9",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "age-novice",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; local file duboulay1986.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "69faf645a8519754b28e899615100d59ba000743e7d38b6be6a454cd1353df4c",
+      "size": 8619550
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:51+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "first_author: compound family name 'du boulay' vs openalex 'boulay' (name split)"
+    ]
+  }
+}

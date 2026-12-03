@@ -1,0 +1,19 @@
+{# E5 для вчителя (xai-design §9.4): мітки, джерело й модель, рівні підказки, самооцінка ШІ (некалібрована),
+   заблокована відповідь, перевірка посилань і пакет доказів. Очікує змінну e5 (Explanation, audience=teacher). #}
+<div class="text-sm space-y-1">
+    <p class="flex flex-wrap gap-1">
+        {% for label in e5.labels %}<span class="italic text-xs bg-amber-50 border border-amber-200 text-amber-800 rounded px-1">{{ label }}</span>{% endfor %}
+    </p>
+    {% for c in e5.components if c.kind != 'label' %}
+        {% if c.kind == 'evidence_list' %}
+            <details class="text-xs">
+                <summary class="cursor-pointer text-slate-500">{{ c.text }}</summary>
+                <table class="mt-1">
+                    {% for r in c.data.rows %}<tr class="align-top"><td class="pr-2 text-slate-500 whitespace-nowrap">{{ r.key }}</td><td class="whitespace-pre-wrap">{{ r.value }}</td></tr>{% endfor %}
+                </table>
+            </details>
+        {% else %}
+            <p class="whitespace-pre-wrap {% if c.kind == 'teacher_note' %}text-xs text-slate-500{% elif c.kind == 'what' %}text-xs text-slate-600{% endif %}">{% if c.kind == 'ai_text' and c.data.part == 'reply' %}<b>Тьютор:</b> {% endif %}{{ c.text }}</p>
+        {% endif %}
+    {% endfor %}
+</div>

@@ -1,0 +1,59 @@
+{
+  "key": "hoffman2023",
+  "type": "article",
+  "title": "Measures for explainable AI: Explanation goodness, user satisfaction, mental models, curiosity, trust, and human-AI performance",
+  "authors": [
+    {
+      "family": "Hoffman",
+      "given": "Robert R."
+    },
+    {
+      "family": "Mueller",
+      "given": "Shane T."
+    },
+    {
+      "family": "Klein",
+      "given": "Gary"
+    },
+    {
+      "family": "Litman",
+      "given": "Jordan"
+    }
+  ],
+  "year": 2023,
+  "container": "Frontiers in Computer Science",
+  "volume": "5",
+  "issue": "",
+  "pages": "",
+  "publisher": "Frontiers Media SA",
+  "doi": "10.3389/fcomp.2023.1096257",
+  "url": "https://doi.org/10.3389/fcomp.2023.1096257",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; oa-pdf https://www.frontiersin.org/articles/10.3389/fcomp.2023.1096257/pdf (publishedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "23388e9ba7e52d98c07ced9f5a0dbb6ddceea3aa4ead950651ea91c48c20bfff",
+      "size": 874935
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:56+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "article_number": "1096257"
+}

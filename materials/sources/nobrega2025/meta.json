@@ -1,0 +1,91 @@
+{
+  "key": "nobrega2025",
+  "type": "article",
+  "title": "AI-Delphi: Emulating Personas Toward Machine–Machine Collaboration",
+  "authors": [
+    {
+      "family": "Nóbrega",
+      "given": "Lucas"
+    },
+    {
+      "family": "Martinez",
+      "given": "Luiz Felipe"
+    },
+    {
+      "family": "Marschhausen",
+      "given": "Luísa"
+    },
+    {
+      "family": "Lima",
+      "given": "Yuri"
+    },
+    {
+      "family": "de Almeida",
+      "given": "Marcos Antonio"
+    },
+    {
+      "family": "Lyra",
+      "given": "Alan"
+    },
+    {
+      "family": "Barbosa",
+      "given": "Carlos Eduardo"
+    },
+    {
+      "family": "de Souza",
+      "given": "Jano Moreira"
+    }
+  ],
+  "year": 2025,
+  "container": "AI",
+  "volume": "6",
+  "issue": "11",
+  "pages": "",
+  "publisher": "MDPI AG",
+  "doi": "10.3390/ai6110294",
+  "url": "https://doi.org/10.3390/ai6110294",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-30",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.3390/ai6110294 (playwright-headless); VoR PDF (CC BY) from MDPI CDN https://mdpi-res.com/d_attachment/ai/ai-06-00294/article_deploy/ai-06-00294.pdf (curl, 2026-11-30; www.mdpi.com returned Access Denied); 2026-12-02 (bib-r1, R1-036): «294» is the MDPI article number (Crossref page «294»; the VoR PDF is paginated 1-n), moved from pages to article_number so it prints «Art. 294»",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "792b0459d9b90e1aad491a0cf2e1ca07993e918d7fa4d8c357e07e01790a48ff",
+      "size": 318
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "5b9c56f416d694dd2fa8318c04b3ab935e1cf3c382689379504935f0f67237b5",
+      "size": 15151
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "09664badc0534c160b952a2fc634df74e38a1863d5de22cfe9fa56626127f692",
+      "size": 217
+    },
+    {
+      "name": "file.pdf",
+      "sha256": "c64ae86e49f51d553d3e771851d20a71e1fd2674ee46ed8db63c94cfbffc83f9",
+      "size": 9577216
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:25+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "article_number": "294"
+}

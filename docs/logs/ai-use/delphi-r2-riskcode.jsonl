@@ -1,0 +1,1 @@
+{"ts": "2026-12-01T11:23:56+00:00", "actor": "delphi-r2-riskcode", "model": "claude-opus-5-5", "effort": "high", "kind": "delphi-qualitative", "inputs": "R2 worksheets §5 (RISK) P1–P7; R1 risk codebook; A-25", "outputs": "analysis/R2-risk-codes.csv, analysis/R2-risk-codebook.csv", "commit": "", "human_review": "pending author (Gate B)"}

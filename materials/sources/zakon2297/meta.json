@@ -1,0 +1,79 @@
+{
+  "key": "zakon2297",
+  "type": "legal",
+  "title": "Про захист персональних даних",
+  "authors": [],
+  "year": 2010,
+  "container": "",
+  "volume": "",
+  "issue": "2297-VI",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://zakon.rada.gov.ua/laws/show/2297-17",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "norm-ua",
+  "accessed": "2026-11-28",
+  "how_obtained": "zakon.rada.gov.ua: print page /laws/show/2297-17/print (snapshot/) and card /laws/card/2297-17 (card/), playwright-headless (scripts/fetch/pw_fetch.py), accessed 2026-11-28; current redaction of 14.06.2025 (card)",
+  "files": [
+    {
+      "name": "card/meta.json",
+      "sha256": "8b3710a8fec81cba063778606703cbcd75e788e0d2d426f22a92f1804d923473",
+      "size": 868
+    },
+    {
+      "name": "card/page.html",
+      "sha256": "32a72672e99dbbe9cec16e7739addefe23f8db874571ecde4ac69af7dac961bb",
+      "size": 64186
+    },
+    {
+      "name": "card/screenshot.png",
+      "sha256": "e574cde21ff3e400337ba3b3d1d9e9839878c9e46b48a8c0b465518f9f8a9cda",
+      "size": 565553
+    },
+    {
+      "name": "card/text.txt",
+      "sha256": "5b51e458dde9c4510df3cb9ca2e32a3348f127564dc356244a9c56458f25bc5f",
+      "size": 8372
+    },
+    {
+      "name": "snapshot/meta.json",
+      "sha256": "16fd3634658a62723068045b35e07b6dcf4f5040d36222aa320403352aef3012",
+      "size": 899
+    },
+    {
+      "name": "snapshot/page.html",
+      "sha256": "d6bc115e7d587df0e9f9995ee0b85c2100c0e208831ee7d4cfb648ac4a7209c3",
+      "size": 143261
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "f34c33c2e8d8ed9648a04ccbdb7064f6de28ff9252fff8cbea0d95ab3d1975c9",
+      "size": 1954624
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "fd9eee9576c07e803a8f48887cf2b549f19d29544a55cb89a2b4b63c5e3778b6",
+      "size": 93489
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:53+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "legal_type": "Закон України",
+  "date": "2010-06-01",
+  "number": "2297-VI",
+  "redaction_date": "2025-06-14",
+  "redaction_basis": "4240-IX",
+  "status_ua": "Чинний",
+  "official_publication": "Відомості Верховної Ради України, 2010, № 34, ст. 481"
+}

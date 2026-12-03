@@ -1,0 +1,53 @@
+{
+  "key": "bazurin2017",
+  "type": "article",
+  "title": "СЕРЕДОВИЩА ПРОГРАМУВАННЯ ЯК ЗАСІБ НАВЧАННЯ УЧНІВ ОСНОВ ПРОГРАМУВАННЯ",
+  "authors": [
+    {
+      "family": "Bazurin",
+      "given": "Vitalii M."
+    }
+  ],
+  "year": 2017,
+  "container": "Information Technologies and Learning Tools",
+  "volume": "59",
+  "issue": "3",
+  "pages": "13-27",
+  "publisher": "Institute for Digitalisation of Education of the National Academy of Educational Sciences of Ukraine",
+  "doi": "10.33407/itlt.v59i3.1601",
+  "url": "https://doi.org/10.33407/itlt.v59i3.1601",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "retired",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; oa-pdf https://journal.iitta.gov.ua/index.php/itlt/article/download/1601/1187 (publishedVersion, title confirmed on first pages); authors kept as registered (Latin 'Bazurin' in Crossref and OpenAlex; printed Cyrillic 'Базурін')",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "8ee72af928c68f8518e50bcfff2f3dd61edbf45c77789b054602a6b6251b3473",
+      "size": 266308
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:36+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "ua-sci",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): No sentence states 13 % of time, choice of PL as a psycho-pedagogical problem, IDE choice factors; s1-1:14 says the teacher chooses the language (other claim).; restore the cluster if a sentence that the notes support cites it"
+  }
+}

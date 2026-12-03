@@ -1,0 +1,4 @@
+change_id,item,trigger_comment_ids,change,rationale,affected,commit
+CH-R1-01,,,[implementation] 00-instructions.md: інструкція раунду R2.,Протокол §10.3.,00-instructions.md,inputs-freeze
+CH-R1-02,P1.2 -> P1.2v2,CHG-R1-P1-01,[wording] P1.2 -> P1.2v2. Уточнено формулювання.,Зауваження панелі.,P1-§1,abc1234
+CH-R1-03,,CHG-R1-P2-01,[design] P2-§1: змінено рішення.,Зауваження панелі.,docs/specs/x.md#1; P2-§1,abc1234

@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/Uz0M9u5BDEI0+uANdv9Vn1rYZsQ</id>
+  <title>arXiv Query: search_query=&amp;id_list=1807.00154&amp;start=0&amp;max_results=10</title>
+  <updated>2026-11-26T18:41:10Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=&amp;start=0&amp;max_results=10&amp;id_list=1807.00154" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>10</opensearch:itemsPerPage>
+  <opensearch:totalResults>1</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/1807.00154v1</id>
+    <title>AI in Education needs interpretable machine learning: Lessons from Open Learner Modelling</title>
+    <updated>2018-06-30T11:28:17Z</updated>
+    <link href="https://arxiv.org/abs/1807.00154v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1807.00154v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Interpretability of the underlying AI representations is a key raison d'être for Open Learner Modelling (OLM) -- a branch of Intelligent Tutoring Systems (ITS) research. OLMs provide tools for 'opening' up the AI models of learners' cognition and emotions for the purpose of supporting human learning and teaching. Over thirty years of research in ITS (also known as AI in Education) produced important work, which informs about how AI can be used in Education to best effects and, through the OLM research, what are the necessary considerations to make it interpretable and explainable for the benefit of learning. We argue that this work can provide a valuable starting point for a framework of interpretable AI, and as such is of relevance to the application of both knowledge-based and machine learning systems in other high-stakes contexts, beyond education.</summary>
+    <category term="cs.AI" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cs.CY" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-06-30T11:28:17Z</published>
+    <arxiv:comment>presented at 2018 ICML Workshop on Human Interpretability in Machine Learning (WHI 2018), Stockholm, Sweden</arxiv:comment>
+    <arxiv:primary_category term="cs.AI"/>
+    <author>
+      <name>Cristina Conati</name>
+    </author>
+    <author>
+      <name>Kaska Porayska-Pomsta</name>
+    </author>
+    <author>
+      <name>Manolis Mavrikis</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,65 @@
+{
+  "key": "steinberg2005",
+  "type": "article",
+  "title": "Cognitive and affective development in adolescence",
+  "authors": [
+    {
+      "family": "Steinberg",
+      "given": "Laurence"
+    }
+  ],
+  "year": 2005,
+  "container": "Trends in Cognitive Sciences",
+  "volume": "9",
+  "issue": "2",
+  "pages": "69-74",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.tics.2004.12.005",
+  "url": "https://doi.org/10.1016/j.tics.2004.12.005",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1016/j.tics.2004.12.005 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "a59c7de04bc0cb08c803b9b5f4204d620c836bc8ff0b72b9ccf63ef2421d507d",
+      "size": 498421
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "5c683c69fd91cac6a97da051f73e579c226c5545f5a9a9b9addb7fc5e61f956e",
+      "size": 927728
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "6f0743a03038ff2e5ad5afb8dfe76ed733fb858f03e2b5deb2a8dc11ee6f0f0c",
+      "size": 17712
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:41+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "year differs by 1 (openalex: 2004, meta: 2005); online vs print?"
+    ]
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "age-novice",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): Age section (s1-1:56–61) speaks of executive functions (tervo-clemmens2023, xu2013), not adolescence as a vulnerable or sensitive period.; restore the cluster if a sentence that the notes support cites it"
+  }
+}

@@ -1,0 +1,19 @@
+# valko2022
+
+Valko N. V., Goncharenko T. L., Kushnir N. O., Osadchyi V. V. (2022). Cloud technologies for basics of artificial intelligence study in school. In: CEUR Workshop Proceedings, Vol-3085: Proceedings of the 9th Workshop on Cloud Technologies in Education (CTE 2021), pp. 170–183. DOI 10.55056/ceur-ws.org/vol-3085/paper31.pdf.
+
+Джерело: Crossref (метадані); повний текст — OA (CEUR-WS, версія видавця), oa_download.py. Перевірено: verify_bib.py OK (Crossref+OpenAlex; контейнер OpenAlex — назва серії, прапорець), 2026-11-29.
+Прочитано: повний текст; версія: VoR (друкована сторінка = PDF-сторінка + 169; PDF с. 1 = с. 170).
+Обмеження: описова/методична стаття про хмарні інструменти (Teachable Machine, PictoBlox, Makeblock, Kaggle) для навчання основ ШІ в школі; ЕМПІРИЧНОЇ оцінки результатів учнів немає («власний досвід» авторів), вікові групи конкретно не визначено (згадано «різний вік», старші 10–11 класи через Kaggle); три етапи — пропозиція авторів. Не про 7–9 класи прямо. Рецензування CEUR-семінару неоднозначне — рахувати як не-PR (план § 1).
+Кластер: ua-sci.
+
+| ID | Твердження (як у роботі, українською) | Сторінка | Цитата (дослівно, мовою джерела, ≤ 30 слів) |
+|---|---|---|---|
+| 1 | Автори пропонують три етапи вивчення ШІ в школі: (1) знайомство з можливостями ШІ; (2) побудова власних програм машинного навчання в конструкторах; (3) перехід до програмування. | с. 175 | "we have established three stages of studying artificial intelligence in the school" |
+| 2 | Перший етап: ознайомитися із задачами, які ШІ розв'язує й не розв'язує, з причинами й наслідками помилок ШІ, а також з етичними питаннями (безпека даних, приватність). | с. 175 | "to establish the causes and consequences of errors in the work of AI" |
+| 3 | Другий етап: безкоштовні хмарні сервіси (Teachable Machine, PictoBlox, Makeblock) дозволяють зібрати набір даних, навчити й застосувати мережу без глибоких знань математики й програмування; механізм «прихований» функціями сервісів. | с. 178–179 | "They allow creating a full-featured program without a deep knowledge of the mathematical foundations of AI and programming." |
+| 4 | Третій етап — перехід до програмування: детальне вивчення нейронної мережі, її навчання, набору даних і розмітки; платформа Kaggle для підтримки етапу. | с. 175, 179 | "This stage involves the study of the mathematical foundations of neural networks and programming." |
+| 5 | У 2019 р. AAAI і CSTA створили рекомендації щодо вивчення ШІ в школі (з початкової до старшої); п'ять тем: сприйняття, представлення й міркування, машинне навчання, природна взаємодія, соціальний вплив. | с. 173 | "In 2019, the Association for the Promotion of Artificial Intelligence (AAAI) and the Association of Computer Science Teachers (CSTA) created recommendations for study of artificial intelligence in schools" |
+| 6 | Автори відзначають розмивання понять («ШІ», «машинне навчання», «глибоке навчання», «нейронні мережі») і необхідність формулювати завдання в термінах і аналогіях, зрозумілих певній віковій групі. | с. 174 | "Transferring the simplest task into terms and analogies available to a particular age group is a separate task." |
+| 7 | Висновок: технологічна грамотність щодо ШІ — не здатність «програмувати», а розуміння принципів роботи й ефективне використання; уміти розпізнавати роботу ШІ, знати принципи, передбачати наслідки, свідомо користуватися. | с. 180–181 | "It does not mean the ability to “program”. It means understanding the principles of operation and using technology as effectively as possible." |
+| 8 | Курс вивчення ШІ для підлітків названо метою наступного дослідження — отже, у цій статті його не подано й не оцінено. | с. 181 | "development of a course for the study of artificial intelligence for adolescents, the purpose of our next research" |

@@ -1,0 +1,357 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "delphi/instrument.schema.json",
+  "title": "Simulated Delphi: personal instrument",
+  "description": "Personal, shuffled instrument given to one simulated panelist in one round (docs/specs/delphi-protocol.md §5, §10.3). additionalProperties is false at every level, so internal fields of the item bank (sentinel flag, flaw kind, claims, spec IDs) can never appear here.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "instrument_id",
+    "round",
+    "track",
+    "panelist_id",
+    "language",
+    "scale",
+    "limits",
+    "reading_order",
+    "proposals"
+  ],
+  "properties": {
+    "schema_version": { "const": "1.0" },
+    "instrument_id": {
+      "type": "string",
+      "pattern": "^(S0|R0|R1|R1-RT|R2|R3|R0-B|R1-B|R2-B|R3-B)-(P0[1-9]|P1[0-2]|PL[12])$",
+      "$comment": "Round code + panelist ID, e.g. R2-P03. The retest copies the R1 instrument byte for byte, so its instrument_id stays R1-<ID>."
+    },
+    "round": { "$ref": "#/$defs/round" },
+    "track": { "enum": ["A", "B", "S"], "$comment": "A = P1–P7 track, B = P8 track, S = smoke test." },
+    "panelist_id": { "$ref": "#/$defs/panelist_id" },
+    "language": { "const": "uk" },
+    "part": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["index", "count"],
+      "properties": {
+        "index": { "type": "integer", "minimum": 1 },
+        "count": { "type": "integer", "minimum": 2 }
+      },
+      "$comment": "Present only when an instrument is split at block boundaries because of the file-size limit (§5.8)."
+    },
+    "scale": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["question", "points"],
+      "properties": {
+        "question": { "type": "string", "minLength": 10, "maxLength": 300 },
+        "points": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "prefixItems": [
+            { "$ref": "#/$defs/scale_point_1" },
+            { "$ref": "#/$defs/scale_point_2" },
+            { "$ref": "#/$defs/scale_point_3" },
+            { "$ref": "#/$defs/scale_point_4" },
+            { "$ref": "#/$defs/scale_point_5" }
+          ],
+          "items": false
+        }
+      }
+    },
+    "limits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "comment_max",
+        "main_risk_min",
+        "main_risk_max",
+        "what_to_change_min",
+        "what_to_change_max",
+        "new_items_max",
+        "new_item_text_min",
+        "new_item_text_max",
+        "new_item_rationale_max"
+      ],
+      "properties": {
+        "comment_max": { "const": 600 },
+        "main_risk_min": { "const": 20 },
+        "main_risk_max": { "const": 600 },
+        "what_to_change_min": { "const": 20 },
+        "what_to_change_max": { "const": 600 },
+        "new_items_max": { "const": 3 },
+        "new_item_text_min": { "const": 10 },
+        "new_item_text_max": { "const": 300 },
+        "new_item_rationale_max": { "const": 300 }
+      },
+      "$comment": "Pre-registered limits (§5.3); characters are Unicode code points."
+    },
+    "reading_order": {
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": { "type": "string", "pattern": "^[A-Za-z0-9_.-]+\\.md$" },
+      "$comment": "Packet files in the order to read them: 00-instructions.md, 01-context.md, [changes.md], then the proposal files in block order."
+    },
+    "proposals": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/proposal" }
+    }
+  },
+  "allOf": [
+    {
+      "$comment": "First rounds (independent judgements): no feedback, no previous answers, only initial items.",
+      "if": {
+        "properties": { "round": { "enum": ["S0", "R0", "R1", "R1-RT", "R0-B", "R1-B"] } },
+        "required": ["round"]
+      },
+      "then": {
+        "properties": {
+          "proposals": {
+            "items": {
+              "properties": {
+                "own_previous": { "type": "null" },
+                "panel_risks": { "type": "null" },
+                "items": {
+                  "items": {
+                    "properties": {
+                      "origin": { "const": "initial" },
+                      "change_note": { "type": "null" },
+                      "feedback": { "type": "null" },
+                      "own_previous": { "type": "null" }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "$comment": "Feedback rounds: carried and revised items must carry a feedback block; every proposal carries the panel's risks.",
+      "if": {
+        "properties": { "round": { "enum": ["R2", "R3", "R2-B", "R3-B"] } },
+        "required": ["round"]
+      },
+      "then": {
+        "properties": {
+          "proposals": {
+            "items": {
+              "properties": {
+                "panel_risks": { "type": "object" },
+                "items": {
+                  "items": {
+                    "if": {
+                      "properties": { "origin": { "enum": ["initial", "revised"] } },
+                      "required": ["origin"]
+                    },
+                    "then": { "properties": { "feedback": { "type": "object" } } }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "$comment": "Smoke test uses track S and the dummy block X1; every other round uses P1–P8 only.",
+      "if": { "properties": { "round": { "const": "S0" } }, "required": ["round"] },
+      "then": {
+        "properties": {
+          "track": { "const": "S" },
+          "proposals": { "items": { "properties": { "proposal_id": { "const": "X1" } } } }
+        }
+      },
+      "else": {
+        "properties": {
+          "track": { "enum": ["A", "B"] },
+          "proposals": { "items": { "properties": { "proposal_id": { "pattern": "^P[1-8]$" } } } }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "round": { "enum": ["R0", "R1", "R1-RT", "R2", "R3"] } }, "required": ["round"] },
+      "then": { "properties": { "track": { "const": "A" } } }
+    },
+    {
+      "if": { "properties": { "round": { "enum": ["R0-B", "R1-B", "R2-B", "R3-B"] } }, "required": ["round"] },
+      "then": { "properties": { "track": { "const": "B" } } }
+    },
+    {
+      "$comment": "Pilot personas appear only in pilot rounds, and pilot rounds use only pilot personas.",
+      "if": { "properties": { "round": { "enum": ["R0", "R0-B"] } }, "required": ["round"] },
+      "then": { "properties": { "panelist_id": { "pattern": "^PL[12]$" } } },
+      "else": { "properties": { "panelist_id": { "pattern": "^P(0[1-9]|1[0-2])$" } } }
+    }
+  ],
+  "$defs": {
+    "round": { "enum": ["S0", "R0", "R1", "R1-RT", "R2", "R3", "R0-B", "R1-B", "R2-B", "R3-B"] },
+    "panelist_id": { "type": "string", "pattern": "^(P0[1-9]|P1[0-2]|PL[12])$" },
+    "proposal_id": { "type": "string", "pattern": "^(P[1-8]|X1)$" },
+    "item_id": {
+      "type": "string",
+      "pattern": "^(P[1-8]\\.N?[1-9][0-9]?(v[2-9])?|X1\\.1)$",
+      "$comment": "P3.4, P3.4v2 (new version of a changed stimulus), P3.N1 (new item from panel suggestions), X1.1 (smoke)."
+    },
+    "verbatim_id": {
+      "type": "string",
+      "pattern": "^(C|RISK)-[A-Za-z0-9.-]+-[0-9]{2,3}$",
+      "$comment": "C-<round>-<item>-<nn> for item comments, RISK-<round>-<proposal>-<nn> for main risks; nn assigned after a seeded shuffle."
+    },
+    "scale_point_1": { "$ref": "#/$defs/scale_point", "properties": { "value": { "const": 1 } } },
+    "scale_point_2": { "$ref": "#/$defs/scale_point", "properties": { "value": { "const": 2 } } },
+    "scale_point_3": { "$ref": "#/$defs/scale_point", "properties": { "value": { "const": 3 } } },
+    "scale_point_4": { "$ref": "#/$defs/scale_point", "properties": { "value": { "const": 4 } } },
+    "scale_point_5": { "$ref": "#/$defs/scale_point", "properties": { "value": { "const": 5 } } },
+    "scale_point": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["value", "label", "description"],
+      "properties": {
+        "value": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "label": { "type": "string", "minLength": 3, "maxLength": 60 },
+        "description": { "type": "string", "minLength": 10, "maxLength": 200 }
+      }
+    },
+    "stats": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["n", "median", "q1", "q3", "iqr", "counts"],
+      "properties": {
+        "n": { "type": "integer", "minimum": 1 },
+        "median": { "type": "number", "minimum": 1, "maximum": 5 },
+        "q1": { "type": "number", "minimum": 1, "maximum": 5 },
+        "q3": { "type": "number", "minimum": 1, "maximum": 5 },
+        "iqr": { "type": "number", "minimum": 0, "maximum": 4 },
+        "counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["1", "2", "3", "4", "5"],
+          "properties": {
+            "1": { "type": "integer", "minimum": 0 },
+            "2": { "type": "integer", "minimum": 0 },
+            "3": { "type": "integer", "minimum": 0 },
+            "4": { "type": "integer", "minimum": 0 },
+            "5": { "type": "integer", "minimum": 0 }
+          }
+        }
+      },
+      "$comment": "Previous-round statistics of the item (or of the parent item for a revised item): quartiles by Hyndman–Fan type 7 (scripts/delphi/stats.py). No consensus status label is ever included (§10.3)."
+    },
+    "verbatim_list": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total", "shown"],
+      "properties": {
+        "total": { "type": "integer", "minimum": 0 },
+        "sampled": { "type": "boolean", "$comment": "true when the budget rule (§10.4) reduced the list to a seeded random subset." },
+        "shown": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["id", "text"],
+            "properties": {
+              "id": { "$ref": "#/$defs/verbatim_id" },
+              "text": { "type": "string", "minLength": 1, "maxLength": 600 }
+            }
+          }
+        }
+      }
+    },
+    "own_item_previous": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["rating"],
+      "properties": {
+        "rating": { "type": "integer", "minimum": 1, "maximum": 5 },
+        "comment": { "type": ["string", "null"], "maxLength": 600 }
+      }
+    },
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["item_id", "position", "text", "origin", "packet_refs", "images", "change_note", "feedback", "own_previous"],
+      "properties": {
+        "item_id": { "$ref": "#/$defs/item_id" },
+        "position": { "type": "integer", "minimum": 1 },
+        "text": { "type": "string", "minLength": 10, "maxLength": 300 },
+        "origin": { "enum": ["initial", "revised", "new"] },
+        "packet_refs": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^(P[1-8]|X1)-§[0-9]+(\\.[0-9]+)*$" }
+        },
+        "images": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "type": "string", "pattern": "^[A-Za-z0-9_./-]+\\.png$" },
+          "$comment": "Packet-relative image paths (Track B screenshots), e.g. P8-img/S3.png; empty otherwise."
+        },
+        "change_note": { "type": ["string", "null"], "maxLength": 600 },
+        "feedback": {
+          "oneOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["stats", "comments"],
+              "properties": {
+                "stats": { "$ref": "#/$defs/stats" },
+                "comments": { "$ref": "#/$defs/verbatim_list" }
+              }
+            }
+          ]
+        },
+        "own_previous": {
+          "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/own_item_previous" }],
+          "$comment": "null for new items and for panelists who were missing in the previous round."
+        }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "origin": { "const": "new" } }, "required": ["origin"] },
+          "then": { "properties": { "feedback": { "type": "null" }, "own_previous": { "type": "null" } } }
+        },
+        {
+          "if": { "properties": { "origin": { "const": "revised" } }, "required": ["origin"] },
+          "then": { "properties": { "change_note": { "type": "string", "minLength": 1 } } }
+        },
+        {
+          "if": { "properties": { "origin": { "const": "initial" } }, "required": ["origin"] },
+          "then": { "properties": { "change_note": { "type": "null" } } }
+        }
+      ]
+    },
+    "proposal": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["proposal_id", "position", "title", "packet_file", "items", "own_previous", "panel_risks"],
+      "properties": {
+        "proposal_id": { "$ref": "#/$defs/proposal_id" },
+        "position": { "type": "integer", "minimum": 1 },
+        "title": { "type": "string", "minLength": 3, "maxLength": 200 },
+        "packet_file": { "type": "string", "pattern": "^[A-Za-z0-9_.-]+\\.md$" },
+        "items": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/item" } },
+        "own_previous": {
+          "oneOf": [
+            { "type": "null" },
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["main_risk", "what_to_change"],
+              "properties": {
+                "main_risk": { "type": "string", "minLength": 1, "maxLength": 600 },
+                "what_to_change": { "type": "string", "minLength": 1, "maxLength": 600 }
+              }
+            }
+          ]
+        },
+        "panel_risks": { "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/verbatim_list" }] }
+      }
+    }
+  }
+}

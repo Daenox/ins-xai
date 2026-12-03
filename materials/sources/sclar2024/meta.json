@@ -1,0 +1,59 @@
+{
+  "key": "sclar2024",
+  "type": "inproceedings",
+  "title": "Quantifying Language Models' Sensitivity to Spurious Features in Prompt Design or: How I learned to start worrying about prompt formatting",
+  "authors": [
+    {
+      "family": "Sclar",
+      "given": "Melanie"
+    },
+    {
+      "family": "Choi",
+      "given": "Yejin"
+    },
+    {
+      "family": "Tsvetkov",
+      "given": "Yulia"
+    },
+    {
+      "family": "Suhr",
+      "given": "Alane"
+    }
+  ],
+  "year": 2024,
+  "container": "International Conference on Learning Representations (ICLR 2024)",
+  "volume": "",
+  "issue": "",
+  "pages": "25055-25083",
+  "publisher": "",
+  "doi": "",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "ICLR 2024 proceedings page https://proceedings.iclr.cc/paper_files/paper/2024/hash/6c0e99d736da621403018ca7b32b1a4d-Abstract-Conference.html (BibTeX: booktitle 'International Conference on Learning Representations', volume 2024, pages 25055-25083, editors B. Kim et al.; no DOI) and PDF https://proceedings.iclr.cc/paper_files/paper/2024/file/6c0e99d736da621403018ca7b32b1a4d-Paper-Conference.pdf (curl, 2026-11-29); landing snapshot/landing.html",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "ddb9861003dd3aad3ee01fa5bb873e12cd8bf83fb12866e9bd910daad9cc7d56",
+      "size": 2297318
+    },
+    {
+      "name": "snapshot/landing.html",
+      "sha256": "3a83116c81232023c6cad8f70ea87eaff5ea9d1a6c063fbfb05d745136fc3c33",
+      "size": 10029
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:37+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

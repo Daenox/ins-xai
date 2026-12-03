@@ -1,0 +1,48 @@
+{
+  "key": "miller2019",
+  "type": "article",
+  "title": "Explanation in artificial intelligence: Insights from the social sciences",
+  "authors": [
+    {
+      "family": "Miller",
+      "given": "Tim"
+    }
+  ],
+  "year": 2019,
+  "container": "Artificial Intelligence",
+  "volume": "267",
+  "issue": "",
+  "pages": "1-38",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.artint.2018.07.007",
+  "url": "https://doi.org/10.1016/j.artint.2018.07.007",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; title NOT found on first pages (other version or wrong file? check manually)); title confirmed on first pages); oa-pdf https://arxiv.org/pdf/1706.07269 (submittedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "315d2db577eacf33c6e283e30bc3a2c530e1560a8064cf99105a3b11a65849e7",
+      "size": 852884
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:21+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "year differs by 1 (openalex: 2018, meta: 2019); online vs print?"
+    ]
+  }
+}

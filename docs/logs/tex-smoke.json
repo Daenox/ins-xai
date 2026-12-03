@@ -1,0 +1,20 @@
+[
+  {
+    "engine": "pdflatex",
+    "latexmk_exit": 0,
+    "problems": [],
+    "roundtrip": false,
+    "pdfa": true,
+    "verapdf_out": "PASS C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\data\\tests\\tex-smoke-pdflatex\\smoke.pdf 2b\n",
+    "ok": false
+  },
+  {
+    "engine": "lualatex",
+    "latexmk_exit": 0,
+    "problems": [],
+    "roundtrip": true,
+    "pdfa": true,
+    "verapdf_out": "PASS C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\data\\tests\\tex-smoke-lualatex\\smoke.pdf 2b\n",
+    "ok": true
+  }
+]

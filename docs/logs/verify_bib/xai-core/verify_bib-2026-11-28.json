@@ -1,0 +1,278 @@
+{
+  "date": "2026-11-28",
+  "verified": [
+    "agarwal2024",
+    "barredoarrieta2020",
+    "doshi-velez2017",
+    "hoffman2023",
+    "jacovi2020",
+    "lanham2023",
+    "liao2020",
+    "lim2009",
+    "lim2009a",
+    "lipton1990",
+    "lipton2018",
+    "madsen2024",
+    "miller2019",
+    "nauta2023",
+    "phillips2021",
+    "rudin2019",
+    "turpin2023",
+    "wachter2018"
+  ],
+  "failed": [],
+  "results": {
+    "agarwal2024": {
+      "checked_at": "2026-11-28T15:10:18+00:00",
+      "source": "arxiv",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "barredoarrieta2020": {
+      "checked_at": "2026-11-28T15:10:19+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "first_author: compound family name 'barredo arrieta' vs openalex 'arrieta' (name split)",
+        "year differs by 1 (openalex: 2019, meta: 2020); online vs print?"
+      ]
+    },
+    "doshi-velez2017": {
+      "checked_at": "2026-11-28T15:10:20+00:00",
+      "source": "arxiv",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "hoffman2023": {
+      "checked_at": "2026-11-28T15:10:20+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "jacovi2020": {
+      "checked_at": "2026-11-28T15:10:21+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'Proceedings of the conference - Association for Computational Linguistics. Meeting' (venue/series name, not checked)"
+      ]
+    },
+    "lanham2023": {
+      "checked_at": "2026-11-28T15:10:22+00:00",
+      "source": "arxiv",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "liao2020": {
+      "checked_at": "2026-11-28T15:10:22+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'CHI Conference on Human Factors in Computing Systems' (venue/series name, not checked)"
+      ]
+    },
+    "lim2009": {
+      "checked_at": "2026-11-28T15:10:23+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp)' (venue/series name, not checked)"
+      ]
+    },
+    "lim2009a": {
+      "checked_at": "2026-11-28T15:10:24+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'CHI Conference on Human Factors in Computing Systems' (venue/series name, not checked)"
+      ]
+    },
+    "lipton1990": {
+      "checked_at": "2026-11-28T15:10:25+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "lipton2018": {
+      "checked_at": "2026-11-28T15:10:25+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "title matches crossref without its subtitle; crossref full title: 'The Mythos of Model Interpretability: In machine learning, the concept of interpretability is both important and slippery.'"
+      ]
+    },
+    "madsen2024": {
+      "checked_at": "2026-11-28T15:10:26+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'Findings of the Association for Computational Linguistics: ACL (Findings of ACL)' (venue/series name, not checked)"
+      ]
+    },
+    "miller2019": {
+      "checked_at": "2026-11-28T15:10:27+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "year differs by 1 (openalex: 2018, meta: 2019); online vs print?"
+      ]
+    },
+    "nauta2023": {
+      "checked_at": "2026-11-28T15:10:28+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "phillips2021": {
+      "checked_at": "2026-11-28T15:10:29+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "rudin2019": {
+      "checked_at": "2026-11-28T15:10:30+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "turpin2023": {
+      "checked_at": "2026-11-28T15:10:31+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'neural information processing systems' (venue/series name, not checked)"
+      ]
+    },
+    "wachter2018": {
+      "checked_at": "2026-11-28T15:10:32+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "key": "holmes2022",
+  "type": "article",
+  "title": "Ethics of AI in Education: Towards a Community-Wide Framework",
+  "authors": [
+    {
+      "family": "Holmes",
+      "given": "Wayne"
+    },
+    {
+      "family": "Porayska-Pomsta",
+      "given": "Kaska"
+    },
+    {
+      "family": "Holstein",
+      "given": "Ken"
+    },
+    {
+      "family": "Sutherland",
+      "given": "Emma"
+    },
+    {
+      "family": "Baker",
+      "given": "Toby"
+    },
+    {
+      "family": "Shum",
+      "given": "Simon Buckingham"
+    },
+    {
+      "family": "Santos",
+      "given": "Olga C."
+    },
+    {
+      "family": "Rodrigo",
+      "given": "Mercedes T."
+    },
+    {
+      "family": "Cukurova",
+      "given": "Mutlu"
+    },
+    {
+      "family": "Bittencourt",
+      "given": "Ig Ibert"
+    },
+    {
+      "family": "Koedinger",
+      "given": "Kenneth R."
+    }
+  ],
+  "year": 2022,
+  "container": "International Journal of Artificial Intelligence in Education",
+  "volume": "32",
+  "issue": "3",
+  "pages": "504-526",
+  "publisher": "Elsevier BV",
+  "doi": "10.1007/s40593-021-00239-1",
+  "url": "https://doi.org/10.1007/s40593-021-00239-1",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; oa-pdf https://link.springer.com/content/pdf/10.1007/s40593-021-00239-1.pdf (publishedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "fc6c653fd8a3fd848441bc270cfce9b9e15987ad11dbbab8af87a11c6ff99b53",
+      "size": 505204
+    },
+    {
+      "name": "text.md",
+      "sha256": "2d1ca49e57796fafc5d6ab45faa711e4d9f0e894570cb8c89c5bdff885b4d0a2",
+      "size": 82564
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:57+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "year differs by 1 (openalex: 2021, meta: 2022); online vs print?"
+    ]
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "reg-intl",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): No sentence on AIED ethics dimensions/framework; would need new text.; restore the cluster if a sentence that the notes support cites it"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "key": "crow2018",
+  "type": "inproceedings",
+  "title": "Intelligent tutoring systems for programming education: a systematic review",
+  "authors": [
+    {
+      "family": "Crow",
+      "given": "Tyne"
+    },
+    {
+      "family": "Luxton-Reilly",
+      "given": "Andrew"
+    },
+    {
+      "family": "Wuensche",
+      "given": "Burkhard"
+    }
+  ],
+  "year": 2018,
+  "container": "Proceedings of the 20th Australasian Computing Education Conference",
+  "volume": "",
+  "issue": "",
+  "pages": "53-62",
+  "publisher": "ACM",
+  "doi": "10.1145/3160489.3160492",
+  "url": "https://doi.org/10.1145/3160489.3160492",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1145/3160489.3160492 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "0573cbffed4c2e30a00ff26cc51d0489172f3b3b5eec6a593cf3a11402a19549",
+      "size": 959852
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "82038e039656b30b0df8d4387cd21e73112f8f40baa4c74e67c97523c2a138c8",
+      "size": 840804
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "02e97674bbcd98367e8b9df15e99e0d1a3df7d2de557f3805ac3676987d4042c",
+      "size": 10070
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:45+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'Australasian Computing Education Conference' (venue/series name, not checked)"
+    ]
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "its-sm",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): No sentence says programming ITS literature is mostly tertiary or describes ITS supplementary features; would need new text.; restore the cluster if a sentence that the notes support cites it"
+  }
+}

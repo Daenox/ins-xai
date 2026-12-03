@@ -1,0 +1,494 @@
+{
+ "P01": {
+  "seed": 1157610842,
+  "files": [
+   "P01.part1.json",
+   "P01.part2.json",
+   "P01.part3.json"
+  ],
+  "sha256": {
+   "P01.part1.json": "29576454ae5bffeaa284c039f4f8e4309a3f3490ee57f20d8ac5f0264347dc64",
+   "P01.part2.json": "e64f959ba898a0c3eb4894048f9d247319dff64d49fdccefe05f2a131515781d",
+   "P01.part3.json": "690f82739b71ed4753ab2359f92b915058ad0cb0e097eb809114796d1b256491"
+  },
+  "proposal_order": [
+   "P1",
+   "P6",
+   "P3",
+   "P7",
+   "P2",
+   "P4",
+   "P5"
+  ],
+  "item_order": [
+   "P1.N2",
+   "P1.N1",
+   "P6.3v2",
+   "P6.4",
+   "P3.4",
+   "P3.N1",
+   "P3.N2",
+   "P7.N1",
+   "P7.5",
+   "P2.6",
+   "P2.N1",
+   "P4.N1",
+   "P4.6v2",
+   "P5.2",
+   "P5.N1",
+   "P5.7v2"
+  ],
+  "warnings": []
+ },
+ "P02": {
+  "seed": 2783299699,
+  "files": [
+   "P02.part1.json",
+   "P02.part2.json",
+   "P02.part3.json"
+  ],
+  "sha256": {
+   "P02.part1.json": "af6234d875f7d9d9f271b66717e71ddf7c357b88ffa20787685ae41835283a1d",
+   "P02.part2.json": "66187c081056bd8a6583eed5829c3f3a1a97241daff3e9828f203b4b60ff604d",
+   "P02.part3.json": "b119c4b175bc9191f85edba068af8f3aca467785eafd5cda39f6425ea0d041f7"
+  },
+  "proposal_order": [
+   "P3",
+   "P2",
+   "P1",
+   "P6",
+   "P5",
+   "P7",
+   "P4"
+  ],
+  "item_order": [
+   "P3.4",
+   "P3.N1",
+   "P3.N2",
+   "P2.6",
+   "P2.N1",
+   "P1.N1",
+   "P1.N2",
+   "P6.3v2",
+   "P6.4",
+   "P5.2",
+   "P5.7v2",
+   "P5.N1",
+   "P7.5",
+   "P7.N1",
+   "P4.6v2",
+   "P4.N1"
+  ],
+  "warnings": []
+ },
+ "P03": {
+  "seed": 2362358086,
+  "files": [
+   "P03.part1.json",
+   "P03.part2.json",
+   "P03.part3.json"
+  ],
+  "sha256": {
+   "P03.part1.json": "fcd9130962e1fdaa12ec89e1a2050a88da959407ffe4d45b5b64482a45c8b027",
+   "P03.part2.json": "1a075b194dc4eb40424e577b686d510116d03828d7871b903bcb00e42a7ad9ed",
+   "P03.part3.json": "2ce4cf17a96df2574b41928e2e1871f87499a8541b5d706b2a2d409217a09234"
+  },
+  "proposal_order": [
+   "P5",
+   "P1",
+   "P3",
+   "P4",
+   "P7",
+   "P6",
+   "P2"
+  ],
+  "item_order": [
+   "P5.2",
+   "P5.7v2",
+   "P5.N1",
+   "P1.N1",
+   "P1.N2",
+   "P3.4",
+   "P3.N1",
+   "P3.N2",
+   "P4.N1",
+   "P4.6v2",
+   "P7.N1",
+   "P7.5",
+   "P6.4",
+   "P6.3v2",
+   "P2.N1",
+   "P2.6"
+  ],
+  "warnings": []
+ },
+ "P04": {
+  "seed": 2346924865,
+  "files": [
+   "P04.part1.json",
+   "P04.part2.json",
+   "P04.part3.json"
+  ],
+  "sha256": {
+   "P04.part1.json": "bfad3d6b60a88089f8e0185e1f3b7f3b7868c906054bfdff213efe642ff61828",
+   "P04.part2.json": "229311f29c7e37e442f394c11267f53f199526a54adf0c27de213a9cabe95ae4",
+   "P04.part3.json": "7be3d1daa2eb52bc48efc7b2fc3e33ca08ea7ac4af67313b5e611ad5b832a831"
+  },
+  "proposal_order": [
+   "P6",
+   "P3",
+   "P1",
+   "P4",
+   "P2",
+   "P5",
+   "P7"
+  ],
+  "item_order": [
+   "P6.3v2",
+   "P6.4",
+   "P3.N2",
+   "P3.N1",
+   "P3.4",
+   "P1.N1",
+   "P1.N2",
+   "P4.N1",
+   "P4.6v2",
+   "P2.6",
+   "P2.N1",
+   "P5.7v2",
+   "P5.2",
+   "P5.N1",
+   "P7.5",
+   "P7.N1"
+  ],
+  "warnings": []
+ },
+ "P05": {
+  "seed": 3204192346,
+  "files": [
+   "P05.part1.json",
+   "P05.part2.json",
+   "P05.part3.json"
+  ],
+  "sha256": {
+   "P05.part1.json": "9b479b655209096ecca19c6ad3ad16a3911dd8e16a12e19471f4818c351cac00",
+   "P05.part2.json": "a9689797b540b5c8bb1eb28a4c91409ebe735de756d05c1dbc902c2c4596a7af",
+   "P05.part3.json": "06d2408575625dcd7fb33b932a8537d632076c821bc300f67960132a465e61e3"
+  },
+  "proposal_order": [
+   "P3",
+   "P4",
+   "P6",
+   "P5",
+   "P1",
+   "P7",
+   "P2"
+  ],
+  "item_order": [
+   "P3.N1",
+   "P3.N2",
+   "P3.4",
+   "P4.6v2",
+   "P4.N1",
+   "P6.3v2",
+   "P6.4",
+   "P5.2",
+   "P5.N1",
+   "P5.7v2",
+   "P1.N2",
+   "P1.N1",
+   "P7.N1",
+   "P7.5",
+   "P2.N1",
+   "P2.6"
+  ],
+  "warnings": []
+ },
+ "P06": {
+  "seed": 3270493553,
+  "files": [
+   "P06.part1.json",
+   "P06.part2.json",
+   "P06.part3.json"
+  ],
+  "sha256": {
+   "P06.part1.json": "cde4f8a86e1643bf2175c1eaad123f62c2027b2ffbde526bacc023649e8fc42e",
+   "P06.part2.json": "ae548943e25a05f1647b1d35642025683f50f7d16b128c8d934f9c00c9edb6bb",
+   "P06.part3.json": "0d58074b43f60c5e159631977415bf6dcf9ecf72a2603c89adb1a6421be7c53e"
+  },
+  "proposal_order": [
+   "P6",
+   "P2",
+   "P1",
+   "P5",
+   "P4",
+   "P3",
+   "P7"
+  ],
+  "item_order": [
+   "P6.4",
+   "P6.3v2",
+   "P2.N1",
+   "P2.6",
+   "P1.N1",
+   "P1.N2",
+   "P5.7v2",
+   "P5.N1",
+   "P5.2",
+   "P4.N1",
+   "P4.6v2",
+   "P3.4",
+   "P3.N1",
+   "P3.N2",
+   "P7.5",
+   "P7.N1"
+  ],
+  "warnings": []
+ },
+ "P07": {
+  "seed": 690510123,
+  "files": [
+   "P07.part1.json",
+   "P07.part2.json",
+   "P07.part3.json"
+  ],
+  "sha256": {
+   "P07.part1.json": "c7e57ca68b880f96a6ca171aa9be22936db7497feea104878cbcae8a041f5050",
+   "P07.part2.json": "bcfc4d339082616f1a8ddd2ae85b9e8fa6a5e21eeec23a5f644bfb87280a3c65",
+   "P07.part3.json": "1f2b0557eed73ff8f614748e95c36b95f444aee680916eb236b66c362c8122ad"
+  },
+  "proposal_order": [
+   "P1",
+   "P3",
+   "P2",
+   "P5",
+   "P7",
+   "P4",
+   "P6"
+  ],
+  "item_order": [
+   "P1.N2",
+   "P1.N1",
+   "P3.N2",
+   "P3.4",
+   "P3.N1",
+   "P2.6",
+   "P2.N1",
+   "P5.7v2",
+   "P5.N1",
+   "P5.2",
+   "P7.N1",
+   "P7.5",
+   "P4.6v2",
+   "P4.N1",
+   "P6.4",
+   "P6.3v2"
+  ],
+  "warnings": []
+ },
+ "P08": {
+  "seed": 871289484,
+  "files": [
+   "P08.part1.json",
+   "P08.part2.json",
+   "P08.part3.json"
+  ],
+  "sha256": {
+   "P08.part1.json": "6c34b6e2d8710e4d3796a847ce7cf4d22306f08a4a13b8bee67e60ef4ca7496a",
+   "P08.part2.json": "2a160f85dd884cfc308082f8572a2a467622be3ab14ad3648da6ed84d90aa9f7",
+   "P08.part3.json": "497caa96675b87f4f3d71c4738a31c78525bc7432a178557b46d5a7367507075"
+  },
+  "proposal_order": [
+   "P6",
+   "P2",
+   "P4",
+   "P1",
+   "P3",
+   "P5",
+   "P7"
+  ],
+  "item_order": [
+   "P6.4",
+   "P6.3v2",
+   "P2.N1",
+   "P2.6",
+   "P4.6v2",
+   "P4.N1",
+   "P1.N2",
+   "P1.N1",
+   "P3.N1",
+   "P3.4",
+   "P3.N2",
+   "P5.7v2",
+   "P5.2",
+   "P5.N1",
+   "P7.5",
+   "P7.N1"
+  ],
+  "warnings": []
+ },
+ "P09": {
+  "seed": 2143029610,
+  "files": [
+   "P09.part1.json",
+   "P09.part2.json",
+   "P09.part3.json"
+  ],
+  "sha256": {
+   "P09.part1.json": "73e802839762ae07a729f784905ddf921614cd9fbb66ab0ac9616f85426665c4",
+   "P09.part2.json": "fafc914793bc183f772389fc0c7398f9184e1b2b1381f3c86aa6cc98074a9d56",
+   "P09.part3.json": "23b655dbe3961d807cd3f7d217b428fba5adeac7a030a85ca19c693f08bcee31"
+  },
+  "proposal_order": [
+   "P5",
+   "P2",
+   "P4",
+   "P6",
+   "P1",
+   "P7",
+   "P3"
+  ],
+  "item_order": [
+   "P5.7v2",
+   "P5.N1",
+   "P5.2",
+   "P2.N1",
+   "P2.6",
+   "P4.N1",
+   "P4.6v2",
+   "P6.3v2",
+   "P6.4",
+   "P1.N2",
+   "P1.N1",
+   "P7.N1",
+   "P7.5",
+   "P3.N1",
+   "P3.N2",
+   "P3.4"
+  ],
+  "warnings": []
+ },
+ "P10": {
+  "seed": 3608307161,
+  "files": [
+   "P10.part1.json",
+   "P10.part2.json",
+   "P10.part3.json"
+  ],
+  "sha256": {
+   "P10.part1.json": "4f072b1a0ef9823be9c8eb7072b59cf3fc109a49527dedcb4025bb92b25fecc0",
+   "P10.part2.json": "f7917eebcf2edaf53965b59b62b576c6287680f59acc0f44ce85b0ef7c216ba5",
+   "P10.part3.json": "f6e81574c7039787750d7f52f640955f84546244aefebc5e8a2ad257bb5ac14c"
+  },
+  "proposal_order": [
+   "P5",
+   "P1",
+   "P6",
+   "P2",
+   "P7",
+   "P4",
+   "P3"
+  ],
+  "item_order": [
+   "P5.2",
+   "P5.N1",
+   "P5.7v2",
+   "P1.N1",
+   "P1.N2",
+   "P6.3v2",
+   "P6.4",
+   "P2.N1",
+   "P2.6",
+   "P7.N1",
+   "P7.5",
+   "P4.6v2",
+   "P4.N1",
+   "P3.N1",
+   "P3.N2",
+   "P3.4"
+  ],
+  "warnings": []
+ },
+ "P11": {
+  "seed": 2340109574,
+  "files": [
+   "P11.part1.json",
+   "P11.part2.json",
+   "P11.part3.json"
+  ],
+  "sha256": {
+   "P11.part1.json": "2cb32ad530ed2c52751388efac9e3cb6979be823d5d5862f2d4f718a2e820414",
+   "P11.part2.json": "8ee94a2d27324aad0aa735e0472495864776ead01768dae65b7be47f9e5a2ff6",
+   "P11.part3.json": "8ef3b41cf93b6179e126751de91e7bf564368753a0394a186895fa465ef037f7"
+  },
+  "proposal_order": [
+   "P2",
+   "P7",
+   "P3",
+   "P5",
+   "P4",
+   "P6",
+   "P1"
+  ],
+  "item_order": [
+   "P2.6",
+   "P2.N1",
+   "P7.N1",
+   "P7.5",
+   "P3.N2",
+   "P3.4",
+   "P3.N1",
+   "P5.N1",
+   "P5.7v2",
+   "P5.2",
+   "P4.N1",
+   "P4.6v2",
+   "P6.3v2",
+   "P6.4",
+   "P1.N1",
+   "P1.N2"
+  ],
+  "warnings": []
+ },
+ "P12": {
+  "seed": 1643685822,
+  "files": [
+   "P12.part1.json",
+   "P12.part2.json",
+   "P12.part3.json"
+  ],
+  "sha256": {
+   "P12.part1.json": "1a690b3593c3481fdab064c9dae5cd5582ad956bd55e5a23ae2e6526dbc20921",
+   "P12.part2.json": "918d8b3fb6e75cbef13d6b5d16921da5ec8915689890508976910a10315b3854",
+   "P12.part3.json": "49f88068b6bec515986770b7960b5e68359e753279fb3af54e693e1cb041ee68"
+  },
+  "proposal_order": [
+   "P2",
+   "P7",
+   "P4",
+   "P3",
+   "P5",
+   "P6",
+   "P1"
+  ],
+  "item_order": [
+   "P2.N1",
+   "P2.6",
+   "P7.N1",
+   "P7.5",
+   "P4.6v2",
+   "P4.N1",
+   "P3.4",
+   "P3.N1",
+   "P3.N2",
+   "P5.N1",
+   "P5.7v2",
+   "P5.2",
+   "P6.3v2",
+   "P6.4",
+   "P1.N2",
+   "P1.N1"
+  ],
+  "warnings": []
+ }
+}

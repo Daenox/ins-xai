@@ -1,0 +1,62 @@
+{
+  "key": "lipton1990",
+  "type": "article",
+  "title": "Contrastive Explanation",
+  "authors": [
+    {
+      "family": "Lipton",
+      "given": "Peter"
+    }
+  ],
+  "year": 1990,
+  "container": "Royal Institute of Philosophy Supplement",
+  "volume": "27",
+  "issue": "",
+  "pages": "247-266",
+  "publisher": "Cambridge University Press (CUP)",
+  "doi": "10.1017/s1358246100005130",
+  "url": "https://doi.org/10.1017/s1358246100005130",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1017/s1358246100005130 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "a88713d3231a78983a564baa72b3a32290de28924057c683458254d1b2ed7d5a",
+      "size": 1248577
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "8f85b7e763267e16cb1184e2abf5bd574b1fc291949a5210a707473128221484",
+      "size": 456652
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "e11afd18dc9e1cf0e4edbdcca7eec46eef708b410ef590b0f4ac15ab55573d66",
+      "size": 5618
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:16+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "xai-core",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): Only row 1 (causal model of explanation, publisher extract); notes advise not citing it; contrastive sentences (s1-3:19, s2-2:23) are attributed to Miller and the fact–foil wording is not in the notes.; restore the cluster if a sentence that the notes support cites it"
+  }
+}

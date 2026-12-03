@@ -1,0 +1,4 @@
+tt_id,targets,statement_uk,evidence,chg_ids_r2,chg_ids_r3,already_in_text
+TT-2,sec:3-3,"Швидкодію огляду класу не вимірювали; поріг 95% & _P(L)_ задано в коді.",Project/student_model.py:12,CHG-R2-P1-01,CHG-R3-P1-01,no
+TT-3,sec:2-1;sec:3-3,"Критерії змісту перевірено лише за документами, а не в школах.",docs/specs/topic-criteria.md#K5,CHG-R2-P2-01,,yes
+F-P2-1,sec:2-1;sec:3-3,"Пакет назвав K5 «попередніми», хоча K5 перевірено.",materials/delphi/run-log.md,,,no

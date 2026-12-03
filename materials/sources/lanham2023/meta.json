@@ -1,0 +1,165 @@
+{
+  "key": "lanham2023",
+  "type": "online",
+  "title": "Measuring Faithfulness in Chain-of-Thought Reasoning",
+  "authors": [
+    {
+      "family": "Lanham",
+      "given": "Tamera"
+    },
+    {
+      "family": "Chen",
+      "given": "Anna"
+    },
+    {
+      "family": "Radhakrishnan",
+      "given": "Ansh"
+    },
+    {
+      "family": "Steiner",
+      "given": "Benoit"
+    },
+    {
+      "family": "Denison",
+      "given": "Carson"
+    },
+    {
+      "family": "Hernandez",
+      "given": "Danny"
+    },
+    {
+      "family": "Li",
+      "given": "Dustin"
+    },
+    {
+      "family": "Durmus",
+      "given": "Esin"
+    },
+    {
+      "family": "Hubinger",
+      "given": "Evan"
+    },
+    {
+      "family": "Kernion",
+      "given": "Jackson"
+    },
+    {
+      "family": "Lukošiūtė",
+      "given": "Kamilė"
+    },
+    {
+      "family": "Nguyen",
+      "given": "Karina"
+    },
+    {
+      "family": "Cheng",
+      "given": "Newton"
+    },
+    {
+      "family": "Joseph",
+      "given": "Nicholas"
+    },
+    {
+      "family": "Schiefer",
+      "given": "Nicholas"
+    },
+    {
+      "family": "Rausch",
+      "given": "Oliver"
+    },
+    {
+      "family": "Larson",
+      "given": "Robin"
+    },
+    {
+      "family": "McCandlish",
+      "given": "Sam"
+    },
+    {
+      "family": "Kundu",
+      "given": "Sandipan"
+    },
+    {
+      "family": "Kadavath",
+      "given": "Saurav"
+    },
+    {
+      "family": "Yang",
+      "given": "Shannon"
+    },
+    {
+      "family": "Henighan",
+      "given": "Thomas"
+    },
+    {
+      "family": "Maxwell",
+      "given": "Timothy"
+    },
+    {
+      "family": "Telleen-Lawton",
+      "given": "Timothy"
+    },
+    {
+      "family": "Hume",
+      "given": "Tristan"
+    },
+    {
+      "family": "Hatfield-Dodds",
+      "given": "Zac"
+    },
+    {
+      "family": "Kaplan",
+      "given": "Jared"
+    },
+    {
+      "family": "Brauner",
+      "given": "Jan"
+    },
+    {
+      "family": "Bowman",
+      "given": "Samuel R."
+    },
+    {
+      "family": "Perez",
+      "given": "Ethan"
+    }
+  ],
+  "year": 2023,
+  "container": "arXiv",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "arXiv",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2307.13702",
+  "arxiv": "2307.13702",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-28",
+  "how_obtained": "arxiv-api; oa-pdf https://arxiv.org/pdf/2307.13702 (arXiv, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "98bd5d514a25af073c382e87e9b230d81c74f024db5c8b5388769dc8e4dcca2c",
+      "size": 1091161
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:13+00:00",
+    "source": "arxiv",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "xai-core",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): Only matching claim (faithfulness depends on model and task, rows 3–5) is s1-3:49, attributed by name «За даними A. Madsen та ін.» — adding lanham would misattribute. s2-4:79 / intro:19 already fully covered by turpin2023; adding would be padding.; restore the cluster if a sentence that the notes support cites it"
+  }
+}

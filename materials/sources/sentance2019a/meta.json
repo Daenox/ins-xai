@@ -1,0 +1,61 @@
+{
+  "key": "sentance2019a",
+  "type": "article",
+  "title": "Teaching computer programming with PRIMM: a sociocultural perspective",
+  "authors": [
+    {
+      "family": "Sentance",
+      "given": "Sue"
+    },
+    {
+      "family": "Waite",
+      "given": "Jane"
+    },
+    {
+      "family": "Kallia",
+      "given": "Maria"
+    }
+  ],
+  "year": 2019,
+  "container": "Computer Science Education",
+  "volume": "29",
+  "issue": "2-3",
+  "pages": "136-176",
+  "publisher": "Informa UK Limited",
+  "doi": "10.1080/08993408.2019.1608781",
+  "url": "https://doi.org/10.1080/08993408.2019.1608781",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; PDF (AAM author pre-print) from suesentance.net; title confirmed on first page",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "27125b47845555060dc3e844cc140f04f81aec91469233ef838368c2347821b2",
+      "size": 657133
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:38+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "pedagogy",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): No sentence on PRIMM's sociocultural basis, the quasi-experiment, or writing being harder than reading; the one predict–run sentence goes to sentance2019.; restore the cluster if a sentence that the notes support cites it"
+  }
+}

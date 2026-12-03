@@ -1,0 +1,63 @@
+{
+  "key": "swamy2022",
+  "type": "online",
+  "title": "Trusting the Explainers: Teacher Validation of Explainable Artificial Intelligence for Course Design",
+  "authors": [
+    {
+      "family": "Swamy",
+      "given": "Vinitra"
+    },
+    {
+      "family": "Du",
+      "given": "Sijia"
+    },
+    {
+      "family": "Marras",
+      "given": "Mirko"
+    },
+    {
+      "family": "Käser",
+      "given": "Tanja"
+    }
+  ],
+  "year": 2022,
+  "container": "arXiv",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "arXiv",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2212.08955",
+  "arxiv": "2212.08955",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-27",
+  "how_obtained": "arxiv-api; title confirmed on first pages); oa-pdf https://arxiv.org/pdf/2212.08955 (arXiv, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "12d4b75d2f271c14622e9c71451dea4240d04671163f22cbcb2a5c194ee31fc7",
+      "size": 3325680
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:42+00:00",
+    "source": "arxiv",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year"
+    ],
+    "mismatches": [],
+    "flags": [
+      "arXiv comment: Accepted as a full paper (Best Paper nominee) at LAK 2023: The 13th International Learning Analytics and Knowledge Conference, March 13-17, 2023, Arlington, Texas, USA"
+    ]
+  },
+  "arxiv_comment": "Accepted as a full paper (Best Paper nominee) at LAK 2023: The 13th International Learning Analytics and Knowledge Conference, March 13-17, 2023, Arlington, Texas, USA",
+  "retired": {
+    "date": "2026-11-28",
+    "by": "lit-xaied",
+    "reason": "superseded by swamy2023 (LAK 2023 VoR record; arXiv 2212.08955v4 is the accepted version); literature-plan § 7.3"
+  }
+}

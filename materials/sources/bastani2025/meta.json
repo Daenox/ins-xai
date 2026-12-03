@@ -1,0 +1,78 @@
+{
+  "key": "bastani2025",
+  "type": "article",
+  "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+  "authors": [
+    {
+      "family": "Bastani",
+      "given": "Hamsa"
+    },
+    {
+      "family": "Bastani",
+      "given": "Osbert"
+    },
+    {
+      "family": "Sungu",
+      "given": "Alp"
+    },
+    {
+      "family": "Ge",
+      "given": "Haosen"
+    },
+    {
+      "family": "Kabakcı",
+      "given": "Özge"
+    },
+    {
+      "family": "Mariman",
+      "given": "Rei"
+    }
+  ],
+  "year": 2025,
+  "container": "Proceedings of the National Academy of Sciences",
+  "volume": "122",
+  "issue": "26",
+  "pages": "",
+  "publisher": "National Academy of Sciences",
+  "doi": "10.1073/pnas.2422633122",
+  "url": "https://doi.org/10.1073/pnas.2422633122",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "llm-cs",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1073/pnas.2422633122 (playwright-headless); snapshot/text.txt is the full-text HTML of the version of record on pnas.org (not an abstract-only landing page): Significance, Abstract, Experimental Design, Main Results, Potential Mechanism, Discussion; SI Appendix not obtained",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "b640c0703494e869b7bd47974927718b9dec71153c4d19eded2d91b7a6f216df",
+      "size": 489848
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "af7727c291b10e45d733542a16a59e999f13895452a3830a5c1c7f35d6e872e1",
+      "size": 2849223
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "f976187dd53b679ce2bb6f9e8eaf747211af712fa6d322d08a585d7530b3f0d7",
+      "size": 54533
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:35+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "article_number": "e2422633122"
+}

@@ -1,0 +1,14 @@
+{
+  "url": "https://osvita.ua/doc/files/news/901/90149/Informatyka_7-9_kl_Bondarenko_ta_in_25_0.pdf",
+  "final_url": "https://osvita.ua/doc/files/news/901/90149/Informatyka_7-9_kl_Bondarenko_ta_in_25_0.pdf",
+  "title": "",
+  "accessed": "2026-11-26",
+  "how_obtained": "playwright-headless:pdf",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "file.pdf": {
+      "sha256": "2c1ea6299226128be03cae6ce33c27efcfb8e06b3f0889bf64118b8dc3b6907f",
+      "bytes": 249300
+    }
+  }
+}

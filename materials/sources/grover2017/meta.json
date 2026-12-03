@@ -1,0 +1,51 @@
+{
+  "key": "grover2017",
+  "type": "inproceedings",
+  "title": "Measuring Student Learning in Introductory Block-Based Programming: Examining Misconceptions of Loops, Variables, and Boolean Logic",
+  "authors": [
+    {
+      "family": "Grover",
+      "given": "Shuchi"
+    },
+    {
+      "family": "Basu",
+      "given": "Satabdi"
+    }
+  ],
+  "year": 2017,
+  "container": "Proceedings of the 2017 ACM SIGCSE Technical Symposium on Computer Science Education",
+  "volume": "",
+  "issue": "",
+  "pages": "267-272",
+  "publisher": "ACM",
+  "doi": "10.1145/3017680.3017723",
+  "url": "https://doi.org/10.1145/3017680.3017723",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "age-novice",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; local file grover2017.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "db5f6006cb9de04b3012143382c64e31c922f98acc997053bb8ca0114c8a95ea",
+      "size": 1065186
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:54+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'ACM Technical Symposium on Computer Science Education (SIGCSE)' (venue/series name, not checked)"
+    ]
+  }
+}

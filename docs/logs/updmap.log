@@ -1,0 +1,49 @@
+updmap will read the following updmap.cfg files (in precedence order):
+  d:/texlive/2026/texmf-dist/web2c/updmap.cfg
+updmap may write changes to the following updmap.cfg file:
+  d:/texlive/2026/texmf-config/web2c/updmap.cfg
+dvips output dir: "d:/texlive/2026/texmf-var/fonts/map/dvips/updmap"
+pdftex output dir: "d:/texlive/2026/texmf-var/fonts/map/pdftex/updmap"
+dvipdfmx output dir: "d:/texlive/2026/texmf-var/fonts/map/dvipdfmx/updmap"
+
+updmap is creating new map files
+using the following configuration:
+  LW35 font names                  : URWkb (d:/texlive/2026/texmf-dist/web2c/updmap.cfg)
+  prefer outlines                  : true (d:/texlive/2026/texmf-dist/web2c/updmap.cfg)
+  texhash enabled                  : true
+  download standard fonts (dvips)  : true (d:/texlive/2026/texmf-dist/web2c/updmap.cfg)
+  download standard fonts (pdftex) : true (d:/texlive/2026/texmf-dist/web2c/updmap.cfg)
+  jaEmbed replacement string       : haranoaji (d:/texlive/2026/texmf-dist/web2c/updmap.cfg)
+  jaVariant replacement string     : -04 (d:/texlive/2026/texmf-dist/web2c/updmap.cfg)
+  scEmbed replacement string       : arphic (d:/texlive/2026/texmf-dist/web2c/updmap.cfg)
+  tcEmbed replacement string       : arphic (d:/texlive/2026/texmf-dist/web2c/updmap.cfg)
+  koEmbed replacement string       : baekmuk (d:/texlive/2026/texmf-dist/web2c/updmap.cfg)
+  create a mapfile for pxdvi       : false (default)
+
+Scanning for LW35 support files  [  3 files]
+Scanning for MixedMap entries    [ 46 files]
+Scanning for KanjiMap entries    [ 11 files]
+Scanning for Map entries         [345 files]
+
+Generating output for dvipdfmx...
+Generating output for ps2pk...
+Generating output for dvips...
+Generating output for pdftex...
+
+Files generated:
+  d:/texlive/2026/texmf-var/fonts/map/dvips/updmap:
+       16037 2026-11-26 21:54:39 builtin35.map
+       21511 2026-11-26 21:54:39 download35.map
+     5437184 2026-11-26 21:54:40 psfonts_pk.map
+     5703438 2026-11-26 21:54:40 psfonts_t1.map
+     5693903 2026-11-26 21:54:39 ps2pk.map
+     5703438 2026-11-26 21:54:40 psfonts.map = psfonts_t1.map
+  d:/texlive/2026/texmf-var/fonts/map/pdftex/updmap:
+     5693910 2026-11-26 21:54:42 pdftex_dl14.map
+     5692245 2026-11-26 21:54:41 pdftex_ndl14.map
+     5693910 2026-11-26 21:54:42 pdftex.map = pdftex_dl14.map
+  d:/texlive/2026/texmf-var/fonts/map/dvipdfmx/updmap:
+       12143 2026-11-26 21:54:39 kanjix.map
+
+Transcript written on: d:/texlive/2026/texmf-var/web2c/updmap.log
+updmap: updating ls-R files.

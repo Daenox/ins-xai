@@ -1,0 +1,57 @@
+{
+  "key": "cohen1968",
+  "type": "article",
+  "title": "Weighted kappa: Nominal scale agreement provision for scaled disagreement or partial credit.",
+  "authors": [
+    {
+      "family": "Cohen",
+      "given": "Jacob"
+    }
+  ],
+  "year": 1968,
+  "container": "Psychological Bulletin",
+  "volume": "70",
+  "issue": "4",
+  "pages": "213-220",
+  "publisher": "American Psychological Association (APA)",
+  "doi": "10.1037/h0026256",
+  "url": "https://doi.org/10.1037/h0026256",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1037/h0026256 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "caa8155d21f63fbe199e7de4eab7b47bd7bdbfc30799e05250f83b702e397d79",
+      "size": 415093
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "84e8fe5e2f592d3c76c72a7f9d74f0f5a226a5a1571fbdbf668bfc472c428996",
+      "size": 126377
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "64a19692d4f198d4d0755831a85795019b8f684147caf53194852a1fcbd45ad9",
+      "size": 2004
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:42+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

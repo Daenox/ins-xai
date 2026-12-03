@@ -1,0 +1,54 @@
+{
+  "key": "unesco2023",
+  "type": "book",
+  "title": "Guidance for generative AI in education and research",
+  "authors": [],
+  "year": 2023,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "UNESCO",
+  "doi": "10.54675/ewzm9535",
+  "url": "https://doi.org/10.54675/ewzm9535",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "reg-intl",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api (DOI 10.54675/ewzm9535: publisher UNESCO, no author/editor); full text = UNESCO file 386693eng.pdf from the Cedefop mirror https://www.cedefop.europa.eu/files/386693eng.pdf (unesdoc.unesco.org is behind a Cloudflare challenge; the PDF prints the DOI and ISBN on p. 2; title confirmed on first pages); accessed 2026-11-28",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "75ed12d4c0a67f4398ec20cfe92755180c14f12360a13c93d7f2809b000dfa71",
+      "size": 1932745
+    },
+    {
+      "name": "text.md",
+      "sha256": "7720888ac89b85d44e7c836d13adc4520ebadbafc20a754eadf74889c8ee7956",
+      "size": 174964
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:46+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year"
+    ],
+    "mismatches": [],
+    "flags": [
+      "override: first_author (openalex) found 'miao'; The title page (file.pdf p. 1, 4) names no personal author; OpenAlex takes Miao F. and Holmes W. from the acknowledgements («the drafting of the publication was led by Fengchun Miao … Wayne Holmes … who co-drafted»); Crossref lists no authors. Corporate author UNESCO. Checked by the main session on 2026-11-29."
+    ]
+  },
+  "isbn": "978-92-3-100612-8",
+  "place": "Paris",
+  "verification_override": [
+    {
+      "field": "first_author",
+      "source": "openalex",
+      "reason": "The title page (file.pdf p. 1, 4) names no personal author; OpenAlex takes Miao F. and Holmes W. from the acknowledgements («the drafting of the publication was led by Fengchun Miao … Wayne Holmes … who co-drafted»); Crossref lists no authors. Corporate author UNESCO. Checked by the main session on 2026-11-29."
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "key": "flask2026",
+  "type": "online",
+  "title": "Flask documentation",
+  "authors": [
+    {
+      "family": "Pallets",
+      "given": ""
+    }
+  ],
+  "year": 2026,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://flask.palletsprojects.com/en/stable/",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "software",
+  "accessed": "2026-11-28",
+  "how_obtained": "manual; no OA PDF found, landing-page snapshot of https://flask.palletsprojects.com/en/stable/ (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "a650ddb0cbb626776b9031a3c86d633b0afec759a23f80912f10e0d7fc94c92f",
+      "size": 91159
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "d4646de24a50d76368e05fe46e336755772b25fd2912fed22c3556812ef26524",
+      "size": 893767
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "5212921592095aab5995cce546bbc04538ef988f90d594b96a923fa4ccbe21cf",
+      "size": 7295
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:53+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

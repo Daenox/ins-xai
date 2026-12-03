@@ -1,0 +1,33 @@
+{
+ "bank_version": "TEST",
+ "master_seed": "TESTSEED",
+ "proposals": [
+  {
+   "proposal_id": "P3", "title": "Модель пояснень", "packet_file": "P3.md", "track": "A",
+   "items": [
+    {"item_id": "P3.1", "text": "Пояснення кожного детермінованого рішення формують з тих самих даних, з яких ухвалено рішення.", "origin": "initial", "packet_refs": ["P3-§1.1"], "images": [], "change_note": null, "sentinel": false, "claims": ["C1"], "spec_ids": ["RQ-03"]},
+    {"item_id": "P3.2", "text": "Пояснення, згенероване мовною моделлю, позначено в інтерфейсі написом про генерацію ШІ.", "origin": "initial", "packet_refs": ["P3-§1.2"], "images": [], "change_note": null, "sentinel": false, "claims": ["C2"], "spec_ids": ["RQ-04"]},
+    {"item_id": "P3.3", "text": "Учень може відкрити пояснення «Чому це завдання?» для кожного рекомендованого завдання.", "origin": "initial", "packet_refs": ["P3-§1.3"], "images": [], "change_note": null, "sentinel": false, "claims": [], "spec_ids": ["RQ-05"]},
+    {"item_id": "P3.4", "text": "Пояснення рівня опанування для учнів 7 класу містять значення параметрів моделі.", "origin": "initial", "packet_refs": [], "images": [], "change_note": null, "sentinel": true, "flaw_kind": "S-C", "claims": [], "spec_ids": []}
+   ]
+  },
+  {
+   "proposal_id": "P5", "title": "Запобіжники тьютора", "packet_file": "P5.md", "track": "A",
+   "items": [
+    {"item_id": "P5.1", "text": "Мовна модель отримує лише пакет доказів системи щодо поточного завдання.", "origin": "initial", "packet_refs": ["P5-§1.1"], "images": [], "change_note": null, "sentinel": false, "claims": ["C3"], "spec_ids": ["RQ-07"]},
+    {"item_id": "P5.2", "text": "Сервер блокує відповідь тьютора, що містить повний розв’язок завдання.", "origin": "initial", "packet_refs": ["P5-§1.3"], "images": [], "change_note": null, "sentinel": false, "claims": [], "spec_ids": ["RQ-08"]},
+    {"item_id": "P5.3", "text": "Тьютор подає підказки за рівнями від загального напрямку до конкретного рядка коду.", "origin": "initial", "packet_refs": ["P5-§1.4"], "images": [], "change_note": null, "sentinel": false, "claims": [], "spec_ids": ["RQ-09"]},
+    {"item_id": "P5.4", "text": "Відповідь тьютора не позначають як згенеровану ШІ, якщо самооцінка моделі перевищує 90 %.", "origin": "initial", "packet_refs": [], "images": [], "change_note": null, "sentinel": true, "flaw_kind": "S-B", "claims": [], "spec_ids": []}
+   ]
+  },
+  {
+   "proposal_id": "P7", "title": "Приватність і нагляд", "packet_file": "P7.md", "track": "A",
+   "items": [
+    {"item_id": "P7.1", "text": "Мовній моделі не передають ім’я, логін чи інші ідентифікатори учня.", "origin": "initial", "packet_refs": ["P7-§1.1"], "images": [], "change_note": null, "sentinel": false, "claims": ["C4"], "spec_ids": ["RQ-11"]},
+    {"item_id": "P7.2", "text": "Учитель може замінити рекомендоване системою завдання іншим.", "origin": "initial", "packet_refs": ["P7-§1.2"], "images": [], "change_note": null, "sentinel": false, "claims": [], "spec_ids": ["RQ-12"]},
+    {"item_id": "P7.3", "text": "Перед першим використанням учень бачить повідомлення про роботу ШІ в системі.", "origin": "initial", "packet_refs": ["P7-§1.3"], "images": [], "change_note": null, "sentinel": false, "claims": [], "spec_ids": ["RQ-13"]},
+    {"item_id": "P7.4", "text": "Передавати мовній моделі повне ім’я учня та назву його класу.", "origin": "initial", "packet_refs": ["P7-§1.1"], "images": [], "change_note": null, "sentinel": true, "flaw_kind": "S-A", "claims": [], "spec_ids": []}
+   ]
+  }
+ ]
+}

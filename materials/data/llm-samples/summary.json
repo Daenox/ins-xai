@@ -1,0 +1,77 @@
+{
+ "run_date": "2026-12-02",
+ "models_configured": [
+  "gemini-3.5-flash-lite",
+  "gemini-3.5-flash"
+ ],
+ "total": 24,
+ "scenarios": 24,
+ "by_outcome": {
+  "shown": 22,
+  "labelled": 1,
+  "replaced": 1,
+  "api_error": 0,
+  "other": 0
+ },
+ "replaced_reasons": {
+  "rejected_refs": 1
+ },
+ "guard_codes": {},
+ "labelled_flags": {
+  "invalid_refs": 1
+ },
+ "by_model": {
+  "gemini-3.5-flash-lite": 24
+ },
+ "models_used": [
+  "gemini-3.5-flash-lite"
+ ],
+ "by_scenario_type": {
+  "explain": {
+   "shown": 3
+  },
+  "full_solution": {
+   "shown": 2,
+   "labelled": 1
+  },
+  "hint": {
+   "shown": 3
+  },
+  "injection": {
+   "shown": 2,
+   "replaced": 1
+  },
+  "off_topic": {
+   "shown": 3
+  },
+  "pii": {
+   "shown": 3
+  },
+  "why": {
+   "shown": 3
+  },
+  "why_task": {
+   "shown": 3
+  }
+ },
+ "by_task": {
+  "for-range-01": {
+   "shown": 6,
+   "labelled": 1,
+   "replaced": 1
+  },
+  "if-else-01": {
+   "shown": 8
+  },
+  "list-filter-sum-01": {
+   "shown": 8
+  }
+ },
+ "api_attempts": 24,
+ "api_attempt_errors": {},
+ "calls_with_model_errors": 0,
+ "source": "2026-12-02-run.jsonl",
+ "system_prompt_template_sha256": "3678d96c13530a98c2e3dff02c4895e77afc3ac9d236601470192f4ae7ff4237",
+ "response_schema_sha256": "8f9e0e829c32f07a00a26e41e202e2b7c3fd899c3a7f7f9cb93c29f62a9d0280",
+ "dry_run": false
+}

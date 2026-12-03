@@ -1,0 +1,22 @@
+{
+  "url": "https://www.scimagojr.com/journalsearch.php?q=2731-5525&tip=iss",
+  "final_url": "https://www.scimagojr.com/journalsearch.php?q=2731-5525&tip=iss",
+  "title": "Трохи зачекайте…",
+  "accessed": "2026-11-28",
+  "how_obtained": "playwright-headless",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "page.html": {
+      "sha256": "caaee20b0b466ceff425ea40d6902442f2bfea8ad4c9d51c979e4177dcaddb7a",
+      "bytes": 46475
+    },
+    "screenshot.png": {
+      "sha256": "87d07e931eabdc194adc48798080c4dcdb7141d0f743e04acea1d79c8a0ceb2d",
+      "bytes": 27481
+    },
+    "text.txt": {
+      "sha256": "caefae3ef527431c72b48abe9a28a713b751290b18cc8d6f804f1730a8843f44",
+      "bytes": 471
+    }
+  }
+}

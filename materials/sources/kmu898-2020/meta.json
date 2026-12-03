@@ -1,0 +1,89 @@
+{
+  "key": "kmu898-2020",
+  "type": "legal",
+  "title": "Про деякі питання державних стандартів повної загальної середньої освіти",
+  "authors": [],
+  "year": 2020,
+  "container": "",
+  "volume": "",
+  "issue": "898",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://zakon.rada.gov.ua/laws/show/898-2020-%D0%BF",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "norm-ua",
+  "accessed": "2026-11-29",
+  "how_obtained": "zakon.rada.gov.ua: card /laws/card/898-2020-п (card/, pw_fetch 2026-11-29); print text /laws/show/898-2020-п/print (snapshot/, fetched 2026-11-26, copied from materials/curriculum/ds898); appendices = «Сигнальний документ» f498849n222.doc from the card (appendices/, downloaded 2026-11-26; converted to appendices.md; informatics_app13-14.md = extract of Додатки 13–14)",
+  "files": [
+    {
+      "name": "appendices/appendices.md",
+      "sha256": "f4047f1ad07baa89b0607a07cff2d02c0ac3ca30c01b61cc8635ea3000de5ff8",
+      "size": 959008
+    },
+    {
+      "name": "appendices/f498849n222.doc",
+      "sha256": "4fdf74cc894614c6299a01824bdb40d5f072a7bc7efdd3f2d28e3769a0a18da4",
+      "size": 2210304
+    },
+    {
+      "name": "appendices/informatics_app13-14.md",
+      "sha256": "dccfd373f41086441e200ad4821a016065100dfd6ea7f284295b032796bc044f",
+      "size": 92213
+    },
+    {
+      "name": "appendices/meta.json",
+      "sha256": "eedfa72c374859004fefa720babb9accf8f83993b716adf228bbf1f90d0aee05",
+      "size": 1109
+    },
+    {
+      "name": "card/meta.json",
+      "sha256": "8c06adc807f560088672aa9e68888d9b0e98d5ae4c161c53e4e91481effa0e13",
+      "size": 888
+    },
+    {
+      "name": "card/page.html",
+      "sha256": "2fe6338314528311d69fb40292ee631ad001b53ef7717becfd3a749c0e1e4fb4",
+      "size": 60848
+    },
+    {
+      "name": "card/text.txt",
+      "sha256": "2962eddda83bf04b24ef7b0d1e02858eafc631ccea03577c757c3e270dec4c5a",
+      "size": 5397
+    },
+    {
+      "name": "snapshot/meta.json",
+      "sha256": "e29b287b827be1ac528641794f0291bc9ec98a99727e483140b563323bb8a20e",
+      "size": 918
+    },
+    {
+      "name": "snapshot/page.html",
+      "sha256": "880ac8039703e836067052943580468ab76ca9bdffaad0d975d65b8a1e650011",
+      "size": 95035
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "f22ff437edccecccfe52ce49b0ec75cb520d0d807af414b0069067dfed87c8d8",
+      "size": 68274
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:10+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "legal_type": "Постанова Кабінету Міністрів України",
+  "date": "2020-09-30",
+  "number": "898",
+  "redaction_date": "2026-08-12",
+  "redaction_basis": "1000-2026-п",
+  "future_redaction": "01.09.2031, підстава 1810-2025-п (картка: «остання редакція»; ще не чинна)",
+  "status_ua": "Чинний (обов’язковий нормативно-правовий акт КМУ)"
+}

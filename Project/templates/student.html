@@ -1,0 +1,84 @@
+{% extends "base.html" %}
+{% block title %}Мої курси{% endblock %}
+
+{# Відкрита модель учня (xai-design §10.1): рівні тем без чисел; тексти — з explain.py (E1, E2, E3) #}
+{% macro level_bar(label) -%}
+    {%- set colors = {"not_started": "bg-slate-300", "learning": "bg-amber-400",
+                      "almost": "bg-sky-500", "mastered": "bg-emerald-500"} -%}
+    <div class="relative h-2 bg-slate-200 rounded" aria-hidden="true">
+        <div class="h-2 rounded {{ colors[label.data.level] }}" style="width: {{ label.data.width }}%"></div>
+        <div class="absolute top-[-3px] h-[14px] w-[2px] bg-slate-700" style="left: {{ label.data.tick }}%"></div>
+    </div>
+{%- endmacro %}
+
+{% macro explanation_lines(e, kinds) -%}
+    {%- for c in e.components if c.kind in kinds %}
+        <p class="{% if c.kind == 'why_not' %}text-slate-600{% elif c.kind == 'teacher_note' %}italic{% endif %}">{{ c.text }}</p>
+    {%- endfor %}
+{%- endmacro %}
+
+{% block content %}
+<div class="space-y-6">
+
+    <!-- Рекомендація системи (E2) -->
+    <section class="bg-white rounded-lg shadow p-5 border-l-4 border-indigo-500">
+        <h2 class="text-lg font-semibold">Рекомендоване завдання</h2>
+        <div class="mt-2 space-y-1 text-sm">
+            {% set what = recommended.get('what') %}
+            {% if what and next_task %}
+                <a href="{{ url_for('course', topic_id=next_task.topic_id, task=next_task.id) }}"
+                   class="inline-block font-medium text-indigo-700 hover:underline">{{ what.text }} →</a>
+            {% endif %}
+            {{ explanation_lines(recommended, ("why", "teacher_note", "next")) }}
+            {% if recommended.of('why_not') %}
+            <details class="mt-1">
+                <summary class="cursor-pointer text-indigo-700">А чому не інше завдання?</summary>
+                <div class="mt-1 space-y-1">{{ explanation_lines(recommended, ("why_not",)) }}</div>
+            </details>
+            {% endif %}
+            <p class="text-xs text-slate-500">Це порада, а не вимога: ти можеш відкрити будь-яке завдання сам.</p>
+        </div>
+    </section>
+
+    <section class="space-y-4">
+        <h1 class="text-2xl font-bold">Мої курси</h1>
+        <div class="grid md:grid-cols-2 gap-4">
+            {% for c in progress %}
+            <div class="bg-white rounded-lg shadow p-5 flex flex-col gap-3">
+                <a href="{{ url_for('course', topic_id=c.id) }}" class="group">
+                    <div class="flex justify-between items-start gap-2">
+                        <h2 class="font-semibold text-lg group-hover:text-indigo-700">{{ c.title }}</h2>
+                        {% if c.total and c.done == c.total %}<span title="Курс завершено">🏆</span>{% endif %}
+                    </div>
+                    <p class="text-sm text-slate-500 mt-1">{{ c.description }}</p>
+                    <p class="text-xs text-slate-500 mt-1">Виконано завдань: {{ c.done }} з {{ c.total }}</p>
+                </a>
+
+                {% for item in concepts_by_topic.get(c.id, []) %}
+                {% set label = item.e1.get('label') %}
+                <div class="border-t pt-3">
+                    <div class="flex justify-between items-baseline gap-2 text-sm">
+                        <span class="font-medium">{{ item.title }}</span>
+                        <span class="font-semibold">{{ label.text }}</span>
+                    </div>
+                    {{ level_bar(label) }}
+                    <details class="mt-2 text-sm">
+                        <summary class="cursor-pointer text-indigo-700">Чому?</summary>
+                        <div class="mt-1 space-y-1">{{ explanation_lines(item.e1, ("why", "why_not", "next")) }}</div>
+                    </details>
+                    <details class="text-sm">
+                        <summary class="cursor-pointer text-indigo-700">Що далі?</summary>
+                        <div class="mt-1 space-y-1">{{ explanation_lines(item.e3, ("next",)) }}</div>
+                    </details>
+                </div>
+                {% endfor %}
+            </div>
+            {% endfor %}
+        </div>
+        <p class="text-xs text-slate-500">
+            Смужка показує, наскільки система вважає тему засвоєною; риска — позначка «Опановано».
+            Це припущення системи за твоїми розв’язками, а не оцінка вчителя.
+        </p>
+    </section>
+</div>
+{% endblock %}

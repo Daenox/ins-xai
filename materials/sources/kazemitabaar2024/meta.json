@@ -1,0 +1,71 @@
+{
+  "key": "kazemitabaar2024",
+  "type": "inproceedings",
+  "title": "CodeAid: Evaluating a Classroom Deployment of an LLM-based Programming Assistant that Balances Student and Educator Needs",
+  "authors": [
+    {
+      "family": "Kazemitabaar",
+      "given": "Majeed"
+    },
+    {
+      "family": "Ye",
+      "given": "Runlong"
+    },
+    {
+      "family": "Wang",
+      "given": "Xiaoning"
+    },
+    {
+      "family": "Henley",
+      "given": "Austin Zachary"
+    },
+    {
+      "family": "Denny",
+      "given": "Paul"
+    },
+    {
+      "family": "Craig",
+      "given": "Michelle"
+    },
+    {
+      "family": "Grossman",
+      "given": "Tovi"
+    }
+  ],
+  "year": 2024,
+  "container": "Proceedings of the CHI Conference on Human Factors in Computing Systems",
+  "volume": "",
+  "issue": "",
+  "pages": "1-20",
+  "publisher": "ACM",
+  "doi": "10.1145/3613904.3642773",
+  "url": "https://doi.org/10.1145/3613904.3642773",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "llm-cs",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; oa-pdf https://arxiv.org/pdf/2401.11314 (submittedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "23259ff11db2e8d6ae834ce5a3450856568233a8b2fecfc08fa129411586582b",
+      "size": 3413572
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:05+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'CHI Conference on Human Factors in Computing Systems' (venue/series name, not checked)"
+    ]
+  }
+}

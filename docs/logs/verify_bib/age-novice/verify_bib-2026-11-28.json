@@ -1,0 +1,254 @@
+{
+  "date": "2026-11-28",
+  "verified": [
+    "altadmri2015",
+    "becker2019",
+    "denny2012",
+    "duboulay1986",
+    "ettles2018",
+    "grover2017",
+    "keuning2018",
+    "kohn2019",
+    "qian2017",
+    "radakovic2024",
+    "sorva2013",
+    "steinberg2005",
+    "swidan2018",
+    "tervo-clemmens2023",
+    "xu2013"
+  ],
+  "failed": [],
+  "results": {
+    "altadmri2015": {
+      "checked_at": "2026-11-28T20:13:03+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Technical Symposium on Computer Science Education (SIGCSE)' (venue/series name, not checked)"
+      ]
+    },
+    "becker2019": {
+      "checked_at": "2026-11-28T20:13:04+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE)' (venue/series name, not checked)"
+      ]
+    },
+    "denny2012": {
+      "checked_at": "2026-11-28T20:13:05+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE)' (venue/series name, not checked)"
+      ]
+    },
+    "duboulay1986": {
+      "checked_at": "2026-11-28T20:13:06+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "first_author: compound family name 'du boulay' vs openalex 'boulay' (name split)"
+      ]
+    },
+    "ettles2018": {
+      "checked_at": "2026-11-28T20:13:07+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'Australasian Computing Education Conference' (venue/series name, not checked)"
+      ]
+    },
+    "grover2017": {
+      "checked_at": "2026-11-28T20:13:08+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Technical Symposium on Computer Science Education (SIGCSE)' (venue/series name, not checked)"
+      ]
+    },
+    "keuning2018": {
+      "checked_at": "2026-11-28T20:13:08+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "kohn2019": {
+      "checked_at": "2026-11-28T20:13:09+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Technical Symposium on Computer Science Education (SIGCSE)' (venue/series name, not checked)"
+      ]
+    },
+    "qian2017": {
+      "checked_at": "2026-11-28T20:13:10+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "radakovic2024": {
+      "checked_at": "2026-11-28T20:13:11+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages",
+        "first_author"
+      ],
+      "mismatches": [],
+      "flags": [
+        "override: first_author (crossref) found 'university of novi sad serbia faculty of sciences'; Crossref registers the affiliation «University of Novi Sad (Serbia), Faculty of Sciences» as a name-only author with sequence 'first'; the paper (file.pdf p. 1 = printed p. 47) lists «Radaković, Davorka; and Steingartner, William», and OpenAlex agrees. Checked by the main session on 2026-11-28."
+      ]
+    },
+    "sorva2013": {
+      "checked_at": "2026-11-28T20:13:12+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "steinberg2005": {
+      "checked_at": "2026-11-28T20:13:13+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "year differs by 1 (openalex: 2004, meta: 2005); online vs print?"
+      ]
+    },
+    "swidan2018": {
+      "checked_at": "2026-11-28T20:13:14+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Conference on International Computing Education Research (ICER)' (venue/series name, not checked)"
+      ]
+    },
+    "tervo-clemmens2023": {
+      "checked_at": "2026-11-28T20:13:15+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "xu2013": {
+      "checked_at": "2026-11-28T20:13:16+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    }
+  }
+}

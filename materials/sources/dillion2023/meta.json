@@ -1,0 +1,74 @@
+{
+  "key": "dillion2023",
+  "type": "article",
+  "title": "Can AI language models replace human participants?",
+  "authors": [
+    {
+      "family": "Dillion",
+      "given": "Danica"
+    },
+    {
+      "family": "Tandon",
+      "given": "Niket"
+    },
+    {
+      "family": "Gu",
+      "given": "Yuling"
+    },
+    {
+      "family": "Gray",
+      "given": "Kurt"
+    }
+  ],
+  "year": 2023,
+  "container": "Trends in Cognitive Sciences",
+  "volume": "27",
+  "issue": "7",
+  "pages": "597-600",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.tics.2023.04.008",
+  "url": "https://doi.org/10.1016/j.tics.2023.04.008",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1016/j.tics.2023.04.008 (playwright-headless); VoR PDF (typeset, TiCS 27(7):597-600, © Elsevier) hosted on the authors' lab site https://kurtgray-lab.squarespace.com/s/can-AI-language-models-replace-human-participants.pdf (curl, 2026-11-29)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "619758ad7a359fe4573c9a271ae1945581a28db474a5a1a8dda36f3efcd48eb5",
+      "size": 428644
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "b31ced002d196600e2d262fc33a56743610069c2da7b01a6ae1ba0e516bf4dbc",
+      "size": 403017
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "36d7396ed8eff1078c3ca925b0921d9216889ab601130d8a38d1dfcf81745a10",
+      "size": 6938
+    },
+    {
+      "name": "file.pdf",
+      "sha256": "4d73fcab9aa4fedcb7f282f285f15541515679ebd093f661fd16cccc8aa625ab",
+      "size": 529531
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:49+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

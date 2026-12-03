@@ -1,0 +1,105 @@
+{
+  "key": "piech2015",
+  "type": "inproceedings",
+  "title": "Deep Knowledge Tracing",
+  "authors": [
+    {
+      "family": "Piech",
+      "given": "Chris"
+    },
+    {
+      "family": "Bassen",
+      "given": "Jonathan"
+    },
+    {
+      "family": "Huang",
+      "given": "Jonathan"
+    },
+    {
+      "family": "Ganguli",
+      "given": "Surya"
+    },
+    {
+      "family": "Sahami",
+      "given": "Mehran"
+    },
+    {
+      "family": "Guibas",
+      "given": "Leonidas"
+    },
+    {
+      "family": "Sohl-Dickstein",
+      "given": "Jascha"
+    }
+  ],
+  "year": 2015,
+  "container": "Advances in Neural Information Processing Systems",
+  "volume": "28",
+  "issue": "",
+  "pages": "505-513",
+  "publisher": "Curran Associates, Inc.",
+  "doi": "",
+  "url": "https://proceedings.neurips.cc/paper_files/paper/2015/hash/bac9162b47c56fc8a4d2a519803d51b3-Abstract.html",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "its-sm",
+  "accessed": "2026-12-02",
+  "how_obtained": "2026-12-02 (bib-r1, R1-037): switched from the arXiv preprint to the published NeurIPS version. Official proceedings page https://proceedings.neurips.cc/paper_files/paper/2015/hash/bac9162b47c56fc8a4d2a519803d51b3-Abstract.html (neurips/landing.html: «Advances in Neural Information Processing Systems 28 (NIPS 2015)», authors incl. Jonathan Bassen) and its BibTeX (neurips/bibtex.bib: booktitle «Advances in Neural Information Processing Systems», editors C. Cortes, N. Lawrence, D. Lee, M. Sugiyama, R. Garnett, publisher «Curran Associates, Inc.», volume 28, year 2015, pages empty); paper PDF https://proceedings.neurips.cc/paper_files/paper/2015/file/bac9162b47c56fc8a4d2a519803d51b3-Paper.pdf (curl, generic User-Agent) = file.pdf (9 pp., numbered 1-9). Pages 505-513: not on the official page; taken from OpenAlex W650350307 (biblio volume 28, first_page 505, last_page 513, location publishedVersion = the NeurIPS page) and Semantic Scholar (journal.pages «505-513»), consistent with the 9-page PDF. No DOI: Crossref/OpenAlex title search finds only the arXiv DataCite DOI 10.48550/arxiv.1506.05908 (preprint, not used). Earlier record: arXiv API, oa-pdf https://arxiv.org/pdf/1506.05908 (now preprint-arxiv.pdf).",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "49b12f51d915943a4ae40c24fc0a0b30eeb03aaf2b59b73dbb90759441e62cf5",
+      "size": 630549
+    },
+    {
+      "name": "preprint-arxiv.pdf",
+      "sha256": "b173d4ebced1467df805544a4603d1a4f19c9f6cebce35abf370dd4a605dfdb4",
+      "size": 1114355
+    },
+    {
+      "name": "neurips/landing.html",
+      "sha256": "47d20612b5f4e6ead20c3196dc037f1732965a7d07b17213d644d5589ac1349c",
+      "size": 9359
+    },
+    {
+      "name": "neurips/bibtex.bib",
+      "sha256": "363c14747b12df6eb00badd067c57718d5984b60309d1101c625b1844b46a25a",
+      "size": 567
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:32+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "editors": [
+    {
+      "family": "Cortes",
+      "given": "C."
+    },
+    {
+      "family": "Lawrence",
+      "given": "N."
+    },
+    {
+      "family": "Lee",
+      "given": "D."
+    },
+    {
+      "family": "Sugiyama",
+      "given": "M."
+    },
+    {
+      "family": "Garnett",
+      "given": "R."
+    }
+  ],
+  "arxiv_preprint": "1506.05908",
+  "arxiv_preprint_note": "arXiv v1, 19.06.2015 (stored as preprint-arxiv.pdf); cited before 2026-12-02; the NeurIPS text differs in places (author Spencer -> Bassen; Table 1 Simulated-5 DKT 0.82 -> 0.75; wording of sect. 2.1)"
+}

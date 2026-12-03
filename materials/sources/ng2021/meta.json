@@ -1,0 +1,75 @@
+{
+  "key": "ng2021",
+  "type": "article",
+  "title": "Conceptualizing AI literacy: An exploratory review",
+  "authors": [
+    {
+      "family": "Ng",
+      "given": "Davy Tsz Kit"
+    },
+    {
+      "family": "Leung",
+      "given": "Jac Ka Lok"
+    },
+    {
+      "family": "Chu",
+      "given": "Samuel Kai Wah"
+    },
+    {
+      "family": "Qiao",
+      "given": "Maggie Shen"
+    }
+  ],
+  "year": 2021,
+  "container": "Computers and Education: Artificial Intelligence",
+  "volume": "2",
+  "issue": "",
+  "pages": "",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.caeai.2021.100041",
+  "url": "https://doi.org/10.1016/j.caeai.2021.100041",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1016/j.caeai.2021.100041 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "60c16a1932e882b5370d459214db48980825e474fc7bcd6a070c7fe58a84bcee",
+      "size": 833390
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "1eba46c4580034a9ef2509df3561e5f6f83596e2e85ecfa60c8274052752b487",
+      "size": 77019
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "fa1d011539c157a1a2999863b49af2fd10154cf80c184ec465eb3d5362a8dbc5",
+      "size": 752
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:24+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "article_number": "100041",
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "pedagogy",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): No sentence on AI-literacy aspects; same as long2020.; restore the cluster if a sentence that the notes support cites it"
+  }
+}

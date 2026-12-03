@@ -1,0 +1,56 @@
+{
+  "key": "kharchenko2026b",
+  "type": "article",
+  "title": "A systematic review of research on teaching web design to secondary school students through HTML and CSS",
+  "authors": [
+    {
+      "family": "Kharchenko",
+      "given": "Oleksandr Ye."
+    },
+    {
+      "family": "Semerikov",
+      "given": "Serhiy O."
+    }
+  ],
+  "year": 2026,
+  "container": "Discover Education",
+  "volume": "5",
+  "issue": "1",
+  "pages": "",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1007/s44217-025-01079-0",
+  "url": "https://doi.org/10.1007/s44217-025-01079-0",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "self",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; local file s44217-025-01079-0.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "3445a6e943ea1e46c671ef9acced80b29209eee09d4d9ed4af3de14c7b4e21c4",
+      "size": 1627463
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:08+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "year differs by 1 (crossref: 2025, meta: 2026); online vs print?",
+      "year differs by 1 (openalex: 2025, meta: 2026); online vs print?"
+    ]
+  },
+  "article_number": "59",
+  "year_note": "Article header: 'Discover Education (2026) 5:59' (publications/s44217-025-01079-0.pdf, p. 1). Crossref 'issued' is 2025 (published online 2025-12-24). The thesis cites the volume year 2026 with article number 59. Changed by main 2026-11-27."
+}

@@ -1,0 +1,51 @@
+{
+  "key": "black1998",
+  "type": "article",
+  "title": "Assessment and Classroom Learning",
+  "authors": [
+    {
+      "family": "Black",
+      "given": "Paul"
+    },
+    {
+      "family": "Wiliam",
+      "given": "Dylan"
+    }
+  ],
+  "year": 1998,
+  "container": "Assessment in Education: Principles, Policy & Practice",
+  "volume": "5",
+  "issue": "1",
+  "pages": "7-74",
+  "publisher": "Informa UK Limited",
+  "doi": "10.1080/0969595980050102",
+  "url": "https://doi.org/10.1080/0969595980050102",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "pedagogy",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; PDF (VoR, T&F) from assess.ucr.edu (university site copy); title confirmed on first pages",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "728df3b42d25a6f4a142e630cb5018af13d5fa0571d6bafba5c6d7f7dd33456d",
+      "size": 5237561
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:40+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

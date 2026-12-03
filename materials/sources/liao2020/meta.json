@@ -1,0 +1,60 @@
+{
+  "key": "liao2020",
+  "type": "inproceedings",
+  "title": "Questioning the AI: Informing Design Practices for Explainable AI User Experiences",
+  "authors": [
+    {
+      "family": "Liao",
+      "given": "Q. Vera"
+    },
+    {
+      "family": "Gruen",
+      "given": "Daniel"
+    },
+    {
+      "family": "Miller",
+      "given": "Sarah"
+    }
+  ],
+  "year": 2020,
+  "container": "Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems",
+  "volume": "",
+  "issue": "",
+  "pages": "1-15",
+  "publisher": "ACM",
+  "doi": "10.1145/3313831.3376590",
+  "url": "https://doi.org/10.1145/3313831.3376590",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; oa-pdf https://arxiv.org/pdf/2001.02478 (submittedVersion, title confirmed on first pages); arxiv-v2.pdf = arXiv 2001.02478v2 (8 Feb 2020; ACM CHI'20 camera-ready layout with copyright block; Figure 1 = original question bank) - cited version; file.pdf = v3 (Sep 2021, updated question bank, not cited)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "6d308a1fef6c67685b3ecc971fda1fccb3e3d6ac75c7b171b5e345fb4d0291fa",
+      "size": 355085
+    },
+    {
+      "name": "arxiv-v2.pdf",
+      "sha256": "29605bc8c5a47b68591365b56359e894712f86b9de39583d9a1ccaa126bd888d",
+      "size": 508980
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:13+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'CHI Conference on Human Factors in Computing Systems' (venue/series name, not checked)"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+# Minimal fixture in the shape of my_thesis/specs/sections.yaml (schema_version 1).
+schema_version: 1
+chapters:
+  - {n: 1, label: "sec:ch1", file: "my_thesis/chapters/ch1/ch1.tex", title: "Теоретичні засади"}
+sections:
+  - {id: title, title: "Титульний аркуш", file: "my_thesis/front/title.tex", labels: []}
+  - {id: toc, title: "Зміст", file: "my_thesis/main.tex", labels: []}
+  - {id: s1-1, chapter: 1, title: "Зміст навчання інформатики учнів 7–9 класів", file: "my_thesis/chapters/ch1/s1-1.tex", labels: ["sec:1-1", "tab:content-lines"]}
+  - {id: s1-2, chapter: 1, title: "Моделі учня: R&D, 100% і #1", file: "my_thesis/chapters/ch1/s1-2.tex", labels: ["sec:1-2"]}
+  - {id: ch1-concl, chapter: 1, title: "Висновки до розділу 1", file: "my_thesis/chapters/ch1/conclusions.tex", labels: ["sec:ch1-concl"]}
+  - {id: bibliography, title: "Список використаної літератури", file: "my_thesis/main.tex", labels: ["sec:bibliography"]}
+appendices:
+  - {label: "app:publications", file: "my_thesis/appendices/app-publications.tex", title: "Публікації здобувача за темою дослідження"}

@@ -1,0 +1,63 @@
+{
+  "key": "junger2017",
+  "type": "article",
+  "title": "Guidance on Conducting and REporting DElphi Studies (CREDES) in palliative care: Recommendations based on a methodological systematic review",
+  "authors": [
+    {
+      "family": "Jünger",
+      "given": "Saskia"
+    },
+    {
+      "family": "Payne",
+      "given": "Sheila A"
+    },
+    {
+      "family": "Brine",
+      "given": "Jenny"
+    },
+    {
+      "family": "Radbruch",
+      "given": "Lukas"
+    },
+    {
+      "family": "Brearley",
+      "given": "Sarah G"
+    }
+  ],
+  "year": 2017,
+  "container": "Palliative Medicine",
+  "volume": "31",
+  "issue": "8",
+  "pages": "684-706",
+  "publisher": "SAGE Publications",
+  "doi": "10.1177/0269216317690685",
+  "url": "https://doi.org/10.1177/0269216317690685",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; oa-pdf https://eprints.lancs.ac.uk/id/eprint/84723/1/Submission_PM_06_12_2016.pdf (acceptedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "9033f62ffa7c45821ade896b76537a48fd98356531a7e0a556273b5a031246c8",
+      "size": 606907
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:01+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

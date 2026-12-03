@@ -1,0 +1,119 @@
+{
+  "key": "sharma2024",
+  "type": "inproceedings",
+  "title": "Towards Understanding Sycophancy in Language Models",
+  "authors": [
+    {
+      "family": "Sharma",
+      "given": "Mrinank"
+    },
+    {
+      "family": "Tong",
+      "given": "Meg"
+    },
+    {
+      "family": "Korbak",
+      "given": "Tomasz"
+    },
+    {
+      "family": "Duvenaud",
+      "given": "David"
+    },
+    {
+      "family": "Askell",
+      "given": "Amanda"
+    },
+    {
+      "family": "Bowman",
+      "given": "Samuel R."
+    },
+    {
+      "family": "Cheng",
+      "given": "Newton"
+    },
+    {
+      "family": "Durmus",
+      "given": "Esin"
+    },
+    {
+      "family": "Hatfield-Dodds",
+      "given": "Zac"
+    },
+    {
+      "family": "Johnston",
+      "given": "Scott R."
+    },
+    {
+      "family": "Kravec",
+      "given": "Shauna"
+    },
+    {
+      "family": "Maxwell",
+      "given": "Timothy"
+    },
+    {
+      "family": "McCandlish",
+      "given": "Sam"
+    },
+    {
+      "family": "Ndousse",
+      "given": "Kamal"
+    },
+    {
+      "family": "Rausch",
+      "given": "Oliver"
+    },
+    {
+      "family": "Schiefer",
+      "given": "Nicholas"
+    },
+    {
+      "family": "Yan",
+      "given": "Da"
+    },
+    {
+      "family": "Zhang",
+      "given": "Miranda"
+    },
+    {
+      "family": "Perez",
+      "given": "Ethan"
+    }
+  ],
+  "year": 2024,
+  "container": "International Conference on Learning Representations (ICLR 2024)",
+  "volume": "",
+  "issue": "",
+  "pages": "110-144",
+  "publisher": "",
+  "doi": "",
+  "url": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/0105f7972202c1d4fb817da9f21a9663-Abstract-Conference.html",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "ICLR 2024 proceedings page https://proceedings.iclr.cc/paper_files/paper/2024/hash/0105f7972202c1d4fb817da9f21a9663-Abstract-Conference.html (BibTeX: booktitle 'International Conference on Learning Representations', volume 2024, pages 110-144, editors B. Kim et al.; no DOI) and PDF https://proceedings.iclr.cc/paper_files/paper/2024/file/0105f7972202c1d4fb817da9f21a9663-Paper-Conference.pdf (curl, 2026-11-29); landing snapshot/landing.html; AUTHOR LIST taken from the title page of the proceedings PDF (19 authors incl. Newton Cheng); the ICLR proceedings BibTeX lists 18 (omits Newton Cheng, abbreviates Tomasz->Tomek, Samuel R.->Sam, Scott R.->Scott) - registry discrepancy reported, not overridden in the registry",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "263f0d66b8847563e6dda987376b8928aae8fabd8bab3542cb260518edc9e381",
+      "size": 1221900
+    },
+    {
+      "name": "snapshot/landing.html",
+      "sha256": "09f687b6e93eab4dc0cdf9c0d634049083718f057925cf98f1eb5c61932041d6",
+      "size": 10371
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:39+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

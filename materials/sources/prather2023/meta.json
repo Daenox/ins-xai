@@ -1,0 +1,127 @@
+{
+  "key": "prather2023",
+  "type": "inproceedings",
+  "title": "The Robots are Here: Navigating the Generative AI Revolution in Computing Education",
+  "authors": [
+    {
+      "family": "Prather",
+      "given": "James"
+    },
+    {
+      "family": "Denny",
+      "given": "Paul"
+    },
+    {
+      "family": "Leinonen",
+      "given": "Juho"
+    },
+    {
+      "family": "Becker",
+      "given": "Brett A."
+    },
+    {
+      "family": "Albluwi",
+      "given": "Ibrahim"
+    },
+    {
+      "family": "Craig",
+      "given": "Michelle"
+    },
+    {
+      "family": "Keuning",
+      "given": "Hieke"
+    },
+    {
+      "family": "Kiesler",
+      "given": "Natalie"
+    },
+    {
+      "family": "Kohn",
+      "given": "Tobias"
+    },
+    {
+      "family": "Luxton-Reilly",
+      "given": "Andrew"
+    },
+    {
+      "family": "MacNeil",
+      "given": "Stephen"
+    },
+    {
+      "family": "Peterson",
+      "given": "Andrew"
+    },
+    {
+      "family": "Pettit",
+      "given": "Raymond"
+    },
+    {
+      "family": "Reeves",
+      "given": "Brent N."
+    },
+    {
+      "family": "Savelka",
+      "given": "Jaromir"
+    }
+  ],
+  "year": 2023,
+  "container": "Proceedings of the 2023 Working Group Reports on Innovation and Technology in Computer Science Education",
+  "volume": "",
+  "issue": "",
+  "pages": "108-159",
+  "publisher": "ACM",
+  "doi": "10.1145/3623762.3633499",
+  "url": "https://doi.org/10.1145/3623762.3633499",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "llm-cs",
+  "accessed": "2026-11-29",
+  "how_obtained": "копія, надана автором роботи (VoR, PDF видавця); попередній запис: arXiv 2310.00658v1 (online; arxiv/file.pdf)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "ba948ddfdc1374a2dc8b881f0c17678487fe2dd2c32fc0cad2a705bc404d9dd1",
+      "size": 3092724
+    },
+    {
+      "name": "snapshot/page.html",
+      "sha256": "0bb943caa65ace332ae3e773119d4a6759c01bc0b7f60c85b8ebe7b2a8fe9209",
+      "size": 1124644
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "ac058e4c5cfc7bcd3be01e61c3b69a6eb941550d3d8e5aa42e9fe7da83795463",
+      "size": 945915
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "7ab6122945f3c12408e97e48efa9fbddaf2aad243de647130ef4d313d71cbe18",
+      "size": 11372
+    },
+    {
+      "name": "arxiv/file.pdf",
+      "sha256": "b4d9d362d3600f38291e75a91eee978b94f785da4ef08bd28aa5387c3682d846",
+      "size": 2213965
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:32+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'ACM Conference on Innovation and Technology in Computer Science Education (ITiCSE)' (venue/series name, not checked)"
+    ]
+  },
+  "arxiv_preprint": "2310.00658",
+  "arxiv_preprint_version": "v1",
+  "arxiv_preprint_note": "Раніше запис описував препринт arXiv:2310.00658v1 (файл arxiv/file.pdf); знімок ACM-сторінки — snapshot/.",
+  "version_read": "VoR"
+}

@@ -1,0 +1,177 @@
+{
+  "date": "2026-11-28",
+  "verified": [
+    "abdi2020",
+    "barria-pineda2021",
+    "bull2010",
+    "bull2016",
+    "conati2018",
+    "conati2021",
+    "holstein2019",
+    "khosravi2022",
+    "ooge2022",
+    "swamy2023",
+    "zhang2020"
+  ],
+  "failed": [],
+  "results": {
+    "abdi2020": {
+      "checked_at": "2026-11-28T20:13:17+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'International Conference on Learning Analytics and Knowledge (LAK)' (venue/series name, not checked)"
+      ]
+    },
+    "barria-pineda2021": {
+      "checked_at": "2026-11-28T20:13:18+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'Lecture notes in computer science' (venue/series name, not checked)"
+      ]
+    },
+    "bull2010": {
+      "checked_at": "2026-11-28T20:13:19+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'Studies in computational intelligence' (venue/series name, not checked)"
+      ]
+    },
+    "bull2016": {
+      "checked_at": "2026-11-28T20:13:20+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "conati2018": {
+      "checked_at": "2026-11-28T20:13:21+00:00",
+      "source": "arxiv",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": [
+        "arXiv comment: presented at 2018 ICML Workshop on Human Interpretability in Machine Learning (WHI 2018), Stockholm, Sweden"
+      ]
+    },
+    "conati2021": {
+      "checked_at": "2026-11-28T20:13:21+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "holstein2019": {
+      "checked_at": "2026-11-28T20:13:22+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "khosravi2022": {
+      "checked_at": "2026-11-28T20:13:23+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "ooge2022": {
+      "checked_at": "2026-11-28T20:13:24+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "swamy2023": {
+      "checked_at": "2026-11-28T20:13:25+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'International Conference on Learning Analytics and Knowledge (LAK)' (venue/series name, not checked)"
+      ]
+    },
+    "zhang2020": {
+      "checked_at": "2026-11-28T20:13:26+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'ACM Conference on Fairness, Accountability, and Transparency (FAccT)' (venue/series name, not checked)"
+      ]
+    }
+  }
+}

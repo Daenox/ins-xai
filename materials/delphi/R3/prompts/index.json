@@ -1,0 +1,74 @@
+{
+ "P01": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P01.txt",
+  "sha256": "3b8c1605a43e1cfc0c75b1743d84fd42a347049682bfe35e244fd0f3b36274fb",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\P01.md",
+  "persona_sha256": "4c2df8d68350d50c27967a978253b19b15c9979bb31cd8fe7b0c96a7eac49f1a"
+ },
+ "P02": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P02.txt",
+  "sha256": "18034718497959ddfbb5e449f61566f33e98bed552f10a7cdfadb3cb6e4d4a3c",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\P02.md",
+  "persona_sha256": "462e2eb74ef1288042e1fc9ff8e89b0a48f4cdb4d4f494c43acdb09d69333011"
+ },
+ "P03": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P03.txt",
+  "sha256": "b9f0c4ce9aabf1a0e124d02535be6d13987c4dd6e2217bdaa1a9da6cf787474e",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\P03.md",
+  "persona_sha256": "44f012f0285e17ecd3574f2aa7681696b1092ebef0960f1092d0b19d36cd47f4"
+ },
+ "P04": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P04.txt",
+  "sha256": "b428dc321d65e363c59e71cfce19f2f82c53846d120b23d09933616b93d0e2ab",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\P04.md",
+  "persona_sha256": "8f53d0e518c270597a88da110992e33c392e2b044b844df503981fb5bb4be4cf"
+ },
+ "P05": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P05.txt",
+  "sha256": "91f6dc2ac192ae4894f3d20522a4a099b9684f9484e4f28f63eb1bc7b04045aa",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\P05.md",
+  "persona_sha256": "ff76fd86bedc7dea8844219f2d5ec2fa55a0dc1f12bb6176327d5c69e51cbba9"
+ },
+ "P06": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P06.txt",
+  "sha256": "8cb8801c6fbd3d2410acf71d4186463f71bc3ec58057a944e9425be54ab3c880",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\P06.md",
+  "persona_sha256": "211e57c3a87c469f841577424294822105bcf604d436077a25615d568d8a627c"
+ },
+ "P07": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P07.txt",
+  "sha256": "4338056f2eea7babcab281ecaf8f39afa4c6e7f4916e924fed5bc83c3e6354bb",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\P07.md",
+  "persona_sha256": "f9e4eb3ff2bac56b86717ce93aeb215a85ff91cd93ce603e0d7de8355b4b7733"
+ },
+ "P08": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P08.txt",
+  "sha256": "e2153c37177f9dd2e89ba3901e3ac18d39225ad87feb85530edebf02e34d557c",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\P08.md",
+  "persona_sha256": "87a64fc6c6bdc8d3177a60815556e70e337e2d329262c75916af3c4478eac57b"
+ },
+ "P09": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P09.txt",
+  "sha256": "a369fbc82f5d639fb995431031611d13a2d9375a7c1ed7a369af69100723b1e9",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\P09.md",
+  "persona_sha256": "2d4eaab04c8e8807d403ad335700ae4da87e696fe8223eb36d78736043f70342"
+ },
+ "P10": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P10.txt",
+  "sha256": "e3ce60e197f2dfee8f8ee12981556b10b2c93640dc0d462fcb56a3dd0076f8be",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\P10.md",
+  "persona_sha256": "f40686044781538bf4e1c611dabb31beda68eea63de943e9add3f84c25494ab0"
+ },
+ "P11": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P11.txt",
+  "sha256": "909221d05b7dc90ab4064acbc2519daa0d8fd0304b2e0590b602633bd49d5c4e",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\P11.md",
+  "persona_sha256": "432fea59c575facca7f9a560dd0cd1596bef593a7e63ced357227cad622d6b56"
+ },
+ "P12": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R3\\prompts\\P12.txt",
+  "sha256": "d85205e63d448c10e6d5caf9d80f5e6213a0a4c06c267516dc09eca096b5d0bf",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\P12.md",
+  "persona_sha256": "37abe4ccf45bf016ebe8bb0866bd9f7466c0cfe05c2e7243019e7938220438c1"
+ }
+}

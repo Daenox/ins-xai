@@ -1,0 +1,21 @@
+# sweller1988
+
+Sweller J. (1988). Cognitive Load During Problem Solving: Effects on Learning. Cognitive Science, 12(2), 257–285. DOI 10.1207/s15516709cog1202_4.
+
+Джерело: Crossref (метадані); повний текст — скан (з OCR-шаром) із CiteSeerX (citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.459.9126), 29 сторінок; шар тексту має OCR-помилки. Перевірено: verify_bib.py див. state-файл, 2026-11-28.
+Прочитано: повний текст (розділи про механізми, висновки й практичні наслідки — уважно; експерименти — оглядово); версія: передрук видання з друкованою нумерацією 257–285 (друкована сторінка = PDF-сторінка + 256).
+Обмеження: теоретична стаття з комп'ютерною моделлю й експериментами з математичними/тригонометричними задачами (старшокласники 15–16 років, Сідней, N = 24 в одному з експериментів); не про програмування й не про ІНС. Автор висловлюється обережно («may», «tentatively»). Термін «cognitive load» тут — навантаження від стратегії аналізу «засоби — мета», а не пізніша тріада внутрішнього/зовнішнього/доречного навантаження.
+Кластер: pedagogy.
+
+| ID | Твердження (як у роботі, українською) | Сторінка | Цитата (дослівно, мовою джерела, ≤ 30 слів) |
+|---|---|---|---|
+| 1 | Звичайне розв'язування задач за стратегією «засоби — мета» вимагає великого обсягу когнітивної обробки, який стає недоступним для набуття схем. | с. 257 (анотація) | "means-ends analysis requires a relatively large amount of cognitive processing capacity which is consequently unavailable for schema acquisition" |
+| 2 | Схема — структура, що дає змогу розпізнавати стан задачі як належний до категорії станів, які потребують певних кроків; відмінність експертів від новачків пов'язують із предметними знаннями у формі схем. | с. 259 | "a schema is defined as a structure which allows problem solvers to recognize a problem state as belonging to a particular category of problem states that normally require particular moves" |
+| 3 | Новачки, не маючи схем, змушені застосовувати загальні стратегії розв'язування, наприклад аналіз «засоби — мета». | с. 259 | "Novices, not possessing appropriate schemas, are not able to recognize and memorize problem configurations and are forced to use general problem-solving strategies" |
+| 4 | Два механізми, через які розв'язування може заважати навчанню: вибіркова увага й обмежена здатність когнітивної обробки. | с. 261 | "There are two related mechanisms which may be particularly important when considering learning and problem solving: selective attention and limited cognitive processing capacity." |
+| 5 | Для аналізу «засоби — мета» потрібно одночасно тримати в увазі поточний стан, мету, різницю між ними, оператори й стек підцілей — це залишає мало ресурсів для набуття схем. | с. 261 | "The cognitive-processing capacity needed to handle this information may be of such a magnitude as to leave little for schema acquisition, even if the problem is solved." |
+| 6 | Автор припускає, що задачі з неспецифічною метою значно знижують когнітивне навантаження й полегшують набуття схем. | с. 262 | "We might expect a nonspecific goal strategy to substantially decrease cognitive load." |
+| 7 | Висновок: звичайне розв'язування задач веде до розв'язку, а не до набуття схем; досягнення мети й набуття схем можуть бути значною мірою не пов'язаними й навіть несумісними процесами. | с. 283 | "Goal attainment and schema acquisition may be two largely unrelated and even incompatible processes." |
+| 8 | Практична пропозиція: замінювати частину звичайних задач задачами з неспецифічною метою або прикладами з розв'язанням (worked examples); звичайні задачі залишити для перевірки й, можливо, мотивації. | с. 283–284 | "better replaced by nonspecific goal problems or worked examples" |
+| 9 | Підсумкові висновки: (1) звичайне розв'язування може створювати велике когнітивне навантаження; (3) зусилля, потрібні для нього, можуть не сприяти набуттю схем. | с. 284 | "conventional problem solving through means-ends analysis may impose a heavy cognitive load" |
+| 10 | Вибірка одного з експериментів: 24 учні 10 класу (15–16 років) сіднейської школи; задачі з тригонометрії. | с. 278 | "The subjects were 24 students from a Year 10 (age 15-16 years) class of a Sydney high school." |

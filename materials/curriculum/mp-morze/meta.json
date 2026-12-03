@@ -1,0 +1,14 @@
+{
+  "url": "https://osvita.ua/doc/files/news/901/90146/Informatyka_7-9_kl_Morze_ta_in_12_09_202.pdf",
+  "final_url": "https://osvita.ua/doc/files/news/901/90146/Informatyka_7-9_kl_Morze_ta_in_12_09_202.pdf",
+  "title": "",
+  "accessed": "2026-11-26",
+  "how_obtained": "playwright-headless:pdf",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "file.pdf": {
+      "sha256": "2c84a705e5a77eea583aa5094e0559b41a2b437c0b3330997eb766a9b0a45ac3",
+      "bytes": 423319
+    }
+  }
+}

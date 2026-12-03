@@ -1,0 +1,4 @@
+{"rule_id": "M-RANGE-01", "error_class": "logic", "priority": 40, "evidence": {"test_index": 0, "kind": "missing_last", "line": 2, "range_calls": [{"line": 2, "segment": "range(1, n)"}]}, "sources": ["ettles2018", "radakovic2024", "qian2017"], "test_index": 0}
+  -> Логічна помилка: цикл виконався на один раз менше, ніж потрібно. Перевір межі range у рядку 2.
+{"rule_id": "M-OUT-01", "error_class": "logic", "priority": 90, "evidence": {"test_index": 0, "visible": true, "diff_class": "missing_lines", "line": 5}, "sources": ["keuning2018", "ettles2018"], "test_index": 0}
+  -> Логічна помилка: вивід відрізняється від очікуваного з рядка 5 — бракує рядків у кінці.

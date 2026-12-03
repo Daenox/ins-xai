@@ -1,0 +1,3169 @@
+tasks of output-and-vars: [(1, 'Привіт, світе'), (2, 'Сума двох змінних'), (3, 'Периметр прямокутника'), (4, 'Обмін значень'), (5, 'Хвилини в години')]
+
+===== anchor 8
+roles: {1: 'try', 2: 'duplicate', 3: 'obs_correct', 4: 'after_resolved', 5: 'obs_correct', 6: 'try', 7: 'try', 8: 'obs_incorrect'}
+att 3 task 1 ok=True prior=0.2000 post=0.5294 after=0.5765 dev=+0.3294 dtr=+0.0471 d=+0.3765 k=2
+att 5 task 2 ok=True prior=0.5765 post=0.8596 after=0.8737 dev=+0.2832 dtr=+0.0140 d=+0.2972 k=1
+att 8 task 3 ok=False prior=0.8737 post=0.4637 after=0.5173 dev=-0.4100 dtr=+0.0536 d=-0.3564 k=2
+estimate 0.51731843575419 level learning k 2 largest {'attempt_id': 3, 'task_id': 1, 'direction': 'up'} remaining 2 pool_short False
+E1 student: {"eid": "E1", "audience": "student", "components": [{"kind": "label", "text": "Ще вчуся", "data": {"level": "learning", "width": 52, "tick": 95}}, {"kind": "what", "text": "Тема «Виведення та змінні»: Ще вчуся ↓.", "data": {"level": "learning"}}, {"kind": "why", "text": "Враховано 3 завдання теми «Виведення та змінні»: розв’язано — 2, не розв’язано — 1. Найбільше оцінку підвищило завдання «Привіт, світе».", "data": {"largest_change": {"attempt_id": 3, "task_id": 1, "direction": "up"}}}, {"kind": "why_not", "text": "Ще не «Опановано»: потрібно розв’язати ще 2 завдання цієї теми, кожне — не більше ніж за 3 спроби.", "data": {"k": 2, "pool_short": false}}], "labels": ["Ще вчуся"], "record": {"concept_id": "output-and-vars", "estimate": 0.51731843575419, "threshold": 0.95, "level": "learning", "k": 2, "level_if_next_wrong": null, "largest_change": {"attempt_id": 3, "task_id": 1, "direction": "up"}, "n_solved": 2, "n_failed": 1, "remaining_tasks": 2, "pool_short": false, "params": {"p_l0": 0.2, "p_t": 0.1, "p_g": 0.2, "p_s": 0.1}, "steps": [{"attempt_id": 3, "task_id": 1, "correct": true, "prior": 0.2, "posterior": 0.5294117647058822, "after": 0.5764705882352941, "d_evidence": 0.32941176470588224, "d_learning": 0.04705882352941182, "delta": 0.37647058823529406}, {"attempt_id": 5, "task_id": 2, "correct": true, "prior": 0.5764705882352941, "posterior": 0.8596491228070176, "after": 0.8736842105263158, "d_evidence": 0.2831785345717235, "d_learning": 0.01403508771929829, "delta": 0.2972136222910218}, {"attempt_id": 8, "task_id": 3, "correct": false, "prior": 0.8736842105263158, "posterior": 0.46368715083798895, "after": 0.51731843575419, "d_evidence": -0.4099970596883269, "d_learning": 0.05363128491620106, "delta": -0.35636577477212583}], "roles": [{"attempt_id": 1, "task_id": 1, "role": "try"}, {"attempt_id": 2, "task_id": 1, "role": "duplicate"}, {"attempt_id": 3, "task_id": 1, "role": "obs_correct"}, {"attempt_id": 4, "task_id": 1, "role": "after_resolved"}, {"attempt_id": 5, "task_id": 2, "role": "obs_correct"}, {"attempt_id": 6, "task_id": 3, "role": "try"}, {"attempt_id": 7, "task_id": 3, "role": "try"}, {"attempt_id": 8, "task_id": 3, "role": "obs_incorrect"}], "k_tries": 3, "almost_k": 1, "anchor_attempt_id": 8, "first_task_id": 4, "attempt_meta": [{"attempt_id": 1, "created_at": "2026-11-30 10:00:00", "passed": false}, {"attempt_id": 2, "created_at": "2026-11-30 10:01:00", "passed": false}, {"attempt_id": 3, "created_at": "2026-11-30 10:02:00", "passed": true}, {"attempt_id": 4, "created_at": "2026-11-30 10:03:00", "passed": true}, {"attempt_id": 5, "created_at": "2026-11-30 10:04:00", "passed": true}, {"attempt_id": 6, "created_at": "2026-11-30 10:05:00", "passed": false}, {"attempt_id": 7, "created_at": "2026-11-30 10:06:00", "passed": false}, {"attempt_id": 8, "created_at": "2026-11-30 10:07:00", "passed": false}]}}
+E3 student: {"eid": "E3", "audience": "student", "components": [{"kind": "next", "text": "Розв’яжи ще 2 завдання цієї теми, кожне — не більше ніж за 3 спроби, і тему буде опановано.", "data": {"k": 2, "pool_short": false, "remaining_tasks": 2}}], "labels": ["Ще вчуся"], "record": {"concept_id": "output-and-vars", "estimate": 0.51731843575419, "threshold": 0.95, "level": "learning", "k": 2, "level_if_next_wrong": null, "largest_change": {"attempt_id": 3, "task_id": 1, "direction": "up"}, "n_solved": 2, "n_failed": 1, "remaining_tasks": 2, "pool_short": false, "params": {"p_l0": 0.2, "p_t": 0.1, "p_g": 0.2, "p_s": 0.1}, "steps": [{"attempt_id": 3, "task_id": 1, "correct": true, "prior": 0.2, "posterior": 0.5294117647058822, "after": 0.5764705882352941, "d_evidence": 0.32941176470588224, "d_learning": 0.04705882352941182, "delta": 0.37647058823529406}, {"attempt_id": 5, "task_id": 2, "correct": true, "prior": 0.5764705882352941, "posterior": 0.8596491228070176, "after": 0.8736842105263158, "d_evidence": 0.2831785345717235, "d_learning": 0.01403508771929829, "delta": 0.2972136222910218}, {"attempt_id": 8, "task_id": 3, "correct": false, "prior": 0.8736842105263158, "posterior": 0.46368715083798895, "after": 0.51731843575419, "d_evidence": -0.4099970596883269, "d_learning": 0.05363128491620106, "delta": -0.35636577477212583}], "roles": [{"attempt_id": 1, "task_id": 1, "role": "try"}, {"attempt_id": 2, "task_id": 1, "role": "duplicate"}, {"attempt_id": 3, "task_id": 1, "role": "obs_correct"}, {"attempt_id": 4, "task_id": 1, "role": "after_resolved"}, {"attempt_id": 5, "task_id": 2, "role": "obs_correct"}, {"attempt_id": 6, "task_id": 3, "role": "try"}, {"attempt_id": 7, "task_id": 3, "role": "try"}, {"attempt_id": 8, "task_id": 3, "role": "obs_incorrect"}], "k_tries": 3, "almost_k": 1, "anchor_attempt_id": 8, "first_task_id": 4, "attempt_meta": [{"attempt_id": 1, "created_at": "2026-11-30 10:00:00", "passed": false}, {"attempt_id": 2, "created_at": "2026-11-30 10:01:00", "passed": false}, {"attempt_id": 3, "created_at": "2026-11-30 10:02:00", "passed": true}, {"attempt_id": 4, "created_at": "2026-11-30 10:03:00", "passed": true}, {"attempt_id": 5, "created_at": "2026-11-30 10:04:00", "passed": true}, {"attempt_id": 6, "created_at": "2026-11-30 10:05:00", "passed": false}, {"attempt_id": 7, "created_at": "2026-11-30 10:06:00", "passed": false}, {"attempt_id": 8, "created_at": "2026-11-30 10:07:00", "passed": false}]}}
+foils (6,)
+DECISION: {
+ "schema": "decision/1",
+ "config_hash": "ecaa2ede",
+ "anchor_attempt_id": 8,
+ "rule_id": "R-1",
+ "task_id": 4,
+ "concept_id": "output-and-vars",
+ "alternative_task_id": null,
+ "rules_checked": [
+  {
+   "rule_id": "R-T",
+   "applies": false,
+   "reason": "no_override",
+   "detail": {}
+  },
+  {
+   "rule_id": "R-3",
+   "applies": false,
+   "reason": "trailing_failures_below_n",
+   "detail": {
+    "trailing_failures": 3,
+    "n": 5
+   }
+  },
+  {
+   "rule_id": "R-1",
+   "applies": true,
+   "reason": "current_concept_unmastered",
+   "detail": {
+    "concept_id": "output-and-vars",
+    "estimate": 0.51731843575419
+   }
+  }
+ ],
+ "estimates": {
+  "output-and-vars": 0.51731843575419,
+  "input-types": 0.2,
+  "if-else": 0.2,
+  "elif-chains": 0.2,
+  "logic-ops": 0.2,
+  "for-range": 0.2,
+  "accumulators": 0.2,
+  "while-loop": 0.2,
+  "list-iteration": 0.2,
+  "list-filter-sum": 0.2,
+  "list-search": 0.2
+ },
+ "mastered": [],
+ "considered": [
+  4
+ ],
+ "excluded": [
+  {
+   "task_id": 1,
+   "concept_id": "output-and-vars",
+   "reason": "resolved_correct",
+   "detail": {}
+  },
+  {
+   "task_id": 2,
+   "concept_id": "output-and-vars",
+   "reason": "resolved_correct",
+   "detail": {}
+  },
+  {
+   "task_id": 3,
+   "concept_id": "output-and-vars",
+   "reason": "resolved_incorrect",
+   "detail": {}
+  },
+  {
+   "task_id": 5,
+   "concept_id": "output-and-vars",
+   "reason": "later_in_concept",
+   "detail": {
+    "chosen_task_id": 4
+   }
+  },
+  {
+   "task_id": 6,
+   "concept_id": "input-types",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "output-and-vars"
+    ],
+    "estimates": {
+     "output-and-vars": 0.51731843575419
+    }
+   }
+  },
+  {
+   "task_id": 7,
+   "concept_id": "input-types",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "output-and-vars"
+    ],
+    "estimates": {
+     "output-and-vars": 0.51731843575419
+    }
+   }
+  },
+  {
+   "task_id": 8,
+   "concept_id": "input-types",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "output-and-vars"
+    ],
+    "estimates": {
+     "output-and-vars": 0.51731843575419
+    }
+   }
+  },
+  {
+   "task_id": 9,
+   "concept_id": "input-types",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "output-and-vars"
+    ],
+    "estimates": {
+     "output-and-vars": 0.51731843575419
+    }
+   }
+  },
+  {
+   "task_id": 10,
+   "concept_id": "input-types",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "output-and-vars"
+    ],
+    "estimates": {
+     "output-and-vars": 0.51731843575419
+    }
+   }
+  },
+  {
+   "task_id": 11,
+   "concept_id": "if-else",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "input-types"
+    ],
+    "estimates": {
+     "input-types": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 12,
+   "concept_id": "if-else",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "input-types"
+    ],
+    "estimates": {
+     "input-types": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 13,
+   "concept_id": "if-else",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "input-types"
+    ],
+    "estimates": {
+     "input-types": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 14,
+   "concept_id": "if-else",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "input-types"
+    ],
+    "estimates": {
+     "input-types": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 15,
+   "concept_id": "if-else",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "input-types"
+    ],
+    "estimates": {
+     "input-types": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 16,
+   "concept_id": "elif-chains",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 17,
+   "concept_id": "elif-chains",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 18,
+   "concept_id": "elif-chains",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 19,
+   "concept_id": "elif-chains",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 20,
+   "concept_id": "elif-chains",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 21,
+   "concept_id": "logic-ops",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 22,
+   "concept_id": "logic-ops",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 23,
+   "concept_id": "logic-ops",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 24,
+   "concept_id": "logic-ops",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 25,
+   "concept_id": "logic-ops",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 26,
+   "concept_id": "for-range",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 27,
+   "concept_id": "for-range",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 28,
+   "concept_id": "for-range",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 29,
+   "concept_id": "for-range",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 30,
+   "concept_id": "for-range",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 31,
+   "concept_id": "accumulators",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 32,
+   "concept_id": "accumulators",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 33,
+   "concept_id": "accumulators",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 34,
+   "concept_id": "accumulators",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 35,
+   "concept_id": "accumulators",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 36,
+   "concept_id": "while-loop",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators"
+    ],
+    "estimates": {
+     "accumulators": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 37,
+   "concept_id": "while-loop",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators"
+    ],
+    "estimates": {
+     "accumulators": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 38,
+   "concept_id": "while-loop",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators"
+    ],
+    "estimates": {
+     "accumulators": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 39,
+   "concept_id": "while-loop",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators"
+    ],
+    "estimates": {
+     "accumulators": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 40,
+   "concept_id": "while-loop",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators"
+    ],
+    "estimates": {
+     "accumulators": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 41,
+   "concept_id": "list-iteration",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 42,
+   "concept_id": "list-iteration",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 43,
+   "concept_id": "list-iteration",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 44,
+   "concept_id": "list-iteration",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 45,
+   "concept_id": "list-iteration",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 46,
+   "concept_id": "list-filter-sum",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators",
+     "list-iteration"
+    ],
+    "estimates": {
+     "accumulators": 0.2,
+     "list-iteration": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 47,
+   "concept_id": "list-filter-sum",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators",
+     "list-iteration"
+    ],
+    "estimates": {
+     "accumulators": 0.2,
+     "list-iteration": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 48,
+   "concept_id": "list-filter-sum",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators",
+     "list-iteration"
+    ],
+    "estimates": {
+     "accumulators": 0.2,
+     "list-iteration": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 49,
+   "concept_id": "list-filter-sum",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators",
+     "list-iteration"
+    ],
+    "estimates": {
+     "accumulators": 0.2,
+     "list-iteration": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 50,
+   "concept_id": "list-filter-sum",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators",
+     "list-iteration"
+    ],
+    "estimates": {
+     "accumulators": 0.2,
+     "list-iteration": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 51,
+   "concept_id": "list-search",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "list-filter-sum"
+    ],
+    "estimates": {
+     "list-filter-sum": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 52,
+   "concept_id": "list-search",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "list-filter-sum"
+    ],
+    "estimates": {
+     "list-filter-sum": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 53,
+   "concept_id": "list-search",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "list-filter-sum"
+    ],
+    "estimates": {
+     "list-filter-sum": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 54,
+   "concept_id": "list-search",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "list-filter-sum"
+    ],
+    "estimates": {
+     "list-filter-sum": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 55,
+   "concept_id": "list-search",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "list-filter-sum"
+    ],
+    "estimates": {
+     "list-filter-sum": 0.2
+    }
+   }
+  }
+ ],
+ "tie_break": "in_progress_first,position,id",
+ "flags": [],
+ "params": {
+  "theta": 0.95,
+  "stuck_n": 5
+ }
+}
+E2 student: {
+ "eid": "E2",
+ "audience": "student",
+ "components": [
+  {
+   "kind": "what",
+   "text": "Рекомендоване завдання: «Обмін значень».",
+   "data": {
+    "task_id": 4,
+    "rule_id": "R-1"
+   }
+  },
+  {
+   "kind": "why",
+   "text": "Тему «Виведення та змінні» ще не опановано, тому продовжуємо її: це наступне нерозв’язане завдання.",
+   "data": {
+    "rule_id": "R-1",
+    "task_reasons": {
+     "4": "Рекомендоване завдання. Тему «Виведення та змінні» ще не опановано, тому продовжуємо її: це наступне нерозв’язане завдання.",
+     "1": "Це завдання вже розв’язано.",
+     "2": "Це завдання вже розв’язано.",
+     "3": "Це завдання вже враховано як нерозв’язане, але повернутися до нього можна будь-коли.",
+     "5": "У темі «Виведення та змінні» завдання йдуть по порядку; спершу — «Обмін значень».",
+     "6": "Спершу варто опанувати тему «Виведення та змінні», бо «Введення і типи даних» спирається на неї.",
+     "7": "Спершу варто опанувати тему «Виведення та змінні», бо «Введення і типи даних» спирається на неї.",
+     "8": "Спершу варто опанувати тему «Виведення та змінні», бо «Введення і типи даних» спирається на неї.",
+     "9": "Спершу варто опанувати тему «Виведення та змінні», бо «Введення і типи даних» спирається на неї.",
+     "10": "Спершу варто опанувати тему «Виведення та змінні», бо «Введення і типи даних» спирається на неї.",
+     "11": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.",
+     "12": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.",
+     "13": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.",
+     "14": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.",
+     "15": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.",
+     "16": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.",
+     "17": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.",
+     "18": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.",
+     "19": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.",
+     "20": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.",
+     "21": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.",
+     "22": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.",
+     "23": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.",
+     "24": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.",
+     "25": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.",
+     "26": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.",
+     "27": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.",
+     "28": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.",
+     "29": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.",
+     "30": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.",
+     "31": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.",
+     "32": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.",
+     "33": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.",
+     "34": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.",
+     "35": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.",
+     "36": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.",
+     "37": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.",
+     "38": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.",
+     "39": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.",
+     "40": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.",
+     "41": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.",
+     "42": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.",
+     "43": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.",
+     "44": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.",
+     "45": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.",
+     "46": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.",
+     "47": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.",
+     "48": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.",
+     "49": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.",
+     "50": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.",
+     "51": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.",
+     "52": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.",
+     "53": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.",
+     "54": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.",
+     "55": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї."
+    }
+   }
+  },
+  {
+   "kind": "why_not",
+   "text": "Чому не «Привітання за іменем»? Спершу варто опанувати тему «Виведення та змінні», бо «Введення і типи даних» спирається на неї.",
+   "data": {
+    "task_id": 6,
+    "reason": "concept_locked"
+   }
+  }
+ ],
+ "labels": [],
+ "record": {
+  "schema": "decision/1",
+  "config_hash": "ecaa2ede",
+  "anchor_attempt_id": 8,
+  "rule_id": "R-1",
+  "task_id": 4,
+  "concept_id": "output-and-vars",
+  "alternative_task_id": null,
+  "rules_checked": [
+   {
+    "rule_id": "R-T",
+    "applies": false,
+    "reason": "no_override",
+    "detail": {}
+   },
+   {
+    "rule_id": "R-3",
+    "applies": false,
+    "reason": "trailing_failures_below_n",
+    "detail": {
+     "trailing_failures": 3,
+     "n": 5
+    }
+   },
+   {
+    "rule_id": "R-1",
+    "applies": true,
+    "reason": "current_concept_unmastered",
+    "detail": {
+     "concept_id": "output-and-vars",
+     "estimate": 0.51731843575419
+    }
+   }
+  ],
+  "estimates": {
+   "output-and-vars": 0.51731843575419,
+   "input-types": 0.2,
+   "if-else": 0.2,
+   "elif-chains": 0.2,
+   "logic-ops": 0.2,
+   "for-range": 0.2,
+   "accumulators": 0.2,
+   "while-loop": 0.2,
+   "list-iteration": 0.2,
+   "list-filter-sum": 0.2,
+   "list-search": 0.2
+  },
+  "mastered": [],
+  "considered": [
+   4
+  ],
+  "excluded": [
+   {
+    "task_id": 1,
+    "concept_id": "output-and-vars",
+    "reason": "resolved_correct",
+    "detail": {}
+   },
+   {
+    "task_id": 2,
+    "concept_id": "output-and-vars",
+    "reason": "resolved_correct",
+    "detail": {}
+   },
+   {
+    "task_id": 3,
+    "concept_id": "output-and-vars",
+    "reason": "resolved_incorrect",
+    "detail": {}
+   },
+   {
+    "task_id": 5,
+    "concept_id": "output-and-vars",
+    "reason": "later_in_concept",
+    "detail": {
+     "chosen_task_id": 4
+    }
+   },
+   {
+    "task_id": 6,
+    "concept_id": "input-types",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "output-and-vars"
+     ],
+     "estimates": {
+      "output-and-vars": 0.51731843575419
+     }
+    }
+   },
+   {
+    "task_id": 7,
+    "concept_id": "input-types",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "output-and-vars"
+     ],
+     "estimates": {
+      "output-and-vars": 0.51731843575419
+     }
+    }
+   },
+   {
+    "task_id": 8,
+    "concept_id": "input-types",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "output-and-vars"
+     ],
+     "estimates": {
+      "output-and-vars": 0.51731843575419
+     }
+    }
+   },
+   {
+    "task_id": 9,
+    "concept_id": "input-types",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "output-and-vars"
+     ],
+     "estimates": {
+      "output-and-vars": 0.51731843575419
+     }
+    }
+   },
+   {
+    "task_id": 10,
+    "concept_id": "input-types",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "output-and-vars"
+     ],
+     "estimates": {
+      "output-and-vars": 0.51731843575419
+     }
+    }
+   },
+   {
+    "task_id": 11,
+    "concept_id": "if-else",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "input-types"
+     ],
+     "estimates": {
+      "input-types": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 12,
+    "concept_id": "if-else",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "input-types"
+     ],
+     "estimates": {
+      "input-types": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 13,
+    "concept_id": "if-else",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "input-types"
+     ],
+     "estimates": {
+      "input-types": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 14,
+    "concept_id": "if-else",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "input-types"
+     ],
+     "estimates": {
+      "input-types": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 15,
+    "concept_id": "if-else",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "input-types"
+     ],
+     "estimates": {
+      "input-types": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 16,
+    "concept_id": "elif-chains",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 17,
+    "concept_id": "elif-chains",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 18,
+    "concept_id": "elif-chains",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 19,
+    "concept_id": "elif-chains",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 20,
+    "concept_id": "elif-chains",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 21,
+    "concept_id": "logic-ops",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 22,
+    "concept_id": "logic-ops",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 23,
+    "concept_id": "logic-ops",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 24,
+    "concept_id": "logic-ops",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 25,
+    "concept_id": "logic-ops",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 26,
+    "concept_id": "for-range",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 27,
+    "concept_id": "for-range",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 28,
+    "concept_id": "for-range",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 29,
+    "concept_id": "for-range",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 30,
+    "concept_id": "for-range",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 31,
+    "concept_id": "accumulators",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 32,
+    "concept_id": "accumulators",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 33,
+    "concept_id": "accumulators",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 34,
+    "concept_id": "accumulators",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 35,
+    "concept_id": "accumulators",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 36,
+    "concept_id": "while-loop",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators"
+     ],
+     "estimates": {
+      "accumulators": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 37,
+    "concept_id": "while-loop",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators"
+     ],
+     "estimates": {
+      "accumulators": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 38,
+    "concept_id": "while-loop",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators"
+     ],
+     "estimates": {
+      "accumulators": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 39,
+    "concept_id": "while-loop",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators"
+     ],
+     "estimates": {
+      "accumulators": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 40,
+    "concept_id": "while-loop",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators"
+     ],
+     "estimates": {
+      "accumulators": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 41,
+    "concept_id": "list-iteration",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 42,
+    "concept_id": "list-iteration",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 43,
+    "concept_id": "list-iteration",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 44,
+    "concept_id": "list-iteration",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 45,
+    "concept_id": "list-iteration",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 46,
+    "concept_id": "list-filter-sum",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators",
+      "list-iteration"
+     ],
+     "estimates": {
+      "accumulators": 0.2,
+      "list-iteration": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 47,
+    "concept_id": "list-filter-sum",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators",
+      "list-iteration"
+     ],
+     "estimates": {
+      "accumulators": 0.2,
+      "list-iteration": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 48,
+    "concept_id": "list-filter-sum",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators",
+      "list-iteration"
+     ],
+     "estimates": {
+      "accumulators": 0.2,
+      "list-iteration": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 49,
+    "concept_id": "list-filter-sum",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators",
+      "list-iteration"
+     ],
+     "estimates": {
+      "accumulators": 0.2,
+      "list-iteration": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 50,
+    "concept_id": "list-filter-sum",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators",
+      "list-iteration"
+     ],
+     "estimates": {
+      "accumulators": 0.2,
+      "list-iteration": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 51,
+    "concept_id": "list-search",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "list-filter-sum"
+     ],
+     "estimates": {
+      "list-filter-sum": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 52,
+    "concept_id": "list-search",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "list-filter-sum"
+     ],
+     "estimates": {
+      "list-filter-sum": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 53,
+    "concept_id": "list-search",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "list-filter-sum"
+     ],
+     "estimates": {
+      "list-filter-sum": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 54,
+    "concept_id": "list-search",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "list-filter-sum"
+     ],
+     "estimates": {
+      "list-filter-sum": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 55,
+    "concept_id": "list-search",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "list-filter-sum"
+     ],
+     "estimates": {
+      "list-filter-sum": 0.2
+     }
+    }
+   }
+  ],
+  "tie_break": "in_progress_first,position,id",
+  "flags": [],
+  "params": {
+   "theta": 0.95,
+   "stuck_n": 5
+  }
+ }
+}
+task_reasons: {"4": "Рекомендоване завдання. Тему «Виведення та змінні» ще не опановано, тому продовжуємо її: це наступне нерозв’язане завдання.", "1": "Це завдання вже розв’язано.", "2": "Це завдання вже розв’язано.", "3": "Це завдання вже враховано як нерозв’язане, але повернутися до нього можна будь-коли.", "5": "У темі «Виведення та змінні» завдання йдуть по порядку; спершу — «Обмін значень».", "6": "Спершу варто опанувати тему «Виведення та змінні», бо «Введення і типи даних» спирається на неї.", "7": "Спершу варто опанувати тему «Виведення та змінні», бо «Введення і типи даних» спирається на неї.", "8": "Спершу варто опанувати тему «Виведення та змінні», бо «Введення і типи даних» спирається на неї.", "9": "Спершу варто опанувати тему «Виведення та змінні», бо «Введення і типи даних» спирається на неї.", "10": "Спершу варто опанувати тему «Виведення та змінні», бо «Введення і типи даних» спирається на неї.", "11": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.", "12": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.", "13": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.", "14": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.", "15": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.", "16": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.", "17": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.", "18": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.", "19": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.", "20": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.", "21": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.", "22": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.", "23": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.", "24": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.", "25": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.", "26": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.", "27": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.", "28": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.", "29": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.", "30": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.", "31": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.", "32": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.", "33": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.", "34": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.", "35": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.", "36": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.", "37": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.", "38": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.", "39": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.", "40": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.", "41": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.", "42": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.", "43": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.", "44": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.", "45": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.", "46": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.", "47": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.", "48": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.", "49": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.", "50": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.", "51": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.", "52": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.", "53": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.", "54": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.", "55": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї."}
+
+===== anchor 11
+roles: {1: 'try', 2: 'duplicate', 3: 'obs_correct', 4: 'after_resolved', 5: 'obs_correct', 6: 'try', 7: 'try', 8: 'obs_incorrect', 9: 'after_resolved', 10: 'obs_correct', 11: 'obs_correct'}
+att 3 task 1 ok=True prior=0.2000 post=0.5294 after=0.5765 dev=+0.3294 dtr=+0.0471 d=+0.3765 k=2
+att 5 task 2 ok=True prior=0.5765 post=0.8596 after=0.8737 dev=+0.2832 dtr=+0.0140 d=+0.2972 k=1
+att 8 task 3 ok=False prior=0.8737 post=0.4637 after=0.5173 dev=-0.4100 dtr=+0.0536 d=-0.3564 k=2
+att 10 task 4 ok=True prior=0.5173 post=0.8283 after=0.8454 dev=+0.3109 dtr=+0.0172 d=+0.3281 k=1
+att 11 task 5 ok=True prior=0.8454 post=0.9610 after=0.9649 dev=+0.1155 dtr=+0.0039 d=+0.1194 k=0
+estimate 0.9648637657584384 level mastered k 0 largest {'attempt_id': 3, 'task_id': 1, 'direction': 'up'} remaining 0 pool_short False
+E1 student: {"eid": "E1", "audience": "student", "components": [{"kind": "label", "text": "Опановано", "data": {"level": "mastered", "width": 96, "tick": 95}}, {"kind": "what", "text": "Тема «Виведення та змінні»: Опановано ↑.", "data": {"level": "mastered"}}, {"kind": "why", "text": "Враховано 5 завдань теми «Виведення та змінні»: розв’язано — 4, не розв’язано — 1. Найбільше оцінку підвищило завдання «Привіт, світе».", "data": {"largest_change": {"attempt_id": 3, "task_id": 1, "direction": "up"}}}, {"kind": "why_not", "text": "Якщо наступне завдання не вийде, тема стане «Майже вдається».", "data": {"level_if_next_wrong": "almost"}}], "labels": ["Опановано"], "record": {"concept_id": "output-and-vars", "estimate": 0.9648637657584384, "threshold": 0.95, "level": "mastered", "k": 0, "level_if_next_wrong": "almost", "largest_change": {"attempt_id": 3, "task_id": 1, "direction": "up"}, "n_solved": 4, "n_failed": 1, "remaining_tasks": 0, "pool_short": false, "params": {"p_l0": 0.2, "p_t": 0.1, "p_g": 0.2, "p_s": 0.1}, "steps": [{"attempt_id": 3, "task_id": 1, "correct": true, "prior": 0.2, "posterior": 0.5294117647058822, "after": 0.5764705882352941, "d_evidence": 0.32941176470588224, "d_learning": 0.04705882352941182, "delta": 0.37647058823529406}, {"attempt_id": 5, "task_id": 2, "correct": true, "prior": 0.5764705882352941, "posterior": 0.8596491228070176, "after": 0.8736842105263158, "d_evidence": 0.2831785345717235, "d_learning": 0.01403508771929829, "delta": 0.2972136222910218}, {"attempt_id": 8, "task_id": 3, "correct": false, "prior": 0.8736842105263158, "posterior": 0.46368715083798895, "after": 0.51731843575419, "d_evidence": -0.4099970596883269, "d_learning": 0.05363128491620106, "delta": -0.35636577477212583}, {"attempt_id": 10, "task_id": 4, "correct": true, "prior": 0.51731843575419, "posterior": 0.8282647584973166, "after": 0.8454382826475849, "d_evidence": 0.3109463227431266, "d_learning": 0.017173524150268293, "delta": 0.3281198468933949}, {"attempt_id": 11, "task_id": 5, "correct": true, "prior": 0.8454382826475849, "posterior": 0.9609597397315982, "after": 0.9648637657584384, "d_evidence": 0.11552145708401329, "d_learning": 0.003904026026840146, "delta": 0.11942548311085344}], "roles": [{"attempt_id": 1, "task_id": 1, "role": "try"}, {"attempt_id": 2, "task_id": 1, "role": "duplicate"}, {"attempt_id": 3, "task_id": 1, "role": "obs_correct"}, {"attempt_id": 4, "task_id": 1, "role": "after_resolved"}, {"attempt_id": 5, "task_id": 2, "role": "obs_correct"}, {"attempt_id": 6, "task_id": 3, "role": "try"}, {"attempt_id": 7, "task_id": 3, "role": "try"}, {"attempt_id": 8, "task_id": 3, "role": "obs_incorrect"}, {"attempt_id": 9, "task_id": 3, "role": "after_resolved"}, {"attempt_id": 10, "task_id": 4, "role": "obs_correct"}, {"attempt_id": 11, "task_id": 5, "role": "obs_correct"}], "k_tries": 3, "almost_k": 1, "anchor_attempt_id": 11, "first_task_id": 1, "attempt_meta": [{"attempt_id": 1, "created_at": "2026-11-30 10:00:00", "passed": false}, {"attempt_id": 2, "created_at": "2026-11-30 10:01:00", "passed": false}, {"attempt_id": 3, "created_at": "2026-11-30 10:02:00", "passed": true}, {"attempt_id": 4, "created_at": "2026-11-30 10:03:00", "passed": true}, {"attempt_id": 5, "created_at": "2026-11-30 10:04:00", "passed": true}, {"attempt_id": 6, "created_at": "2026-11-30 10:05:00", "passed": false}, {"attempt_id": 7, "created_at": "2026-11-30 10:06:00", "passed": false}, {"attempt_id": 8, "created_at": "2026-11-30 10:07:00", "passed": false}, {"attempt_id": 9, "created_at": "2026-11-30 10:08:00", "passed": true}, {"attempt_id": 10, "created_at": "2026-11-30 10:09:00", "passed": true}, {"attempt_id": 11, "created_at": "2026-11-30 10:10:00", "passed": true}]}}
+E3 student: {"eid": "E3", "audience": "student", "components": [{"kind": "next", "text": "Можна переходити до наступної теми.", "data": {"k": 0, "pool_short": false, "remaining_tasks": 0}}], "labels": ["Опановано"], "record": {"concept_id": "output-and-vars", "estimate": 0.9648637657584384, "threshold": 0.95, "level": "mastered", "k": 0, "level_if_next_wrong": "almost", "largest_change": {"attempt_id": 3, "task_id": 1, "direction": "up"}, "n_solved": 4, "n_failed": 1, "remaining_tasks": 0, "pool_short": false, "params": {"p_l0": 0.2, "p_t": 0.1, "p_g": 0.2, "p_s": 0.1}, "steps": [{"attempt_id": 3, "task_id": 1, "correct": true, "prior": 0.2, "posterior": 0.5294117647058822, "after": 0.5764705882352941, "d_evidence": 0.32941176470588224, "d_learning": 0.04705882352941182, "delta": 0.37647058823529406}, {"attempt_id": 5, "task_id": 2, "correct": true, "prior": 0.5764705882352941, "posterior": 0.8596491228070176, "after": 0.8736842105263158, "d_evidence": 0.2831785345717235, "d_learning": 0.01403508771929829, "delta": 0.2972136222910218}, {"attempt_id": 8, "task_id": 3, "correct": false, "prior": 0.8736842105263158, "posterior": 0.46368715083798895, "after": 0.51731843575419, "d_evidence": -0.4099970596883269, "d_learning": 0.05363128491620106, "delta": -0.35636577477212583}, {"attempt_id": 10, "task_id": 4, "correct": true, "prior": 0.51731843575419, "posterior": 0.8282647584973166, "after": 0.8454382826475849, "d_evidence": 0.3109463227431266, "d_learning": 0.017173524150268293, "delta": 0.3281198468933949}, {"attempt_id": 11, "task_id": 5, "correct": true, "prior": 0.8454382826475849, "posterior": 0.9609597397315982, "after": 0.9648637657584384, "d_evidence": 0.11552145708401329, "d_learning": 0.003904026026840146, "delta": 0.11942548311085344}], "roles": [{"attempt_id": 1, "task_id": 1, "role": "try"}, {"attempt_id": 2, "task_id": 1, "role": "duplicate"}, {"attempt_id": 3, "task_id": 1, "role": "obs_correct"}, {"attempt_id": 4, "task_id": 1, "role": "after_resolved"}, {"attempt_id": 5, "task_id": 2, "role": "obs_correct"}, {"attempt_id": 6, "task_id": 3, "role": "try"}, {"attempt_id": 7, "task_id": 3, "role": "try"}, {"attempt_id": 8, "task_id": 3, "role": "obs_incorrect"}, {"attempt_id": 9, "task_id": 3, "role": "after_resolved"}, {"attempt_id": 10, "task_id": 4, "role": "obs_correct"}, {"attempt_id": 11, "task_id": 5, "role": "obs_correct"}], "k_tries": 3, "almost_k": 1, "anchor_attempt_id": 11, "first_task_id": 1, "attempt_meta": [{"attempt_id": 1, "created_at": "2026-11-30 10:00:00", "passed": false}, {"attempt_id": 2, "created_at": "2026-11-30 10:01:00", "passed": false}, {"attempt_id": 3, "created_at": "2026-11-30 10:02:00", "passed": true}, {"attempt_id": 4, "created_at": "2026-11-30 10:03:00", "passed": true}, {"attempt_id": 5, "created_at": "2026-11-30 10:04:00", "passed": true}, {"attempt_id": 6, "created_at": "2026-11-30 10:05:00", "passed": false}, {"attempt_id": 7, "created_at": "2026-11-30 10:06:00", "passed": false}, {"attempt_id": 8, "created_at": "2026-11-30 10:07:00", "passed": false}, {"attempt_id": 9, "created_at": "2026-11-30 10:08:00", "passed": true}, {"attempt_id": 10, "created_at": "2026-11-30 10:09:00", "passed": true}, {"attempt_id": 11, "created_at": "2026-11-30 10:10:00", "passed": true}]}}
+foils (11,)
+DECISION: {
+ "schema": "decision/1",
+ "config_hash": "ecaa2ede",
+ "anchor_attempt_id": 11,
+ "rule_id": "R-2",
+ "task_id": 6,
+ "concept_id": "input-types",
+ "alternative_task_id": null,
+ "rules_checked": [
+  {
+   "rule_id": "R-T",
+   "applies": false,
+   "reason": "no_override",
+   "detail": {}
+  },
+  {
+   "rule_id": "R-3",
+   "applies": false,
+   "reason": "current_concept_mastered",
+   "detail": {
+    "concept_id": "output-and-vars",
+    "estimate": 0.9648637657584384,
+    "theta": 0.95
+   }
+  },
+  {
+   "rule_id": "R-1",
+   "applies": false,
+   "reason": "current_concept_mastered",
+   "detail": {
+    "concept_id": "output-and-vars",
+    "estimate": 0.9648637657584384,
+    "theta": 0.95
+   }
+  },
+  {
+   "rule_id": "R-2",
+   "applies": true,
+   "reason": "earliest_unmastered_unlocked",
+   "detail": {
+    "concept_id": "input-types",
+    "estimate": 0.2,
+    "prereqs": [
+     "output-and-vars"
+    ],
+    "skipped": [
+     {
+      "concept_id": "output-and-vars",
+      "reason": "concept_mastered"
+     }
+    ]
+   }
+  }
+ ],
+ "estimates": {
+  "output-and-vars": 0.9648637657584384,
+  "input-types": 0.2,
+  "if-else": 0.2,
+  "elif-chains": 0.2,
+  "logic-ops": 0.2,
+  "for-range": 0.2,
+  "accumulators": 0.2,
+  "while-loop": 0.2,
+  "list-iteration": 0.2,
+  "list-filter-sum": 0.2,
+  "list-search": 0.2
+ },
+ "mastered": [
+  "output-and-vars"
+ ],
+ "considered": [
+  6
+ ],
+ "excluded": [
+  {
+   "task_id": 1,
+   "concept_id": "output-and-vars",
+   "reason": "resolved_correct",
+   "detail": {}
+  },
+  {
+   "task_id": 2,
+   "concept_id": "output-and-vars",
+   "reason": "resolved_correct",
+   "detail": {}
+  },
+  {
+   "task_id": 3,
+   "concept_id": "output-and-vars",
+   "reason": "resolved_incorrect",
+   "detail": {}
+  },
+  {
+   "task_id": 4,
+   "concept_id": "output-and-vars",
+   "reason": "resolved_correct",
+   "detail": {}
+  },
+  {
+   "task_id": 5,
+   "concept_id": "output-and-vars",
+   "reason": "resolved_correct",
+   "detail": {}
+  },
+  {
+   "task_id": 7,
+   "concept_id": "input-types",
+   "reason": "later_in_concept",
+   "detail": {
+    "chosen_task_id": 6
+   }
+  },
+  {
+   "task_id": 8,
+   "concept_id": "input-types",
+   "reason": "later_in_concept",
+   "detail": {
+    "chosen_task_id": 6
+   }
+  },
+  {
+   "task_id": 9,
+   "concept_id": "input-types",
+   "reason": "later_in_concept",
+   "detail": {
+    "chosen_task_id": 6
+   }
+  },
+  {
+   "task_id": 10,
+   "concept_id": "input-types",
+   "reason": "later_in_concept",
+   "detail": {
+    "chosen_task_id": 6
+   }
+  },
+  {
+   "task_id": 11,
+   "concept_id": "if-else",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "input-types"
+    ],
+    "estimates": {
+     "input-types": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 12,
+   "concept_id": "if-else",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "input-types"
+    ],
+    "estimates": {
+     "input-types": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 13,
+   "concept_id": "if-else",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "input-types"
+    ],
+    "estimates": {
+     "input-types": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 14,
+   "concept_id": "if-else",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "input-types"
+    ],
+    "estimates": {
+     "input-types": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 15,
+   "concept_id": "if-else",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "input-types"
+    ],
+    "estimates": {
+     "input-types": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 16,
+   "concept_id": "elif-chains",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 17,
+   "concept_id": "elif-chains",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 18,
+   "concept_id": "elif-chains",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 19,
+   "concept_id": "elif-chains",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 20,
+   "concept_id": "elif-chains",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 21,
+   "concept_id": "logic-ops",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 22,
+   "concept_id": "logic-ops",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 23,
+   "concept_id": "logic-ops",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 24,
+   "concept_id": "logic-ops",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 25,
+   "concept_id": "logic-ops",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 26,
+   "concept_id": "for-range",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 27,
+   "concept_id": "for-range",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 28,
+   "concept_id": "for-range",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 29,
+   "concept_id": "for-range",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 30,
+   "concept_id": "for-range",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "if-else"
+    ],
+    "estimates": {
+     "if-else": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 31,
+   "concept_id": "accumulators",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 32,
+   "concept_id": "accumulators",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 33,
+   "concept_id": "accumulators",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 34,
+   "concept_id": "accumulators",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 35,
+   "concept_id": "accumulators",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 36,
+   "concept_id": "while-loop",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators"
+    ],
+    "estimates": {
+     "accumulators": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 37,
+   "concept_id": "while-loop",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators"
+    ],
+    "estimates": {
+     "accumulators": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 38,
+   "concept_id": "while-loop",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators"
+    ],
+    "estimates": {
+     "accumulators": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 39,
+   "concept_id": "while-loop",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators"
+    ],
+    "estimates": {
+     "accumulators": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 40,
+   "concept_id": "while-loop",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators"
+    ],
+    "estimates": {
+     "accumulators": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 41,
+   "concept_id": "list-iteration",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 42,
+   "concept_id": "list-iteration",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 43,
+   "concept_id": "list-iteration",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 44,
+   "concept_id": "list-iteration",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 45,
+   "concept_id": "list-iteration",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "for-range"
+    ],
+    "estimates": {
+     "for-range": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 46,
+   "concept_id": "list-filter-sum",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators",
+     "list-iteration"
+    ],
+    "estimates": {
+     "accumulators": 0.2,
+     "list-iteration": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 47,
+   "concept_id": "list-filter-sum",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators",
+     "list-iteration"
+    ],
+    "estimates": {
+     "accumulators": 0.2,
+     "list-iteration": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 48,
+   "concept_id": "list-filter-sum",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators",
+     "list-iteration"
+    ],
+    "estimates": {
+     "accumulators": 0.2,
+     "list-iteration": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 49,
+   "concept_id": "list-filter-sum",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators",
+     "list-iteration"
+    ],
+    "estimates": {
+     "accumulators": 0.2,
+     "list-iteration": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 50,
+   "concept_id": "list-filter-sum",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "accumulators",
+     "list-iteration"
+    ],
+    "estimates": {
+     "accumulators": 0.2,
+     "list-iteration": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 51,
+   "concept_id": "list-search",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "list-filter-sum"
+    ],
+    "estimates": {
+     "list-filter-sum": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 52,
+   "concept_id": "list-search",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "list-filter-sum"
+    ],
+    "estimates": {
+     "list-filter-sum": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 53,
+   "concept_id": "list-search",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "list-filter-sum"
+    ],
+    "estimates": {
+     "list-filter-sum": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 54,
+   "concept_id": "list-search",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "list-filter-sum"
+    ],
+    "estimates": {
+     "list-filter-sum": 0.2
+    }
+   }
+  },
+  {
+   "task_id": 55,
+   "concept_id": "list-search",
+   "reason": "concept_locked",
+   "detail": {
+    "missing": [
+     "list-filter-sum"
+    ],
+    "estimates": {
+     "list-filter-sum": 0.2
+    }
+   }
+  }
+ ],
+ "tie_break": "in_progress_first,position,id",
+ "flags": [],
+ "params": {
+  "theta": 0.95,
+  "stuck_n": 5
+ }
+}
+E2 student: {
+ "eid": "E2",
+ "audience": "student",
+ "components": [
+  {
+   "kind": "what",
+   "text": "Рекомендоване завдання: «Привітання за іменем».",
+   "data": {
+    "task_id": 6,
+    "rule_id": "R-2"
+   }
+  },
+  {
+   "kind": "why",
+   "text": "Тема «Введення і типи даних» — наступна неопанована в програмі, а все потрібне для неї вже опановано.",
+   "data": {
+    "rule_id": "R-2",
+    "task_reasons": {
+     "6": "Рекомендоване завдання. Тема «Введення і типи даних» — наступна неопанована в програмі, а все потрібне для неї вже опановано.",
+     "1": "Це завдання вже розв’язано.",
+     "2": "Це завдання вже розв’язано.",
+     "3": "Це завдання вже враховано як нерозв’язане, але повернутися до нього можна будь-коли.",
+     "4": "Це завдання вже розв’язано.",
+     "5": "Це завдання вже розв’язано.",
+     "7": "У темі «Введення і типи даних» завдання йдуть по порядку; спершу — «Привітання за іменем».",
+     "8": "У темі «Введення і типи даних» завдання йдуть по порядку; спершу — «Привітання за іменем».",
+     "9": "У темі «Введення і типи даних» завдання йдуть по порядку; спершу — «Привітання за іменем».",
+     "10": "У темі «Введення і типи даних» завдання йдуть по порядку; спершу — «Привітання за іменем».",
+     "11": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.",
+     "12": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.",
+     "13": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.",
+     "14": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.",
+     "15": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.",
+     "16": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.",
+     "17": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.",
+     "18": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.",
+     "19": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.",
+     "20": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.",
+     "21": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.",
+     "22": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.",
+     "23": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.",
+     "24": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.",
+     "25": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.",
+     "26": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.",
+     "27": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.",
+     "28": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.",
+     "29": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.",
+     "30": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.",
+     "31": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.",
+     "32": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.",
+     "33": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.",
+     "34": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.",
+     "35": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.",
+     "36": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.",
+     "37": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.",
+     "38": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.",
+     "39": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.",
+     "40": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.",
+     "41": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.",
+     "42": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.",
+     "43": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.",
+     "44": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.",
+     "45": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.",
+     "46": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.",
+     "47": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.",
+     "48": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.",
+     "49": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.",
+     "50": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.",
+     "51": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.",
+     "52": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.",
+     "53": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.",
+     "54": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.",
+     "55": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї."
+    }
+   }
+  },
+  {
+   "kind": "why_not",
+   "text": "Чому не «Парне чи непарне»? Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.",
+   "data": {
+    "task_id": 11,
+    "reason": "concept_locked"
+   }
+  }
+ ],
+ "labels": [],
+ "record": {
+  "schema": "decision/1",
+  "config_hash": "ecaa2ede",
+  "anchor_attempt_id": 11,
+  "rule_id": "R-2",
+  "task_id": 6,
+  "concept_id": "input-types",
+  "alternative_task_id": null,
+  "rules_checked": [
+   {
+    "rule_id": "R-T",
+    "applies": false,
+    "reason": "no_override",
+    "detail": {}
+   },
+   {
+    "rule_id": "R-3",
+    "applies": false,
+    "reason": "current_concept_mastered",
+    "detail": {
+     "concept_id": "output-and-vars",
+     "estimate": 0.9648637657584384,
+     "theta": 0.95
+    }
+   },
+   {
+    "rule_id": "R-1",
+    "applies": false,
+    "reason": "current_concept_mastered",
+    "detail": {
+     "concept_id": "output-and-vars",
+     "estimate": 0.9648637657584384,
+     "theta": 0.95
+    }
+   },
+   {
+    "rule_id": "R-2",
+    "applies": true,
+    "reason": "earliest_unmastered_unlocked",
+    "detail": {
+     "concept_id": "input-types",
+     "estimate": 0.2,
+     "prereqs": [
+      "output-and-vars"
+     ],
+     "skipped": [
+      {
+       "concept_id": "output-and-vars",
+       "reason": "concept_mastered"
+      }
+     ]
+    }
+   }
+  ],
+  "estimates": {
+   "output-and-vars": 0.9648637657584384,
+   "input-types": 0.2,
+   "if-else": 0.2,
+   "elif-chains": 0.2,
+   "logic-ops": 0.2,
+   "for-range": 0.2,
+   "accumulators": 0.2,
+   "while-loop": 0.2,
+   "list-iteration": 0.2,
+   "list-filter-sum": 0.2,
+   "list-search": 0.2
+  },
+  "mastered": [
+   "output-and-vars"
+  ],
+  "considered": [
+   6
+  ],
+  "excluded": [
+   {
+    "task_id": 1,
+    "concept_id": "output-and-vars",
+    "reason": "resolved_correct",
+    "detail": {}
+   },
+   {
+    "task_id": 2,
+    "concept_id": "output-and-vars",
+    "reason": "resolved_correct",
+    "detail": {}
+   },
+   {
+    "task_id": 3,
+    "concept_id": "output-and-vars",
+    "reason": "resolved_incorrect",
+    "detail": {}
+   },
+   {
+    "task_id": 4,
+    "concept_id": "output-and-vars",
+    "reason": "resolved_correct",
+    "detail": {}
+   },
+   {
+    "task_id": 5,
+    "concept_id": "output-and-vars",
+    "reason": "resolved_correct",
+    "detail": {}
+   },
+   {
+    "task_id": 7,
+    "concept_id": "input-types",
+    "reason": "later_in_concept",
+    "detail": {
+     "chosen_task_id": 6
+    }
+   },
+   {
+    "task_id": 8,
+    "concept_id": "input-types",
+    "reason": "later_in_concept",
+    "detail": {
+     "chosen_task_id": 6
+    }
+   },
+   {
+    "task_id": 9,
+    "concept_id": "input-types",
+    "reason": "later_in_concept",
+    "detail": {
+     "chosen_task_id": 6
+    }
+   },
+   {
+    "task_id": 10,
+    "concept_id": "input-types",
+    "reason": "later_in_concept",
+    "detail": {
+     "chosen_task_id": 6
+    }
+   },
+   {
+    "task_id": 11,
+    "concept_id": "if-else",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "input-types"
+     ],
+     "estimates": {
+      "input-types": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 12,
+    "concept_id": "if-else",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "input-types"
+     ],
+     "estimates": {
+      "input-types": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 13,
+    "concept_id": "if-else",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "input-types"
+     ],
+     "estimates": {
+      "input-types": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 14,
+    "concept_id": "if-else",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "input-types"
+     ],
+     "estimates": {
+      "input-types": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 15,
+    "concept_id": "if-else",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "input-types"
+     ],
+     "estimates": {
+      "input-types": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 16,
+    "concept_id": "elif-chains",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 17,
+    "concept_id": "elif-chains",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 18,
+    "concept_id": "elif-chains",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 19,
+    "concept_id": "elif-chains",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 20,
+    "concept_id": "elif-chains",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 21,
+    "concept_id": "logic-ops",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 22,
+    "concept_id": "logic-ops",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 23,
+    "concept_id": "logic-ops",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 24,
+    "concept_id": "logic-ops",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 25,
+    "concept_id": "logic-ops",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 26,
+    "concept_id": "for-range",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 27,
+    "concept_id": "for-range",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 28,
+    "concept_id": "for-range",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 29,
+    "concept_id": "for-range",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 30,
+    "concept_id": "for-range",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "if-else"
+     ],
+     "estimates": {
+      "if-else": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 31,
+    "concept_id": "accumulators",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 32,
+    "concept_id": "accumulators",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 33,
+    "concept_id": "accumulators",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 34,
+    "concept_id": "accumulators",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 35,
+    "concept_id": "accumulators",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 36,
+    "concept_id": "while-loop",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators"
+     ],
+     "estimates": {
+      "accumulators": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 37,
+    "concept_id": "while-loop",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators"
+     ],
+     "estimates": {
+      "accumulators": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 38,
+    "concept_id": "while-loop",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators"
+     ],
+     "estimates": {
+      "accumulators": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 39,
+    "concept_id": "while-loop",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators"
+     ],
+     "estimates": {
+      "accumulators": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 40,
+    "concept_id": "while-loop",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators"
+     ],
+     "estimates": {
+      "accumulators": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 41,
+    "concept_id": "list-iteration",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 42,
+    "concept_id": "list-iteration",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 43,
+    "concept_id": "list-iteration",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 44,
+    "concept_id": "list-iteration",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 45,
+    "concept_id": "list-iteration",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "for-range"
+     ],
+     "estimates": {
+      "for-range": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 46,
+    "concept_id": "list-filter-sum",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators",
+      "list-iteration"
+     ],
+     "estimates": {
+      "accumulators": 0.2,
+      "list-iteration": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 47,
+    "concept_id": "list-filter-sum",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators",
+      "list-iteration"
+     ],
+     "estimates": {
+      "accumulators": 0.2,
+      "list-iteration": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 48,
+    "concept_id": "list-filter-sum",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators",
+      "list-iteration"
+     ],
+     "estimates": {
+      "accumulators": 0.2,
+      "list-iteration": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 49,
+    "concept_id": "list-filter-sum",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators",
+      "list-iteration"
+     ],
+     "estimates": {
+      "accumulators": 0.2,
+      "list-iteration": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 50,
+    "concept_id": "list-filter-sum",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "accumulators",
+      "list-iteration"
+     ],
+     "estimates": {
+      "accumulators": 0.2,
+      "list-iteration": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 51,
+    "concept_id": "list-search",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "list-filter-sum"
+     ],
+     "estimates": {
+      "list-filter-sum": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 52,
+    "concept_id": "list-search",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "list-filter-sum"
+     ],
+     "estimates": {
+      "list-filter-sum": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 53,
+    "concept_id": "list-search",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "list-filter-sum"
+     ],
+     "estimates": {
+      "list-filter-sum": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 54,
+    "concept_id": "list-search",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "list-filter-sum"
+     ],
+     "estimates": {
+      "list-filter-sum": 0.2
+     }
+    }
+   },
+   {
+    "task_id": 55,
+    "concept_id": "list-search",
+    "reason": "concept_locked",
+    "detail": {
+     "missing": [
+      "list-filter-sum"
+     ],
+     "estimates": {
+      "list-filter-sum": 0.2
+     }
+    }
+   }
+  ],
+  "tie_break": "in_progress_first,position,id",
+  "flags": [],
+  "params": {
+   "theta": 0.95,
+   "stuck_n": 5
+  }
+ }
+}
+task_reasons: {"6": "Рекомендоване завдання. Тема «Введення і типи даних» — наступна неопанована в програмі, а все потрібне для неї вже опановано.", "1": "Це завдання вже розв’язано.", "2": "Це завдання вже розв’язано.", "3": "Це завдання вже враховано як нерозв’язане, але повернутися до нього можна будь-коли.", "4": "Це завдання вже розв’язано.", "5": "Це завдання вже розв’язано.", "7": "У темі «Введення і типи даних» завдання йдуть по порядку; спершу — «Привітання за іменем».", "8": "У темі «Введення і типи даних» завдання йдуть по порядку; спершу — «Привітання за іменем».", "9": "У темі «Введення і типи даних» завдання йдуть по порядку; спершу — «Привітання за іменем».", "10": "У темі «Введення і типи даних» завдання йдуть по порядку; спершу — «Привітання за іменем».", "11": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.", "12": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.", "13": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.", "14": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.", "15": "Спершу варто опанувати тему «Введення і типи даних», бо «Розгалуження if та else» спирається на неї.", "16": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.", "17": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.", "18": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.", "19": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.", "20": "Спершу варто опанувати тему «Розгалуження if та else», бо «Кілька гілок з elif» спирається на неї.", "21": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.", "22": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.", "23": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.", "24": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.", "25": "Спершу варто опанувати тему «Розгалуження if та else», бо «Складені умови» спирається на неї.", "26": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.", "27": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.", "28": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.", "29": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.", "30": "Спершу варто опанувати тему «Розгалуження if та else», бо «Цикл for і range» спирається на неї.", "31": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.", "32": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.", "33": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.", "34": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.", "35": "Спершу варто опанувати тему «Цикл for і range», бо «Сума й лічильник у циклі» спирається на неї.", "36": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.", "37": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.", "38": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.", "39": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.", "40": "Спершу варто опанувати тему «Сума й лічильник у циклі», бо «Цикл while» спирається на неї.", "41": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.", "42": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.", "43": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.", "44": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.", "45": "Спершу варто опанувати тему «Цикл for і range», бо «Список і його елементи» спирається на неї.", "46": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.", "47": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.", "48": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.", "49": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.", "50": "Спершу варто опанувати теми «Сума й лічильник у циклі» і «Список і його елементи», бо «Відбір і підсумки» спирається на них.", "51": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.", "52": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.", "53": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.", "54": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї.", "55": "Спершу варто опанувати тему «Відбір і підсумки», бо «Пошук і впорядкування» спирається на неї."}

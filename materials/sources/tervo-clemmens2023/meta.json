@@ -1,0 +1,68 @@
+{
+  "key": "tervo-clemmens2023",
+  "type": "article",
+  "title": "A canonical trajectory of executive function maturation from adolescence to adulthood",
+  "authors": [
+    {
+      "family": "Tervo-Clemmens",
+      "given": "Brenden"
+    },
+    {
+      "family": "Calabro",
+      "given": "Finnegan J."
+    },
+    {
+      "family": "Parr",
+      "given": "Ashley C."
+    },
+    {
+      "family": "Fedor",
+      "given": "Jennifer"
+    },
+    {
+      "family": "Foran",
+      "given": "William"
+    },
+    {
+      "family": "Luna",
+      "given": "Beatriz"
+    }
+  ],
+  "year": 2023,
+  "container": "Nature Communications",
+  "volume": "14",
+  "issue": "1",
+  "pages": "",
+  "publisher": "Springer Science and Business Media LLC",
+  "doi": "10.1038/s41467-023-42540-8",
+  "url": "https://doi.org/10.1038/s41467-023-42540-8",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "age-novice",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; oa-pdf https://www.nature.com/articles/s41467-023-42540-8.pdf (publishedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "0674421f15553b5304972a3a31baa04ce11c7fd5c22c04526be1d7f9145d48a8",
+      "size": 1447766
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:45+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "article_number": "6922"
+}

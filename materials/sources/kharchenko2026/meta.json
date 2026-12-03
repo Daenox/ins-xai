@@ -1,0 +1,50 @@
+{
+  "key": "kharchenko2026",
+  "type": "article",
+  "title": "Teaching web design in secondary schools through HTML and CSS: A systematic synthesis of research evidence and pedagogical implications",
+  "authors": [
+    {
+      "family": "Kharchenko",
+      "given": "Oleksandr Ye."
+    },
+    {
+      "family": "Semerikov",
+      "given": "Serhiy O."
+    }
+  ],
+  "year": 2026,
+  "container": "Educational Dimension",
+  "volume": "14",
+  "issue": "",
+  "pages": "374-388",
+  "publisher": "Kryvyi Rih State Pedagogical University",
+  "doi": "10.31812/ed.1061",
+  "url": "https://doi.org/10.31812/ed.1061",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "self",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; local file ED_KharchenkoSemerikov.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "a15c1acebc39c8bc91788ffa0eb2c18d10b8c198914aba0ee25b1e01c03afd0e",
+      "size": 358401
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:07+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

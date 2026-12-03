@@ -1,0 +1,14 @@
+{
+  "url": "https://osvita.ua/doc/files/news/976/97692/6a832ee44da33412910017.pdf",
+  "final_url": "https://osvita.ua/doc/files/news/976/97692/6a832ee44da33412910017.pdf",
+  "title": "",
+  "accessed": "2026-11-26",
+  "how_obtained": "playwright-headless:pdf",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "file.pdf": {
+      "sha256": "b328121b47f2d1d75c32f7d8d8594dc686abd6da88eb8882119e9ea0c46f0576",
+      "bytes": 1249301
+    }
+  }
+}

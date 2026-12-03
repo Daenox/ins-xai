@@ -1,0 +1,52 @@
+{
+  "key": "dalkey1962",
+  "type": "report",
+  "title": "An Experimental Application of the Delphi Method to the Use of Experts",
+  "authors": [
+    {
+      "family": "Dalkey",
+      "given": "Norman"
+    },
+    {
+      "family": "Helmer",
+      "given": "Olaf"
+    }
+  ],
+  "year": 1962,
+  "container": "",
+  "volume": "",
+  "issue": "RM-727/1-ABRIDGED",
+  "pages": "",
+  "publisher": "RAND Corporation",
+  "doi": "",
+  "url": "https://www.rand.org/pubs/research_memoranda/RM727z1.html",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "RAND PDF https://www.rand.org/content/dam/rand/pubs/research_memoranda/2009/RM727.1.pdf (scan, 27 PDF pp.; landing https://www.rand.org/pubs/research_memoranda/RM727z1.html, 2026-11-29), OCR text layer added with scripts/docs/ocr_pdf.py (ocrmypdf+Tesseract eng); title, number RM-727/1-ABRIDGED, date July 1962, authors 'Norman Dalkey and Olaf Helmer' and publisher from the title page; RAND catalogue lists the second author as 'Olaf Helmer-Hirschberg'; landing snapshot snapshot/landing.html (curl, 2026-11-29); 2026-12-02 (bib-r1, R1-038): place «Santa Monica, CA» from the title page of file.pdf («THE RAND CORPORATION · SANTA MONICA · CALIFORNIA»)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "532a60b9e56a2e1aa00a8179f527c6a90ea392eb23b364c60293e942e5d001c9",
+      "size": 2210822
+    },
+    {
+      "name": "snapshot/landing.html",
+      "sha256": "a429f35bb238b8617a4d26cddc64bc82bc898b866dbab6cb4a911a431c9f0384",
+      "size": 27775
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:46+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "place": "Santa Monica, CA"
+}

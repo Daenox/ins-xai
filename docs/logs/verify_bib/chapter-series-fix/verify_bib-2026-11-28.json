@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-28",
+  "verified": [
+    "baker2008",
+    "barria-pineda2021",
+    "beck2013",
+    "bull2010"
+  ],
+  "failed": [],
+  "results": {
+    "baker2008": {
+      "checked_at": "2026-11-28T20:05:18+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'Lecture notes in computer science' (venue/series name, not checked)"
+      ]
+    },
+    "barria-pineda2021": {
+      "checked_at": "2026-11-28T20:05:19+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'Lecture notes in computer science' (venue/series name, not checked)"
+      ]
+    },
+    "beck2013": {
+      "checked_at": "2026-11-28T20:05:20+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'Lecture notes in computer science' (venue/series name, not checked)"
+      ]
+    },
+    "bull2010": {
+      "checked_at": "2026-11-28T20:05:21+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'Studies in computational intelligence' (venue/series name, not checked)"
+      ]
+    }
+  }
+}

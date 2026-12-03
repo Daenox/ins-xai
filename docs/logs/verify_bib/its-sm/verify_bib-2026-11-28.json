@@ -1,0 +1,205 @@
+{
+  "date": "2026-11-28",
+  "verified": [
+    "abdelrahman2023",
+    "aleven2016",
+    "baker2008",
+    "beck2013",
+    "corbett1995",
+    "crow2018",
+    "doignon1999",
+    "khajah2016",
+    "kulik2016",
+    "pelanek2016",
+    "pelanek2017",
+    "piech2015",
+    "vanlehn2011"
+  ],
+  "failed": [],
+  "results": {
+    "abdelrahman2023": {
+      "checked_at": "2026-11-28T20:13:28+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "aleven2016": {
+      "checked_at": "2026-11-28T20:13:29+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "baker2008": {
+      "checked_at": "2026-11-28T20:13:29+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'Lecture notes in computer science' (venue/series name, not checked)"
+      ]
+    },
+    "beck2013": {
+      "checked_at": "2026-11-28T20:13:30+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'Lecture notes in computer science' (venue/series name, not checked)"
+      ]
+    },
+    "corbett1995": {
+      "checked_at": "2026-11-28T20:13:31+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "crow2018": {
+      "checked_at": "2026-11-28T20:13:32+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "container differs in openalex: 'Australasian Computing Education Conference' (venue/series name, not checked)"
+      ]
+    },
+    "doignon1999": {
+      "checked_at": "2026-11-28T20:13:33+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "khajah2016": {
+      "checked_at": "2026-11-28T20:13:34+00:00",
+      "source": "arxiv",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": [
+        "arXiv comment: 8 pages, 2 figures"
+      ]
+    },
+    "kulik2016": {
+      "checked_at": "2026-11-28T20:13:34+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "pelanek2016": {
+      "checked_at": "2026-11-28T20:13:35+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "pelanek2017": {
+      "checked_at": "2026-11-28T20:13:36+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "piech2015": {
+      "checked_at": "2026-11-28T20:13:37+00:00",
+      "source": "arxiv",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "vanlehn2011": {
+      "checked_at": "2026-11-28T20:13:37+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    }
+  }
+}

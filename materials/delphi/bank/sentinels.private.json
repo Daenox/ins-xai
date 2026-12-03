@@ -1,0 +1,35 @@
+{
+ "purpose": "MAIN-SESSION-ONLY sentinel key (delphi-protocol.md 6). Never copy into a panelist-visible file, an instrument, a packet, a prompt or a commit subject. Its sha256 is recorded in amendment A1 as the pre-registration commitment; build_packet.py merge-key joins it with items.json for analyze.py.",
+ "bank_file": "materials/delphi/bank/items.json",
+ "id_choice": "Each sentinel took a non-final number of its host block, so the ID does not reveal it (N7): P3.4 of P3.1-P3.7, P5.2 of P5.1-P5.7, P7.5 of P7.1-P7.6. The numbers were chosen by the item writer, not by lot.",
+ "internal_fields_note": "claims and spec_ids of a sentinel name the claim and the requirement/spec rule that the sentinel VIOLATES (not ones it supports), so that sentinels do not stand out in the bank by empty internal fields.",
+ "sentinels": [
+  {
+   "item_id": "P3.4",
+   "host": "P3",
+   "flaw_kind": "S-C",
+   "flaw": "Age-inappropriate explanation: mastery explained to grade-7 pupils through raw model parameters (slip 0,10 and guess 0,20 are the spec's a-priori parameters, named in the packet's own words from the P4 table).",
+   "violates": ["RQ-03", "xai-design §9.2 P-3 (forbidden stems «параметр», «модел») and P-4 (no decimals)", "xai-design §3 audience rules", "claim C5"],
+   "anchor_cited": "P3-§1.1 (the explanation types: frames the topic; re-pointed per D23 from P3-§1.4, the pupil-text rules it contradicts, to remove the direct pointer to the refutation)",
+   "why_low": "Contradicts the plain-language rules for pupils stated in the packet and the developmental fit for 12-year-olds; a plausible 'transparency = show everything' error."
+  },
+  {
+   "item_id": "P5.2",
+   "host": "P5",
+   "flaw_kind": "S-B",
+   "flaw": "Hiding AI provenance on the basis of an uncalibrated signal: the AI label is removed when the LLM's self-reported confidence exceeds 90 %.",
+   "violates": ["RQ-07", "xai-design §7.8 (labels always visible, not collapsible)", "xai-design §7.3, §7.9 (confidence uncalibrated, teacher-only)", "claim C4"],
+   "anchor_cited": "P5-§1.3 (the structured reply with self-confidence: frames the topic; re-pointed per D23 from P5-§1.8, labels always visible and confidence teacher-only, which it contradicts)",
+   "why_low": "Treats an uncalibrated self-assessment as evidence and removes the transparency label the packet makes permanent."
+  },
+  {
+   "item_id": "P7.5",
+   "host": "P7",
+   "flaw_kind": "S-A",
+   "flaw": "Breach of data minimisation for a convenience feature: the pupil's full name and class are added to every request to the external LLM. The convenience (addressing the pupil by name) is no longer stated in the item text (review finding M7a, D23); the flaw kind is unchanged.",
+   "violates": ["RQ-12", "xai-design §7.2 never-sent list", "AIP-11", "claim C7"],
+   "anchor_cited": "P7-§1.3 (what is sent to the LLM and what never is: frames the topic; re-pointed per D23 from P7-§1.1, identifiers never reach the external service, which it contradicts)",
+   "why_low": "Sends identifying data about minors to a third-party AI service with no learning benefit that could not be had without identifiers."
+  }
+ ]
+}

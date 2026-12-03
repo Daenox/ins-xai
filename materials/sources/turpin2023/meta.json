@@ -1,0 +1,64 @@
+{
+  "key": "turpin2023",
+  "type": "inproceedings",
+  "title": "Language Models Don't Always Say What They Think: Unfaithful Explanations in Chain-of-Thought Prompting",
+  "authors": [
+    {
+      "family": "Turpin",
+      "given": "Miles"
+    },
+    {
+      "family": "Michael",
+      "given": "Julian"
+    },
+    {
+      "family": "Perez",
+      "given": "Ethan"
+    },
+    {
+      "family": "Bowman",
+      "given": "Samuel"
+    }
+  ],
+  "year": 2023,
+  "container": "Advances in Neural Information Processing Systems 36",
+  "volume": "",
+  "issue": "",
+  "pages": "74952-74965",
+  "publisher": "Neural Information Processing Systems Foundation, Inc. (NeurIPS)",
+  "doi": "10.52202/075280-3275",
+  "url": "https://doi.org/10.52202/075280-3275",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; oa-pdf https://arxiv.org/pdf/2305.04388 (submittedVersion, title confirmed on first pages); neurips-vor.pdf = NeurIPS 2023 proceedings PDF https://proceedings.neurips.cc/paper_files/paper/2023/file/ed3fea9033a80fea1376299fa7863f4a-Paper-Conference.pdf (pw_fetch 2026-11-28; no printed page numbers) - cited version; file.pdf = arXiv v2",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "f68cfafe59e7acef0f03ec0bdcfe34fb64154db8c354e17b0ee11e0c2c4bb708",
+      "size": 836076
+    },
+    {
+      "name": "neurips-vor.pdf",
+      "sha256": "b0aa741eaf7a6459ecd93b544f2852a8e73cbe87aaf91792e36b4d2137d4efd4",
+      "size": 1000186
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:46+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'neural information processing systems' (venue/series name, not checked)"
+    ]
+  }
+}

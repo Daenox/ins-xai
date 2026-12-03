@@ -1,0 +1,57 @@
+{
+  "key": "doignon1999",
+  "type": "book",
+  "title": "Knowledge Spaces",
+  "authors": [
+    {
+      "family": "Doignon",
+      "given": "Jean-Paul"
+    },
+    {
+      "family": "Falmagne",
+      "given": "Jean-Claude"
+    }
+  ],
+  "year": 1999,
+  "container": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "Springer Berlin Heidelberg",
+  "doi": "10.1007/978-3-642-58625-5",
+  "url": "https://doi.org/10.1007/978-3-642-58625-5",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "its-sm",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1007/978-3-642-58625-5 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "8583c9394373a3c55ccf8f489acc9d47df4fefa769b0e62770fbe44368fd8bf0",
+      "size": 323774
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "5ec2c2c34f1db4e0e2294977f1b946000fdfe7f4a5877429b4524f8a90fad907",
+      "size": 677805
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "6719a9691679580033145c6c7330012710a18564ccfc7b485fd783434b51190a",
+      "size": 6661
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:50+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

@@ -1,0 +1,14 @@
+\babel@toc {ukrainian}{}\relax
+\contentsline {chapter}{\MakeUppercase []{Перелік умовних скорочень}}{3}{section*.3}%
+\contentsline {chapter}{\MakeUppercase []{Вступ}}{4}{section*.4}%
+\contentsline {chapter}{\numberline {1}\MakeUppercase []{Огляд}}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Огляд джерел}{5}{section.1.1}%
+\contentsline {section}{Висновки до розділу~1}{6}{section*.6}%
+\contentsline {chapter}{\numberline {2}\MakeUppercase []{Прототип}}{7}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Реалізація}{7}{section.2.1}%
+\contentsline {section}{Висновки до розділу~2}{7}{section*.8}%
+\contentsline {chapter}{\MakeUppercase []{Висновки}}{8}{section*.9}%
+\contentsline {chapter}{\MakeUppercase []{Список використаної літератури}}{9}{section*.10}%
+\contentsline {chapter}{ДОДАТКИ}{10}{section*.11}%
+\contentsline {chapter}{\numberline {А}Публікації здобувача}{10}{chapter.appx.1}%
+\contentsline {chapter}{\numberline {Б}Використання штучного інтелекту}{11}{chapter.appx.2}%

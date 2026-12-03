@@ -1,0 +1,14 @@
+{
+  "url": "https://osvita.ua/doc/files/news/899/89963/Nakaz_MON_1090_vid_06_09_2023_GRIF_MNP_7.pdf",
+  "final_url": "https://osvita.ua/doc/files/news/899/89963/Nakaz_MON_1090_vid_06_09_2023_GRIF_MNP_7.pdf",
+  "title": "",
+  "accessed": "2026-11-26",
+  "how_obtained": "playwright-headless:pdf",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "file.pdf": {
+      "sha256": "1a9d14b95064246898668152f1bd725c19387ad70f2af665affbfb3710f10e92",
+      "bytes": 385477
+    }
+  }
+}

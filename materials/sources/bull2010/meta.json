@@ -1,0 +1,67 @@
+{
+  "key": "bull2010",
+  "type": "incollection",
+  "title": "Open Learner Models",
+  "authors": [
+    {
+      "family": "Bull",
+      "given": "Susan"
+    },
+    {
+      "family": "Kay",
+      "given": "Judy"
+    }
+  ],
+  "year": 2010,
+  "container": "Advances in Intelligent Tutoring Systems",
+  "volume": "",
+  "issue": "",
+  "pages": "301-322",
+  "publisher": "Springer Berlin Heidelberg",
+  "doi": "10.1007/978-3-642-14363-2_15",
+  "url": "https://doi.org/10.1007/978-3-642-14363-2_15",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xaied",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; no OA PDF found (closed); landing page re-fetched 2026-11-28 with scripts/fetch/pw_fetch.py --wait-selector #Abs1-content (abstract visible; first snapshot was a cookie banner)",
+  "files": [
+    {
+      "name": "snapshot/fetch_meta.json",
+      "sha256": "56d6556f43d75473b275755e995cecd8aaf3de57aadd3dc8fcc1d37b5453dc15",
+      "size": 849
+    },
+    {
+      "name": "snapshot/page.html",
+      "sha256": "b9f736d0719bb1b4614a6898ce88a1c9157fac2d4e6e1348194a7325f825a451",
+      "size": 431330
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "8c6c7ec61238fc311b35f8f374f550b7061c5187e1170982a687de193d966284",
+      "size": 1859855
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "a4385f9c4e07a1a1075d1f245d5b906bfeecd744f80fe18a89cb531562b4fa06",
+      "size": 18973
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:41+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'Studies in computational intelligence' (venue/series name, not checked)"
+    ]
+  },
+  "series": "Studies in Computational Intelligence"
+}

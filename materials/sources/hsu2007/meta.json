@@ -1,0 +1,67 @@
+{
+  "key": "hsu2007",
+  "type": "article",
+  "title": "The Delphi Technique: Making Sense of Consensus",
+  "authors": [
+    {
+      "family": "Hsu",
+      "given": "Chia-Chien"
+    },
+    {
+      "family": "Sandford",
+      "given": "Brian A."
+    }
+  ],
+  "year": 2007,
+  "container": "Practical assessment, research & evaluation",
+  "volume": "12",
+  "issue": "10",
+  "pages": "1-8",
+  "publisher": "",
+  "doi": "10.7275/pdz9-th90",
+  "url": "https://doi.org/10.7275/pdz9-th90",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "openalex-api; no OA PDF found, landing-page snapshot of https://doi.org/10.7275/pdz9-th90 (playwright-headless); publisher PDF (VoR, PARE 12(10), 8 pp.) from https://scholarworks.umass.edu/server/api/core/bitstreams/6730fad9-2bb0-403a-8f30-40a6f1cd6cf8/content (2026-11-29); identical sha256 to Wayback copy of https://pareonline.net/pdf/v12n10.pdf; pages 1-8 taken from the printed page numbers of the stored VoR PDF (registries give none)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "a5c17833496eb7c75f50460a718700071bf36a26f9e9035fba2282ce01dc86f9",
+      "size": 80031
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "395a98f0ce4f202be7a06f3a3596093ea161c4cedd7928df9b7f9e7f7cc4d05a",
+      "size": 218067
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "cf7918ef05b1f33da8c4639f30e233f3281316180855265048cfa8f37e7a0f7c",
+      "size": 2331
+    },
+    {
+      "name": "file.pdf",
+      "sha256": "49eba1d71b0f1239bbe914ac102ca655ccf031277ab93894c2168ef5d3841581",
+      "size": 186762
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:59+00:00",
+    "source": "openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container"
+    ],
+    "mismatches": [],
+    "flags": [
+      "DOI not found in Crossref"
+    ]
+  },
+  "article_number": "10",
+  "openalex_id": "https://openalex.org/W2583504027"
+}

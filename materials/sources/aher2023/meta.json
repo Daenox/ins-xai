@@ -1,0 +1,55 @@
+{
+  "key": "aher2023",
+  "type": "inproceedings",
+  "title": "Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies",
+  "authors": [
+    {
+      "family": "Aher",
+      "given": "Gati V."
+    },
+    {
+      "family": "Arriaga",
+      "given": "Rosa I."
+    },
+    {
+      "family": "Kalai",
+      "given": "Adam Tauman"
+    }
+  ],
+  "year": 2023,
+  "container": "Proceedings of the 40th International Conference on Machine Learning",
+  "volume": "202",
+  "issue": "",
+  "pages": "337-371",
+  "publisher": "PMLR",
+  "doi": "",
+  "url": "https://proceedings.mlr.press/v202/aher23a.html",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "PMLR landing https://proceedings.mlr.press/v202/aher23a.html (BibTeX: booktitle, volume 202, pages 337-371, publisher PMLR, series Proceedings of Machine Learning Research, editors Krause et al.) and PDF https://proceedings.mlr.press/v202/aher23a/aher23a.pdf (curl, 2026-11-29); author given name 'Gati V' in PMLR BibTeX; landing snapshot/landing.html",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "34ac40e9e779cb564038ab5e8e8393c975a2f942cc94b901d25f261739499a7e",
+      "size": 3860576
+    },
+    {
+      "name": "snapshot/landing.html",
+      "sha256": "904320d35306a5f3becfd7418412bf50646dce87d1df3197eaa28f5e320535c1",
+      "size": 15683
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:29+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

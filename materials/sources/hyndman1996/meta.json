@@ -1,0 +1,66 @@
+{
+  "key": "hyndman1996",
+  "type": "article",
+  "title": "Sample Quantiles in Statistical Packages",
+  "authors": [
+    {
+      "family": "Hyndman",
+      "given": "Rob J."
+    },
+    {
+      "family": "Fan",
+      "given": "Yanan"
+    }
+  ],
+  "year": 1996,
+  "container": "The American Statistician",
+  "volume": "50",
+  "issue": "4",
+  "pages": "361-365",
+  "publisher": "Informa UK Limited",
+  "doi": "10.1080/00031305.1996.10473566",
+  "url": "https://doi.org/10.1080/00031305.1996.10473566",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-30",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1080/00031305.1996.10473566 (playwright-headless); VoR scan (The American Statistician 50(4):361-365) from the first author's site https://robjhyndman.com/papers/sample_quantiles.pdf (curl, 2026-11-30); OCR text layer added with scripts/docs/ocr_pdf.py (eng); formulas checked against page images",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "bb1c1c98426a718f22145d5ba08eaa94a85482c15eae09a1de4aabbbe9903818",
+      "size": 45350
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "b9f3f947843563b9c8f8266f71db260085a553168e613148cdb156d5630b42c6",
+      "size": 25375
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "3229f83b23237e30d89d3e3e3507e73ec40f7e6e2e8808d832149b53da38088d",
+      "size": 473
+    },
+    {
+      "name": "file.pdf",
+      "sha256": "ad0d822cad54063679e361ac65c96b61340bffec9883728416ea147b07cbf72b",
+      "size": 852291
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:00+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

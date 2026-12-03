@@ -1,0 +1,14 @@
+{
+  "url": "https://osvita.ua/doc/files/news/901/90145/Informatyka_7-9_kl_Zavadskyy_ta_in_16_08.pdf",
+  "final_url": "https://osvita.ua/doc/files/news/901/90145/Informatyka_7-9_kl_Zavadskyy_ta_in_16_08.pdf",
+  "title": "",
+  "accessed": "2026-11-26",
+  "how_obtained": "playwright-headless:pdf",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "file.pdf": {
+      "sha256": "94f8afb5d01aae6c7a378fd7f6cb68abbaea5ff455a18a755ad49755efda9e21",
+      "bytes": 487535
+    }
+  }
+}

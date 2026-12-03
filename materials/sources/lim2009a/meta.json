@@ -1,0 +1,70 @@
+{
+  "key": "lim2009a",
+  "type": "inproceedings",
+  "title": "Why and why not explanations improve the intelligibility of context-aware intelligent systems",
+  "authors": [
+    {
+      "family": "Lim",
+      "given": "Brian Y."
+    },
+    {
+      "family": "Dey",
+      "given": "Anind K."
+    },
+    {
+      "family": "Avrahami",
+      "given": "Daniel"
+    }
+  ],
+  "year": 2009,
+  "container": "Proceedings of the SIGCHI Conference on Human Factors in Computing Systems",
+  "volume": "",
+  "issue": "",
+  "pages": "2119-2128",
+  "publisher": "ACM",
+  "doi": "10.1145/1518701.1519023",
+  "url": "https://doi.org/10.1145/1518701.1519023",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1145/1518701.1519023 (playwright-headless); author copy of camera-ready (ACM copyright block, no printed page numbers) https://www.cs.cmu.edu/~byl/publications/lim_chi09.pdf (pw_fetch 2026-11-27; linked from https://www.cs.cmu.edu/~byl/intelligibility.html)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "b579967dafdf802dfc0a989af195fee868e975322e695ba481572d2bda8063d7",
+      "size": 958533
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "74313c7065f468110f98f272519ac90cd321e2a7dd3b6d926b3c93a8c2d18a1e",
+      "size": 833330
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "3e686ceeb56797f1de459b3ed8c3b7d5d488672dde1e191a8ca0e69818782bce",
+      "size": 9681
+    },
+    {
+      "name": "file.pdf",
+      "sha256": "5dd155011186da5fca73c85b59439f7793df61657014ab6c4e5a8d944097b16b",
+      "size": 392775
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:16+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'CHI Conference on Human Factors in Computing Systems' (venue/series name, not checked)"
+    ]
+  }
+}

@@ -1,0 +1,448 @@
+{% extends "base.html" %}
+{% block title %}{{ topic.title }}{% endblock %}
+
+{% block content %}
+<div class="mb-4 flex flex-wrap items-baseline gap-3">
+    <a href="{{ url_for('student') }}" class="text-indigo-600 hover:underline text-sm">← Мої курси</a>
+    <h1 class="text-2xl font-bold">{{ topic.title }}</h1>
+    <span id="courseProgress" class="text-sm text-slate-500">
+        {{ tasks | selectattr('id', 'in', done) | list | length }} з {{ tasks | length }} завдань виконано
+    </span>
+</div>
+
+{% if not task %}
+    <div class="bg-white rounded-lg shadow p-6 text-slate-500">У цьому курсі ще немає завдань.</div>
+{% else %}
+
+<!-- Список завдань курсу: статус (✓ розв’язано, ✗ враховано як нерозв’язане, … розпочато) і причина з рішення E2 -->
+<nav class="flex flex-wrap gap-2 mb-2">
+    {% for t in tasks %}
+    {% set st = status[t.id] %}
+    <span class="inline-flex items-center gap-1">
+        <a href="{{ url_for('course', topic_id=topic.id, task=t.id) }}" id="tab-{{ t.id }}" title="{{ reasons.get(t.id, '') }}"
+           class="px-3 py-1 rounded-full text-sm border
+                  {% if t.id == task.id %}bg-indigo-600 text-white border-indigo-600
+                  {% elif st == 'solved' %}bg-emerald-50 border-emerald-300 text-emerald-800
+                  {% elif st == 'failed_out' %}bg-rose-50 border-rose-300 text-rose-800
+                  {% else %}bg-white hover:bg-slate-50{% endif %}">{% if icons[st] %}{{ icons[st] }} {% endif %}{{ loop.index }}. {{ t.title }}</a>
+        {% if reasons.get(t.id) %}
+        <button type="button" class="reasonBtn text-xs text-indigo-700 border rounded-full w-5 h-5 leading-4"
+                data-reason="{{ reasons[t.id] }}" aria-label="Чому система так радить?">?</button>
+        {% endif %}
+    </span>
+    {% endfor %}
+</nav>
+<p id="reasonBox" class="text-sm text-slate-600 mb-4 min-h-[1.25rem]"></p>
+
+<div class="grid lg:grid-cols-5 gap-6">
+
+    <!-- Робоча область -->
+    <section class="lg:col-span-3 bg-white rounded-lg shadow p-5 flex flex-col gap-3">
+        <div>
+            <h2 class="text-lg font-semibold">{{ task.title }}</h2>
+            <p class="text-slate-700 whitespace-pre-wrap">{{ task.body }}</p>
+        </div>
+
+        {% if examples %}
+        <!-- Приклади видимих тестів: показуємо вхід і очікуваний вивід; прихованих тестів тут немає -->
+        <div id="examples" class="space-y-2 text-sm">
+            {% for ex in examples %}
+            <div class="border rounded p-2 bg-slate-50">
+                <p class="font-medium text-slate-600">Приклад {{ loop.index }}</p>
+                {% if ex.stdin %}
+                <p class="text-xs text-slate-500">Вхідні дані</p>
+                <pre class="font-mono whitespace-pre-wrap">{{ ex.stdin }}</pre>
+                {% endif %}
+                <p class="text-xs text-slate-500">Вивід програми</p>
+                <pre class="font-mono whitespace-pre-wrap">{{ ex.expected }}</pre>
+            </div>
+            {% endfor %}
+        </div>
+        {% endif %}
+        {% if hidden_note %}<p class="text-xs text-slate-500">{{ hidden_note }}</p>{% endif %}
+
+        <textarea id="code" spellcheck="false" rows="14" maxlength="{{ max_code }}"
+                  class="w-full font-mono text-sm border rounded p-3 bg-slate-900 text-slate-100 leading-6 resize-y"></textarea>
+
+        <div>
+            <label for="stdin" class="text-sm font-medium">Вхідні дані для «Запустити»</label>
+            <p class="text-xs text-slate-500">Кожен рядок — відповідь на один виклик input(). «Перевірити» бере вхідні дані з тестів завдання.</p>
+            <textarea id="stdin" rows="2" spellcheck="false" maxlength="1000"
+                      class="w-full font-mono text-sm border rounded p-2 mt-1 resize-y"></textarea>
+        </div>
+
+        <div class="flex flex-wrap gap-2 items-center">
+            <button id="runBtn" disabled
+                    class="bg-slate-700 hover:bg-slate-800 disabled:opacity-50 text-white rounded px-4 py-2">▶ Запустити</button>
+            <button id="checkBtn" disabled
+                    class="bg-emerald-600 hover:bg-emerald-700 disabled:opacity-50 text-white rounded px-4 py-2">✔ Перевірити</button>
+            <button id="resetBtn" class="text-slate-500 hover:underline text-sm ml-auto">Скинути код</button>
+        </div>
+        <p id="pyStatus" class="text-xs text-slate-400">Завантаження Python…</p>
+
+        <div>
+            <p class="text-sm font-medium mb-1">Вивід програми</p>
+            <pre id="output" class="min-h-[5rem] max-h-64 overflow-auto bg-slate-100 rounded p-3 text-sm whitespace-pre-wrap"></pre>
+            <p id="checkResult" class="mt-2 font-medium"></p>
+            <!-- Пояснення після перевірки (E4, E1, E3, E2): тексти приходять із сервера готовими (explain.py) -->
+            <div id="xaiPanel" class="mt-2 space-y-2 text-sm hidden"></div>
+        </div>
+    </section>
+
+    <!-- Чат із тьютором -->
+    <section class="lg:col-span-2 bg-white rounded-lg shadow p-5 flex flex-col">
+        <h2 class="text-lg font-semibold">ШІ-тьютор</h2>
+        <p class="text-xs text-slate-500 mb-3">
+            Тьютор бачить умову, результат перевірки, твій код і вивід програми. Він підказує, але не розв’язує за тебе.
+            Не пиши в чаті прізвище, телефон чи адресу.
+        </p>
+        <div id="chat" class="flex-1 h-[28rem] overflow-y-auto space-y-4 border rounded p-3 bg-slate-50"></div>
+        <form id="chatForm" class="mt-3 flex gap-2">
+            <textarea id="message" rows="2" required
+                      placeholder="Наприклад: чому мій код виводить не те?"
+                      class="flex-1 border rounded px-3 py-2 resize-y"></textarea>
+            <button id="sendBtn" class="bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 text-white rounded px-4">
+                ➤
+            </button>
+        </form>
+    </section>
+</div>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+{% if task %}
+<script>
+const TOPIC_ID = {{ topic.id }};
+// Тьютору достатньо початку коду й виводу (сервер обрізає так само); інакше великий вивід дасть 413
+const MAX_CONTEXT = {{ max_context }};
+const MAX_OUTPUT = {{ max_output }};   // довші вивід і помилка тесту обрізаються до надсилання (сервер відхилив би їх)
+// Вхідні дані всіх тестів: браузер запускає код на кожному; очікуваного виводу тут немає
+const TEST_INPUTS = {{ test_inputs | tojson }};
+const TASK = {{ {"id": task.id, "starter": task.starter_code} | tojson }};
+const chatHistory = {{ history | tojson }};
+// Заголовки для POST-запитів: JSON + CSRF-токен сесії (з <meta> у base.html)
+const POST_HEADERS = {
+    "Content-Type": "application/json",
+    "X-CSRF-Token": document.querySelector('meta[name="csrf-token"]').content,
+};
+
+const codeBox = document.getElementById("code");
+const stdinBox = document.getElementById("stdin");
+const output = document.getElementById("output");
+const runBtn = document.getElementById("runBtn");
+const checkBtn = document.getElementById("checkBtn");
+const pyStatus = document.getElementById("pyStatus");
+const checkResult = document.getElementById("checkResult");
+
+// ---------- Код зберігається в браузері окремо для кожного завдання ----------
+const storageKey = "code-task-" + TASK.id;
+function loadCode() {
+    try { return localStorage.getItem(storageKey); } catch (e) { return null; }
+}
+function saveCode() {
+    try { localStorage.setItem(storageKey, codeBox.value); } catch (e) {}
+}
+codeBox.value = loadCode() ?? TASK.starter;
+codeBox.addEventListener("input", saveCode);
+
+document.getElementById("resetBtn").addEventListener("click", () => {
+    if (confirm("Повернути початковий код завдання?")) {
+        codeBox.value = TASK.starter;
+        saveCode();
+    }
+});
+
+// Tab вставляє 4 пробіли замість переходу до іншого поля
+codeBox.addEventListener("keydown", (e) => {
+    if (e.key === "Tab") {
+        e.preventDefault();
+        codeBox.setRangeText("    ", codeBox.selectionStart, codeBox.selectionEnd, "end");
+        saveCode();
+    }
+});
+
+// ---------- Python у браузері (Pyodide у Web Worker) ----------
+// Worker не блокує сторінку, а нескінченний цикл можна зупинити, перезапустивши його.
+const WORKER_CODE = `
+importScripts("https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js");
+const ready = loadPyodide().then(py => { postMessage({ ready: true }); return py; });
+onmessage = async (e) => {
+    const py = await ready;
+    const { code, stdin } = e.data;
+    const inputLines = stdin ? stdin.split("\\n") : [];   // кожен рядок — відповідь на один input()
+    let out = "", err = "";
+    py.setStdout({ batched: s => out += s + "\\n" });
+    py.setStderr({ batched: s => err += s + "\\n" });
+    py.setStdin({ stdin: () => inputLines.length ? inputLines.shift() : null });  // кінець вводу -> EOFError
+    try {
+        await py.runPythonAsync(code, { globals: py.toPy({}) });
+        postMessage({ ok: true, out, error: err.trim() });
+    } catch (failure) {
+        // Залишаємо кінець traceback: він зрозуміліший учням і потрібен діагностиці помилок
+        const tail = String(failure.message).trim().split("\\n").slice(-8).join("\\n");
+        postMessage({ ok: false, out, error: (err + tail).slice(-2000) });
+    }
+};`;
+const workerUrl = URL.createObjectURL(new Blob([WORKER_CODE], { type: "text/javascript" }));
+const TIME_LIMIT = 5000;
+let worker, pending = null, pyReady = false, readyPromise, lastText = "";
+
+function startWorker() {
+    pyReady = false;
+    runBtn.disabled = checkBtn.disabled = true;
+    pyStatus.textContent = "Завантаження Python…";
+    worker = new Worker(workerUrl);
+    readyPromise = new Promise((resolveReady) => {
+        worker.onmessage = (e) => {
+            if (e.data.ready) {
+                pyReady = true;
+                runBtn.disabled = checkBtn.disabled = false;
+                pyStatus.textContent = "Python готовий. Час виконання кожного запуску обмежено 5 секундами.";
+                resolveReady();
+            } else if (pending) {
+                const resolve = pending;
+                pending = null;
+                resolve(e.data);
+            }
+        };
+    });
+    worker.onerror = () => {
+        pyStatus.textContent = "Не вдалося завантажити Python. Перевірте підключення до інтернету.";
+    };
+}
+startWorker();
+
+// Один запуск програми з вхідними даними stdin -> {ok, output, error, timeout}
+async function runPython(code, stdin) {
+    await readyPromise;   // таймер рахуємо лише від початку виконання, а не від завантаження Python
+    return new Promise((resolve) => {
+        const timer = setTimeout(() => {
+            worker.terminate();
+            pending = null;
+            startWorker();
+            resolve({ ok: false, output: "", error: "", timeout: true });
+        }, TIME_LIMIT);
+        pending = (r) => { clearTimeout(timer); resolve({ ok: r.ok, output: r.out, error: r.error, timeout: false }); };
+        worker.postMessage({ code, stdin });
+    });
+}
+
+const TIMEOUT_TEXT = "⏱ Програма працювала понад 5 секунд — можливо, це нескінченний цикл.";
+
+// Текст для вікна «Вивід програми» (і для тьютора)
+function showResult(r) {
+    lastText = r.timeout ? TIMEOUT_TEXT : [r.output, r.error].filter(Boolean).join("\n");
+    output.textContent = lastText || "(програма нічого не вивела)";
+    output.classList.toggle("text-rose-700", !r.ok || r.timeout);
+}
+
+function unlock() {
+    if (pyReady) runBtn.disabled = checkBtn.disabled = false;  // після тайм-ауту чекаємо перезапуску
+}
+
+// «Запустити»: один запуск із вільними вхідними даними
+async function run() {
+    runBtn.disabled = checkBtn.disabled = true;
+    checkResult.textContent = "";
+    output.textContent = "Виконується…";
+    const result = await runPython(codeBox.value, stdinBox.value);
+    showResult(result);
+    unlock();
+}
+
+runBtn.addEventListener("click", run);
+
+// «Перевірити»: код запускається на кожному тесті завдання зі своїми вхідними даними
+checkBtn.addEventListener("click", async () => {
+    runBtn.disabled = checkBtn.disabled = true;
+    checkResult.textContent = "";
+    output.textContent = "Виконується…";
+    const code = codeBox.value;
+    const results = [];
+    for (const stdin of TEST_INPUTS) results.push(await runPython(code, stdin));
+    showResult(results.find(r => !r.ok || r.timeout) ?? results[0]);
+    unlock();
+
+    const res = await fetch("{{ url_for('check_task') }}", {
+        method: "POST",
+        headers: POST_HEADERS,
+        body: JSON.stringify({
+            task_id: TASK.id,
+            code,
+            results: results.map(r => ({
+                ok: r.ok, timeout: r.timeout,
+                output: r.output.slice(0, MAX_OUTPUT), error: r.error.slice(0, MAX_OUTPUT),
+            })),
+        }),
+    });
+    const data = await res.json();
+    checkResult.textContent = data.message || data.error;
+    checkResult.className = "mt-2 font-medium " + (data.passed ? "text-emerald-700" : "text-rose-700");
+    if (data.progress) {
+        document.getElementById("courseProgress").textContent =
+            `${data.progress.done} з ${data.progress.total} завдань виконано`;
+    }
+    renderExplanations(data);
+});
+
+// ---------- Пояснення після перевірки ----------
+// Сторінка лише показує готові тексти компонентів (explain.py на сервері); нічого не обчислює сама.
+// Текст вставляється лише через textContent (у діагнозі може бути ім'я з коду учня).
+const xaiPanel = document.getElementById("xaiPanel");
+
+function componentTexts(exp, kinds) {
+    return exp ? exp.components.filter(c => kinds.includes(c.kind)).map(c => c.text) : [];
+}
+
+function addBlock(parent, title, lines, className) {
+    if (!lines.length) return null;
+    const block = el("div", "rounded border p-2 " + className);
+    if (title) block.append(el("p", "font-medium", title));
+    lines.forEach(t => block.append(el("p", "", t)));
+    parent.append(block);
+    return block;
+}
+
+function renderExplanations(data) {
+    xaiPanel.innerHTML = "";
+    const ex = data.explanations;
+    if (!ex) { xaiPanel.classList.add("hidden"); return; }
+    xaiPanel.classList.remove("hidden");
+    addBlock(xaiPanel, "Що не так", componentTexts(ex.e4, ["what", "next"]), "bg-rose-50 border-rose-200");
+    addBlock(xaiPanel, "", componentTexts(ex.e1, ["what"]).concat(componentTexts(ex.e3, ["next"])),
+             "bg-sky-50 border-sky-200");
+    if (ex.e2) {
+        refreshTabReasons(ex.e2);
+        const block = el("div", "rounded border p-2 bg-indigo-50 border-indigo-200");
+        if (data.next) {
+            const link = el("a", "font-medium text-indigo-700 hover:underline", "Далі: «" + data.next.title + "» →");
+            link.href = data.next.url;
+            block.append(link);
+        }
+        const details = el("details", "mt-1");
+        details.append(el("summary", "cursor-pointer text-indigo-700", "Чому це завдання?"));
+        componentTexts(ex.e2, ["why", "teacher_note", "why_not", "next"]).forEach(t => details.append(el("p", "", t)));
+        block.append(details);
+        xaiPanel.append(block);
+    }
+}
+
+// Після перевірки рішення нове: вкладки отримують причини з того самого запису E2 (готові тексти з сервера)
+function refreshTabReasons(e2) {
+    const why = e2.components.find(c => c.kind === "why");
+    const reasons = (why && why.data.task_reasons) || {};
+    for (const [taskId, text] of Object.entries(reasons)) {
+        const tab = document.getElementById("tab-" + taskId);
+        if (!tab) continue;
+        tab.title = text;
+        const btn = tab.parentElement.querySelector(".reasonBtn");
+        if (btn) btn.dataset.reason = text;
+    }
+    reasonBox.textContent = "";
+}
+
+// «?» біля вкладки: причина з того самого рішення, що й рекомендація
+const reasonBox = document.getElementById("reasonBox");
+document.querySelectorAll(".reasonBtn").forEach(btn => {
+    btn.addEventListener("click", () => { reasonBox.textContent = btn.dataset.reason; });
+});
+
+// ---------- Чат із тьютором ----------
+const chatBox = document.getElementById("chat");
+const form = document.getElementById("chatForm");
+const input = document.getElementById("message");
+const sendBtn = document.getElementById("sendBtn");
+
+// Створює елемент; текст вставляється через textContent (захист від XSS)
+function el(tag, className, text) {
+    const e = document.createElement(tag);
+    if (className) e.className = className;
+    if (text !== undefined) e.textContent = text;
+    return e;
+}
+function scrollDown() { chatBox.scrollTop = chatBox.scrollHeight; }
+
+function addUserMessage(text) {
+    const wrap = el("div", "flex justify-end");
+    wrap.append(el("div", "max-w-[85%] bg-indigo-600 text-white rounded-lg px-3 py-2 whitespace-pre-wrap", text));
+    chatBox.append(wrap);
+    scrollDown();
+}
+
+// Відповідь тьютора (E5): готові компоненти з сервера (explain.py). Мітки завжди видимі й не згортаються;
+// самооцінки ШІ тут немає взагалі: вона некалібрована і призначена лише вчителю.
+const MAIN_KINDS = ["ai_text", "what", "next"];
+function addTutorMessage(exp) {
+    const wrap = el("div", "flex justify-start");
+    const bubble = el("div", "max-w-[90%] bg-white border rounded-lg px-3 py-2 space-y-2");
+    const isExplanation = c => c.kind === "ai_text" && c.data && c.data.part === "explanation";
+    exp.components.filter(c => MAIN_KINDS.includes(c.kind) && !isExplanation(c))
+        .forEach(c => bubble.append(el("div", "whitespace-pre-wrap", c.text)));
+    const labels = el("div", "flex flex-wrap gap-1");
+    exp.labels.forEach(t => labels.append(
+        el("span", "italic text-xs bg-amber-50 border border-amber-200 text-amber-800 rounded px-1", t)));
+    bubble.append(labels);
+    exp.components.filter(c => ["evidence_list", "why", "why_not"].includes(c.kind) || isExplanation(c))
+        .forEach(c => bubble.append(el("p", "text-xs text-slate-600", c.text)));
+    wrap.append(bubble);
+    chatBox.append(wrap);
+    scrollDown();
+}
+
+chatHistory.forEach(item => {
+    addUserMessage(item.user_message);
+    addTutorMessage(item.explanation);
+});
+let chatEmpty = chatHistory.length === 0;
+if (chatEmpty) {
+    chatBox.append(el("p", "text-center text-slate-400 mt-8", "Запусти код і спитай тьютора, якщо щось незрозуміло."));
+}
+
+form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const text = input.value.trim();
+    if (!text) return;
+    if (chatEmpty) { chatBox.innerHTML = ""; chatEmpty = false; }
+
+    addUserMessage(text);
+    input.value = "";
+    sendBtn.disabled = true;
+    const thinking = el("p", "text-sm text-slate-400 italic", "Тьютор думає…");
+    chatBox.append(thinking);
+    scrollDown();
+
+    try {
+        const res = await fetch("{{ url_for('chat') }}", {
+            method: "POST",
+            headers: POST_HEADERS,
+            body: JSON.stringify({
+                message: text,
+                topic_id: TOPIC_ID,
+                task_id: TASK.id,
+                code: codeBox.value.slice(0, MAX_CONTEXT),
+                output: lastText.slice(0, MAX_CONTEXT),
+            }),
+        });
+        const data = await res.json();
+        thinking.remove();
+        if (!res.ok) throw new Error(data.error || "Помилка сервера");
+        addTutorMessage(data.explanation);
+    } catch (err) {
+        thinking.remove();
+        chatBox.append(el("p", "text-sm text-rose-600", "Не вдалося отримати відповідь: " + err.message));
+    } finally {
+        sendBtn.disabled = false;
+        input.focus();
+    }
+});
+
+input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && !e.shiftKey) {
+        e.preventDefault();
+        form.requestSubmit();
+    }
+});
+</script>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-27",
+  "verified": [
+    "khosravi2022"
+  ],
+  "failed": [],
+  "results": {
+    "khosravi2022": {
+      "checked_at": "2026-11-27T18:54:04+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    }
+  }
+}

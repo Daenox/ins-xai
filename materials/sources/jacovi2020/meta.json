@@ -1,0 +1,51 @@
+{
+  "key": "jacovi2020",
+  "type": "inproceedings",
+  "title": "Towards Faithfully Interpretable NLP Systems: How Should We Define and Evaluate Faithfulness?",
+  "authors": [
+    {
+      "family": "Jacovi",
+      "given": "Alon"
+    },
+    {
+      "family": "Goldberg",
+      "given": "Yoav"
+    }
+  ],
+  "year": 2020,
+  "container": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+  "volume": "",
+  "issue": "",
+  "pages": "4198-4205",
+  "publisher": "Association for Computational Linguistics",
+  "doi": "10.18653/v1/2020.acl-main.386",
+  "url": "https://doi.org/10.18653/v1/2020.acl-main.386",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xai-core",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; oa-pdf https://www.aclweb.org/anthology/2020.acl-main.386.pdf (publishedVersion, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "7094bfe9b8453fc6077d25e5c68dda2aa1129f85beb0f78d670b00fba9d19cef",
+      "size": 237469
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:01+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'Proceedings of the conference - Association for Computational Linguistics. Meeting' (venue/series name, not checked)"
+    ]
+  }
+}

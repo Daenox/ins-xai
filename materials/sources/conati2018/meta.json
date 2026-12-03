@@ -1,0 +1,54 @@
+{
+  "key": "conati2018",
+  "type": "online",
+  "title": "AI in Education needs interpretable machine learning: Lessons from Open Learner Modelling",
+  "authors": [
+    {
+      "family": "Conati",
+      "given": "Cristina"
+    },
+    {
+      "family": "Porayska-Pomsta",
+      "given": "Kaska"
+    },
+    {
+      "family": "Mavrikis",
+      "given": "Manolis"
+    }
+  ],
+  "year": 2018,
+  "container": "arXiv",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "arXiv",
+  "doi": "",
+  "url": "https://arxiv.org/abs/1807.00154",
+  "arxiv": "1807.00154",
+  "language": "en",
+  "cluster": "xaied",
+  "accessed": "2026-11-27",
+  "how_obtained": "arxiv-api; title confirmed on first pages); oa-pdf https://arxiv.org/pdf/1807.00154 (arXiv, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "1af9f259b1879ed34796647f8b0fe37bf55ec53e0494dcc09cf7dc8119ceb70d",
+      "size": 3244109
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:43+00:00",
+    "source": "arxiv",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year"
+    ],
+    "mismatches": [],
+    "flags": [
+      "arXiv comment: presented at 2018 ICML Workshop on Human Interpretability in Machine Learning (WHI 2018), Stockholm, Sweden"
+    ]
+  },
+  "arxiv_comment": "presented at 2018 ICML Workshop on Human Interpretability in Machine Learning (WHI 2018), Stockholm, Sweden"
+}

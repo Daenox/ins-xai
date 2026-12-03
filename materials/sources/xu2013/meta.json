@@ -1,0 +1,68 @@
+{
+  "key": "xu2013",
+  "type": "article",
+  "title": "Developmental Differences in the Structure of Executive Function in Middle Childhood and Adolescence",
+  "authors": [
+    {
+      "family": "Xu",
+      "given": "Fen"
+    },
+    {
+      "family": "Han",
+      "given": "Yan"
+    },
+    {
+      "family": "Sabbagh",
+      "given": "Mark A."
+    },
+    {
+      "family": "Wang",
+      "given": "Tengfei"
+    },
+    {
+      "family": "Ren",
+      "given": "Xuezhu"
+    },
+    {
+      "family": "Li",
+      "given": "Chunhua"
+    }
+  ],
+  "year": 2013,
+  "container": "PLoS ONE",
+  "volume": "8",
+  "issue": "10",
+  "pages": "",
+  "publisher": "Public Library of Science (PLoS)",
+  "doi": "10.1371/journal.pone.0077770",
+  "url": "https://doi.org/10.1371/journal.pone.0077770",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "age-novice",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; oa-pdf https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0077770&type=printable (publishedVersion, title confirmed on first pages); 2026-12-02 (bib-r1, R1-036): «e77770» is the PLoS ONE e-locator (Crossref page «e77770»), moved from pages to article_number so it prints «Art. e77770»",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "5fff4b5ae84c634ca6c28f5440b5b79be1e351fb771b2299b9130878e10c8510",
+      "size": 333787
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:52+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "article_number": "e77770"
+}

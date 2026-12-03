@@ -1,0 +1,138 @@
+{
+  "date": "2026-11-29",
+  "verified": [
+    "dalkey1962",
+    "dalkey1963",
+    "diamond2014",
+    "hsu2007",
+    "junger2017",
+    "linstone2002",
+    "okoli2004",
+    "scheibe2002",
+    "vondergracht2012"
+  ],
+  "failed": [],
+  "results": {
+    "dalkey1962": {
+      "checked_at": "2026-11-29T16:14:59+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "dalkey1963": {
+      "checked_at": "2026-11-29T16:14:59+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "diamond2014": {
+      "checked_at": "2026-11-29T16:15:00+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "hsu2007": {
+      "checked_at": "2026-11-29T16:15:01+00:00",
+      "source": "openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container"
+      ],
+      "mismatches": [],
+      "flags": [
+        "DOI not found in Crossref"
+      ]
+    },
+    "junger2017": {
+      "checked_at": "2026-11-29T16:15:02+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "linstone2002": {
+      "checked_at": "2026-11-29T16:15:03+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "okoli2004": {
+      "checked_at": "2026-11-29T16:15:03+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "scheibe2002": {
+      "checked_at": "2026-11-29T16:15:04+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "vondergracht2012": {
+      "checked_at": "2026-11-29T16:15:04+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "first_author: compound family name 'von der gracht' vs openalex 'gracht' (name split)"
+      ]
+    }
+  }
+}

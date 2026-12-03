@@ -1,0 +1,56 @@
+# Fixture for scripts/tests/test_checkers.py: a two-chapter thesis that passes every check in final mode.
+schema_version: 1
+main_text:
+  pages: {min: 3, max: 5}
+tasks:
+  1: "проаналізувати джерела"
+  2: "розробити прототип"
+forbidden_phrases:
+  global:
+    - {id: FP-01, type: regex, pattern: '\b[ув]перше\b', level: error, why: "novelty wording"}
+    - {id: FP-02, type: regex, pattern: '(доведен\w*|підтверджен\w*)\s+(ефективн|доцільн)', level: error, exempt_if_cited: true, why: "no effectiveness"}
+    - {id: FP-09, type: require_near, pattern: '\bексперт(а|у|ові|ом|і|е|и|ів|ам|ами|ах)?\b', near: ['симульован', 'llm'], context: paragraph, level: error, scope: ['sec:intro', 'sec:conclusions'], why: "panel is simulated"}
+    - {id: FP-10, type: regex, pattern: 'незалежн\w*\s+(експерт|оцінювач)', level: error, exempt: ['sec:2-1'], why: "not independent"}
+    - {id: FP-19, type: regex, pattern: '\bдоведено\b', level: warn, why: "strong verb"}
+chapters:
+  - {n: 1, label: "sec:ch1", file: "my_thesis/chapters/ch1/ch1.tex", pages: {min: 1, max: 2}}
+  - {n: 2, label: "sec:ch2", file: "my_thesis/chapters/ch2/ch2.tex", pages: {min: 1, max: 2}}
+sections:
+  - {id: declaration, file: "my_thesis/front/declaration.tex", part: front, counts_in_main: false, pages: {min: 1, max: 1}, labels: ["sec:declaration"]}
+  - {id: abbreviations, file: "my_thesis/front/abbreviations.tex", part: front, counts_in_main: false, pages: {min: 1, max: 1}, labels: ["sec:abbreviations"]}
+  - id: intro
+    file: "my_thesis/chapters/intro.tex"
+    part: main
+    counts_in_main: true
+    pages: {min: 1, max: 1}
+    labels: ["sec:intro"]
+    min_unique_cites: 2
+    required_keys: ["own:kharchenko2026", "own:kharchenko2026b"]
+    refs_appendices: ["app:a"]
+    reuse_flag: [A, B]
+    components:
+      - {n: 1, heading: "Актуальність теми"}
+      - {n: 2, heading: "Мета і завдання дослідження"}
+      - {n: 3, heading: "Публікації"}
+      - {n: 4, heading: "Особистий внесок здобувача"}
+      - {n: 5, heading: "Використання власних раніше опублікованих результатів"}
+      - {n: 6, heading: "Використання технологій штучного інтелекту", generated: "my_thesis/generated/ai_use_intro.tex"}
+      - {n: 7, heading: "Структура та обсяг роботи"}
+    forbidden_phrases:
+      - {type: regex, pattern: '\d+\s*(%|відс)', level: error, why: "numbers come from macros"}
+  - {id: s1-1, chapter: 1, file: "my_thesis/chapters/ch1/s1-1.tex", part: main, counts_in_main: true, pages: {min: 1, max: 1}, labels: ["sec:1-1", "fig:scheme", "tab:params"], min_unique_cites: 1, required_keys: ["cand:alpha2020"], reuse_flag: [A, B]}
+  - {id: ch1-concl, chapter: 1, file: "my_thesis/chapters/ch1/conclusions.tex", part: main, counts_in_main: true, pages: {min: 1, max: 1}, labels: ["sec:ch1-concl"], min_unique_cites: 0}
+  - {id: s2-1, chapter: 2, file: "my_thesis/chapters/ch2/s2-1.tex", part: main, counts_in_main: true, pages: {min: 1, max: 1}, labels: ["sec:2-1"], min_unique_cites: 1, required_keys: ["cand:beta2021"]}
+  - {id: ch2-concl, chapter: 2, file: "my_thesis/chapters/ch2/conclusions.tex", part: main, counts_in_main: true, pages: {min: 1, max: 1}, labels: ["sec:ch2-concl"], min_unique_cites: 0}
+  - id: conclusions
+    file: "my_thesis/chapters/conclusions.tex"
+    part: main
+    counts_in_main: true
+    pages: {min: 1, max: 1}
+    labels: ["sec:conclusions"]
+    min_unique_cites: 0
+    conclusion_items: [{n: 1, task: 1}, {n: 2, task: 2}]
+  - {id: bibliography, file: "my_thesis/main.tex", part: back, counts_in_main: false, labels: []}
+appendices:
+  - {label: "app:a", file: "my_thesis/appendices/app-a.tex", first_ref: "sec:intro"}
+  - {label: "app:b", file: "my_thesis/appendices/app-b.tex", first_ref: "sec:1-1", generated: "my_thesis/generated/ai_use_appendix.tex"}

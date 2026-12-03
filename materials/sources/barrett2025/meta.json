@@ -1,0 +1,66 @@
+{
+  "key": "barrett2025",
+  "type": "online",
+  "title": "Assessing confidence in frontier AI safety cases",
+  "authors": [
+    {
+      "family": "Barrett",
+      "given": "Stephen"
+    },
+    {
+      "family": "Fox",
+      "given": "Philip"
+    },
+    {
+      "family": "Krook",
+      "given": "Joshua"
+    },
+    {
+      "family": "Mondal",
+      "given": "Tuneer"
+    },
+    {
+      "family": "Mylius",
+      "given": "Simon"
+    },
+    {
+      "family": "Tlaie",
+      "given": "Alejandro"
+    }
+  ],
+  "year": 2025,
+  "container": "arXiv",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "publisher": "arXiv",
+  "doi": "",
+  "url": "https://arxiv.org/abs/2502.05791",
+  "arxiv": "2502.05791",
+  "language": "en",
+  "cluster": "delphi",
+  "accessed": "2026-11-29",
+  "how_obtained": "arxiv-api; oa-pdf https://arxiv.org/pdf/2502.05791 (arXiv, title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "7d5d7091ef4d9b2523784a9b59dc85609e17bdca0e599217f9bf24b122b8ab45",
+      "size": 1998763
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:34+00:00",
+    "source": "arxiv",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year"
+    ],
+    "mismatches": [],
+    "flags": [
+      "arXiv comment: 48 pages, 10 figures, 6 tables"
+    ]
+  },
+  "arxiv_comment": "48 pages, 10 figures, 6 tables"
+}

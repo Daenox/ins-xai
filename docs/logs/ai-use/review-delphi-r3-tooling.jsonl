@@ -1,0 +1,1 @@
+{"ts": "2026-12-01T16:04:20+00:00", "actor": "review-delphi-r3-tooling", "model": "claude-opus-5-5", "effort": "high", "kind": "review", "inputs": "git diff fc1adf6 scripts/delphi + tests; plan 2026-12-01-delphi-r3 Tasks 1-3; A-15..A-27", "outputs": "docs/state/review-delphi-r3-tooling.md", "commit": "", "human_review": "pending main session"}

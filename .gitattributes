@@ -1,0 +1,6 @@
+# Byte-exact files: Delphi packets, instruments and raw responses are sha256-hashed (immutability checks);
+# simulation data is regenerated and diffed. Never convert their line endings.
+materials/delphi/** -text
+materials/data/** -text
+docs/specs/delphi/*.agent.md -text
+.claude/agents/delphi-panelist-*.md -text

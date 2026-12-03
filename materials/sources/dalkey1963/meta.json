@@ -1,0 +1,67 @@
+{
+  "key": "dalkey1963",
+  "type": "article",
+  "title": "An Experimental Application of the DELPHI Method to the Use of Experts",
+  "authors": [
+    {
+      "family": "Dalkey",
+      "given": "Norman"
+    },
+    {
+      "family": "Helmer",
+      "given": "Olaf"
+    }
+  ],
+  "year": 1963,
+  "container": "Management Science",
+  "volume": "9",
+  "issue": "3",
+  "pages": "458-467",
+  "publisher": "Institute for Operations Research and the Management Sciences (INFORMS)",
+  "doi": "10.1287/mnsc.9.3.458",
+  "url": "https://doi.org/10.1287/mnsc.9.3.458",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-29",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1287/mnsc.9.3.458 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "d5d2b935d7187cf03dec054d76a52e09ab7f617fd9a132bd46825ad98cae7fe7",
+      "size": 45294
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "87aef456b6bcc7a5012fe3e3e3ec91e242355204abe99d30b9ea0b3eeae53005",
+      "size": 26996
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "bb624e0949c6693c373bb77cac520fadb458ecbb8d7dbfd2f3b22315e7521f06",
+      "size": 476
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:46+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "retired": {
+    "date": "2026-11-30",
+    "by": "main",
+    "from_cluster": "delphi",
+    "reason": "same title and authors as dalkey1962 (RAND RM-727/1-ABRIDGED, read in full); only the abstract of this journal version was read (no legal OA copy; access list), so it is not cited and kept out of the bib; restore cluster delphi if the full text is obtained"
+  }
+}

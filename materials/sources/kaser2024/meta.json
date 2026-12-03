@@ -1,0 +1,69 @@
+{
+  "key": "kaser2024",
+  "type": "article",
+  "title": "Simulated Learners in Educational Technology: A Systematic Literature Review and a Turing-like Test",
+  "authors": [
+    {
+      "family": "Käser",
+      "given": "Tanja"
+    },
+    {
+      "family": "Alexandron",
+      "given": "Giora"
+    }
+  ],
+  "year": 2024,
+  "container": "International Journal of Artificial Intelligence in Education",
+  "volume": "34",
+  "issue": "2",
+  "pages": "545-585",
+  "publisher": "Elsevier BV",
+  "doi": "10.1007/s40593-023-00337-2",
+  "url": "https://doi.org/10.1007/s40593-023-00337-2",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "retired",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; no OA PDF found, landing-page snapshot of https://doi.org/10.1007/s40593-023-00337-2 (playwright-headless)",
+  "files": [
+    {
+      "name": "snapshot/page.html",
+      "sha256": "f5a33eef6a85c1c0b01d741a707e72bc7bd27957f799efbde19764693cc30117",
+      "size": 833390
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "c16b179940ec0b243962de6c99c7b2eda076c023e471af1e86bf670e80f71a9b",
+      "size": 77115
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "68788d28c37abf6a732e86614cbe18273d72cdcad976ce11b1b44d0d566efe94",
+      "size": 752
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:02+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "year differs by 1 (openalex: 2023, meta: 2024); online vs print?"
+    ]
+  },
+  "retired": {
+    "date": "2026-12-02",
+    "by": "main",
+    "from_cluster": "methods",
+    "reason": "uncited in the final text (check C02; decision list docs/state/bib-c02.md): proposed for s2-6 (synthetic learners), but only the abstract was read and its quoted row does not state testing of systems; restore the cluster if a sentence that the notes support cites it"
+  }
+}

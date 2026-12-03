@@ -1,0 +1,3109 @@
+{
+  "schema": "curriculum/1",
+  "version": "2026-11-29",
+  "meta": {
+    "language": "uk",
+    "grades": [
+      7,
+      8,
+      9
+    ],
+    "status": "final",
+    "note": "Зміст WP2b: теми D18 (розгалуження → повторення → списки) із вхідними вузлами (змінні, типи, введення й виведення). Очікувані виводи обчислено запуском еталонних розв’язків. Джерела каталогу — перевірені ключі; правила без прямого джерела мають позначку design_assumption."
+  },
+  "topics": [
+    {
+      "id": "python-basics",
+      "title": "Змінні, введення і виведення",
+      "description": "Вхідні поняття: змінні, типи даних, введення й виведення.",
+      "position": 1
+    },
+    {
+      "id": "conditions",
+      "title": "Розгалуження",
+      "description": "Умови if, elif, else; порівняння й логічні операції and, or.",
+      "position": 2
+    },
+    {
+      "id": "loops",
+      "title": "Повторення",
+      "description": "Цикли for і while, накопичення суми й лічильника.",
+      "position": 3
+    },
+    {
+      "id": "lists",
+      "title": "Опрацювання списків",
+      "description": "Списки як набори однотипних об’єктів: перебір, відбір, підсумки, пошук, упорядкування.",
+      "position": 4
+    }
+  ],
+  "concepts": [
+    {
+      "id": "output-and-vars",
+      "topic": "python-basics",
+      "position": 1,
+      "title": "Виведення та змінні",
+      "description": "Виведення значень, змінні й арифметичні дії.",
+      "prereqs": [],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1-2",
+        "9 ІФО 2.2.1-1"
+      ],
+      "sources": []
+    },
+    {
+      "id": "input-types",
+      "topic": "python-basics",
+      "position": 2,
+      "title": "Введення і типи даних",
+      "description": "Читання даних через input() і перетворення типів.",
+      "prereqs": [
+        "output-and-vars"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1-2"
+      ],
+      "sources": []
+    },
+    {
+      "id": "if-else",
+      "topic": "conditions",
+      "position": 3,
+      "title": "Розгалуження if та else",
+      "description": "Вибір однієї з двох дій залежно від умови.",
+      "prereqs": [
+        "input-types"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1",
+        "9 ІФО 2.1.2-2"
+      ],
+      "sources": []
+    },
+    {
+      "id": "elif-chains",
+      "topic": "conditions",
+      "position": 4,
+      "title": "Кілька гілок з elif",
+      "description": "Вибір однієї з кількох дій: if, elif, else.",
+      "prereqs": [
+        "if-else"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1-3",
+        "9 ІФО 2.1.2-2"
+      ],
+      "sources": []
+    },
+    {
+      "id": "logic-ops",
+      "topic": "conditions",
+      "position": 5,
+      "title": "Складені умови",
+      "description": "Логічні операції and, or у розгалуженнях.",
+      "prereqs": [
+        "if-else"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1-2"
+      ],
+      "sources": []
+    },
+    {
+      "id": "for-range",
+      "topic": "loops",
+      "position": 6,
+      "title": "Цикл for і range",
+      "description": "Повторення дій із лічильником.",
+      "prereqs": [
+        "if-else"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1-3"
+      ],
+      "sources": []
+    },
+    {
+      "id": "accumulators",
+      "topic": "loops",
+      "position": 7,
+      "title": "Сума й лічильник у циклі",
+      "description": "Накопичення суми, добутку й кількості в циклі.",
+      "prereqs": [
+        "for-range"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1-3",
+        "9 ІФО 2.1.2-1"
+      ],
+      "sources": []
+    },
+    {
+      "id": "while-loop",
+      "topic": "loops",
+      "position": 8,
+      "title": "Цикл while",
+      "description": "Повторення, доки виконується умова.",
+      "prereqs": [
+        "accumulators"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1-3",
+        "9 ІФО 2.1.2-1"
+      ],
+      "sources": []
+    },
+    {
+      "id": "list-iteration",
+      "topic": "lists",
+      "position": 9,
+      "title": "Список і його елементи",
+      "description": "Номери елементів і перебір списку.",
+      "prereqs": [
+        "for-range"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1-2",
+        "9 ІФО 2.1.2"
+      ],
+      "sources": []
+    },
+    {
+      "id": "list-filter-sum",
+      "topic": "lists",
+      "position": 10,
+      "title": "Відбір і підсумки",
+      "description": "Відбір елементів за умовою, сума, кількість, середнє.",
+      "prereqs": [
+        "list-iteration",
+        "accumulators"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1-3",
+        "9 ІФО 2.1.2"
+      ],
+      "sources": []
+    },
+    {
+      "id": "list-search",
+      "topic": "lists",
+      "position": 11,
+      "title": "Пошук і впорядкування",
+      "description": "Пошук найбільшого, найменшого й заданого елемента; упорядкування.",
+      "prereqs": [
+        "list-filter-sum"
+      ],
+      "curriculum_refs": [
+        "9 ІФО 2.1.1-4",
+        "9 ІФО 2.1.2-3"
+      ],
+      "sources": []
+    }
+  ],
+  "tasks": [
+    {
+      "id": "output-and-vars-01",
+      "concept": "output-and-vars",
+      "position": 1,
+      "title": "Привіт, світе",
+      "statement": "Виведи на екран рядок «Привіт, світ!».",
+      "starter_code": "# Напиши свій код тут\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "Привіт, світ!",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Яка команда Python виводить текст на екран?"
+        },
+        {
+          "level": 2,
+          "text": "Текст у дужках команди print має бути в лапках."
+        },
+        {
+          "level": 3,
+          "text": "Наприклад, print(\"Добрий день\") виводить ці два слова."
+        },
+        {
+          "level": 4,
+          "text": "Виклич print один раз і передай йому потрібний рядок у лапках."
+        }
+      ],
+      "reference_solution": "print(\"Привіт, світ!\")\n",
+      "misconceptions": [
+        "M-SYN-01",
+        "M-NAME-01"
+      ]
+    },
+    {
+      "id": "output-and-vars-02",
+      "concept": "output-and-vars",
+      "position": 2,
+      "title": "Сума двох змінних",
+      "statement": "Створи змінні a = 7 і b = 5 та виведи їхню суму.",
+      "starter_code": "a = 7\nb = 5\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "12",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Як у Python додати значення двох змінних?"
+        },
+        {
+          "level": 2,
+          "text": "Імена змінних у print пишуть без лапок, інакше виведеться сам текст."
+        },
+        {
+          "level": 3,
+          "text": "Наприклад, print(x - y) виводить різницю двох змінних."
+        },
+        {
+          "level": 4,
+          "text": "Додай змінні знаком плюс просто в дужках print."
+        }
+      ],
+      "reference_solution": "a = 7\nb = 5\nprint(a + b)\n",
+      "misconceptions": [
+        "M-NAME-01",
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "output-and-vars-03",
+      "concept": "output-and-vars",
+      "position": 3,
+      "title": "Периметр прямокутника",
+      "statement": "Довжина прямокутника 8, ширина 5. Збережи їх у змінних і виведи периметр прямокутника.",
+      "starter_code": "dovzhyna = 8\nshyryna = 5\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "26",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що таке периметр: сума яких сторін?"
+        },
+        {
+          "level": 2,
+          "text": "У прямокутника дві довжини і дві ширини."
+        },
+        {
+          "level": 3,
+          "text": "Наприклад, для сторін 2 і 3 периметр дорівнює 2 * (2 + 3)."
+        },
+        {
+          "level": 4,
+          "text": "Обчисли подвоєну суму довжини й ширини та виведи результат."
+        }
+      ],
+      "reference_solution": "dovzhyna = 8\nshyryna = 5\nprint(2 * (dovzhyna + shyryna))\n",
+      "misconceptions": [
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "output-and-vars-04",
+      "concept": "output-and-vars",
+      "position": 4,
+      "title": "Обмін значень",
+      "statement": "У змінній x записано 3, а в змінній y — 8. Обміняй значення змінних місцями, а тоді виведи x і y, кожне з нового рядка.",
+      "starter_code": "x = 3\ny = 8\n# обміняй значення змінних\nprint(x)\nprint(y)\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "8\n3",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що станеться зі старим значенням x, якщо одразу записати x = y?"
+        },
+        {
+          "level": 2,
+          "text": "Щоб не втратити значення, збережи його спершу в допоміжній змінній."
+        },
+        {
+          "level": 3,
+          "text": "Так міняють місцями вміст двох склянок: потрібна третя, порожня склянка."
+        },
+        {
+          "level": 4,
+          "text": "Запам’ятай x у новій змінній, запиши в x значення y, а в y — збережене значення."
+        }
+      ],
+      "reference_solution": "x = 3\ny = 8\ntemp = x\nx = y\ny = temp\nprint(x)\nprint(y)\n",
+      "misconceptions": [
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "output-and-vars-05",
+      "concept": "output-and-vars",
+      "position": 5,
+      "title": "Хвилини в години",
+      "statement": "У змінній m записано 135 хвилин. Виведи, скільки це повних годин, а з нового рядка — скільки хвилин залишається.",
+      "starter_code": "m = 135\n",
+      "tests": [
+        {
+          "stdin": "",
+          "expected": "2\n15",
+          "visible": true
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки хвилин в одній годині?"
+        },
+        {
+          "level": 2,
+          "text": "Оператор // дає цілу частку, а знак відсотка — остачу від ділення."
+        },
+        {
+          "level": 3,
+          "text": "Наприклад, 17 // 5 дорівнює 3, а остача від ділення 17 на 5 дорівнює 2."
+        },
+        {
+          "level": 4,
+          "text": "Поділи m на шістдесят цілочисельно, потім знайди остачу й виведи обидва числа."
+        }
+      ],
+      "reference_solution": "m = 135\nprint(m // 60)\nprint(m % 60)\n",
+      "misconceptions": [
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "input-types-01",
+      "concept": "input-types",
+      "position": 1,
+      "title": "Привітання за іменем",
+      "statement": "Програма отримує ім’я і виводить «Привіт, ім’я!». Наприклад, для Оля виводить «Привіт, Оля!». Читай дані через input() без тексту в дужках.",
+      "starter_code": "name = input()\n",
+      "tests": [
+        {
+          "stdin": "Оля",
+          "expected": "Привіт, Оля!",
+          "visible": true
+        },
+        {
+          "stdin": "Тарас",
+          "expected": "Привіт, Тарас!",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Де в програмі вже зберігається введене ім’я?"
+        },
+        {
+          "level": 2,
+          "text": "Склей текст і змінну знаком плюс або передай їх у print через кому."
+        },
+        {
+          "level": 3,
+          "text": "Наприклад, print(\"Пока, \" + who + \"!\") прощається з тим, чиє ім’я в змінній who."
+        },
+        {
+          "level": 4,
+          "text": "Виведи слово Привіт з комою й пробілом, потім ім’я, потім знак оклику."
+        }
+      ],
+      "reference_solution": "name = input()\nprint(\"Привіт, \" + name + \"!\")\n",
+      "misconceptions": [
+        "M-NAME-01",
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "input-types-02",
+      "concept": "input-types",
+      "position": 2,
+      "title": "Наступне число",
+      "statement": "Програма отримує ціле число і виводить число, на одиницю більше. Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "5",
+          "expected": "6",
+          "visible": true
+        },
+        {
+          "stdin": "-1",
+          "expected": "0",
+          "visible": false
+        },
+        {
+          "stdin": "99",
+          "expected": "100",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що робить int навколо input?"
+        },
+        {
+          "level": 2,
+          "text": "input повертає текст, а int перетворює його на число, з яким можна рахувати."
+        },
+        {
+          "level": 3,
+          "text": "Наприклад, якщо k = int(input()), то print(k * 2) подвоює введене число."
+        },
+        {
+          "level": 4,
+          "text": "Додай одиницю до n і виведи результат."
+        }
+      ],
+      "reference_solution": "n = int(input())\nprint(n + 1)\n",
+      "misconceptions": [
+        "M-RUN-01",
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "input-types-03",
+      "concept": "input-types",
+      "position": 3,
+      "title": "Сума двох чисел",
+      "statement": "Програма отримує два цілі числа, кожне в окремому рядку, і виводить їхню суму. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = int(input())\n",
+      "tests": [
+        {
+          "stdin": "3\n4",
+          "expected": "7",
+          "visible": true
+        },
+        {
+          "stdin": "10\n-2",
+          "expected": "8",
+          "visible": false
+        },
+        {
+          "stdin": "0\n0",
+          "expected": "0",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки разів треба викликати input?"
+        },
+        {
+          "level": 2,
+          "text": "Кожен виклик input читає один рядок, тож для другого числа потрібен ще один виклик."
+        },
+        {
+          "level": 3,
+          "text": "Без int вийде склеювання тексту: \"3\" + \"4\" дає \"34\"."
+        },
+        {
+          "level": 4,
+          "text": "Прочитай друге число так само, як перше, і виведи суму двох змінних."
+        }
+      ],
+      "reference_solution": "a = int(input())\nb = int(input())\nprint(a + b)\n",
+      "misconceptions": [
+        "M-RUN-01",
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "input-types-04",
+      "concept": "input-types",
+      "position": 4,
+      "title": "Вартість покупки",
+      "statement": "Програма отримує ціну одного зошита в гривнях і кількість зошитів (два цілі числа в окремих рядках). Виведи, скільки коштує вся покупка. Читай дані через input() без тексту в дужках.",
+      "starter_code": "price = int(input())\ncount = int(input())\n",
+      "tests": [
+        {
+          "stdin": "12\n3",
+          "expected": "36",
+          "visible": true
+        },
+        {
+          "stdin": "7\n0",
+          "expected": "0",
+          "visible": false
+        },
+        {
+          "stdin": "25\n4",
+          "expected": "100",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Яку арифметичну дію треба виконати з ціною й кількістю?"
+        },
+        {
+          "level": 2,
+          "text": "Вартість покупки — це ціна одного предмета, помножена на їхню кількість."
+        },
+        {
+          "level": 3,
+          "text": "Наприклад, три булочки по десять гривень коштують 3 * 10 гривень."
+        },
+        {
+          "level": 4,
+          "text": "Перемнож дві прочитані змінні й виведи добуток."
+        }
+      ],
+      "reference_solution": "price = int(input())\ncount = int(input())\nprint(price * count)\n",
+      "misconceptions": [
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "input-types-05",
+      "concept": "input-types",
+      "position": 5,
+      "title": "Середнє двох оцінок",
+      "statement": "Програма отримує дві оцінки (цілі числа в окремих рядках) і виводить їхнє середнє значення. Звичайне ділення / дає дробове число, наприклад 9.5. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = int(input())\nb = int(input())\n",
+      "tests": [
+        {
+          "stdin": "9\n10",
+          "expected": "9.5",
+          "visible": true
+        },
+        {
+          "stdin": "8\n8",
+          "expected": "8.0",
+          "visible": false
+        },
+        {
+          "stdin": "7\n12",
+          "expected": "9.5",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Як обчислити середнє двох чисел?"
+        },
+        {
+          "level": 2,
+          "text": "Спочатку додай числа, а потім поділи суму на кількість чисел."
+        },
+        {
+          "level": 3,
+          "text": "Порядок дій важливий: x + y / 2 ділить лише y, тому потрібні дужки."
+        },
+        {
+          "level": 4,
+          "text": "Візьми суму двох змінних у дужки, поділи на два звичайним діленням і виведи."
+        }
+      ],
+      "reference_solution": "a = int(input())\nb = int(input())\nprint((a + b) / 2)\n",
+      "misconceptions": [
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "if-else-01",
+      "concept": "if-else",
+      "position": 1,
+      "title": "Парне чи непарне",
+      "statement": "Програма отримує ціле число і виводить «парне» або «непарне». Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "4",
+          "expected": "парне",
+          "visible": true
+        },
+        {
+          "stdin": "7",
+          "expected": "непарне",
+          "visible": false
+        },
+        {
+          "stdin": "0",
+          "expected": "парне",
+          "visible": false
+        },
+        {
+          "stdin": "-3",
+          "expected": "непарне",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Як перевірити, чи ділиться число на два без остачі?"
+        },
+        {
+          "level": 2,
+          "text": "Остачу від ділення дає оператор зі знаком відсотка, а порівняння записують через ==."
+        },
+        {
+          "level": 3,
+          "text": "Число ділиться на три, якщо остача від його ділення на три дорівнює нулю."
+        },
+        {
+          "level": 4,
+          "text": "Запиши if з перевіркою остачі від ділення на два, а в else виведи інше слово."
+        }
+      ],
+      "reference_solution": "n = int(input())\nif n % 2 == 0:\n    print(\"парне\")\nelse:\n    print(\"непарне\")\n",
+      "misconceptions": [
+        "M-ASSIGN-01",
+        "M-SYN-01",
+        "M-IND-01"
+      ]
+    },
+    {
+      "id": "if-else-02",
+      "concept": "if-else",
+      "position": 2,
+      "title": "Зріст для атракціону",
+      "statement": "На атракціон пускають дітей із зростом від 120 см (120 см — уже можна). Програма отримує зріст у сантиметрах і виводить «можна» або «не можна». Читай дані через input() без тексту в дужках.",
+      "starter_code": "h = int(input())\n",
+      "tests": [
+        {
+          "stdin": "130",
+          "expected": "можна",
+          "visible": true
+        },
+        {
+          "stdin": "120",
+          "expected": "можна",
+          "visible": false
+        },
+        {
+          "stdin": "119",
+          "expected": "не можна",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що має вивести програма для зросту рівно 120 см?"
+        },
+        {
+          "level": 2,
+          "text": "Слова «від 120» означають, що саме число 120 теж підходить."
+        },
+        {
+          "level": 3,
+          "text": "Знак > не пропускає саме межове число, а знак >= пропускає."
+        },
+        {
+          "level": 4,
+          "text": "Порівняй h з межею так, щоб межа входила в умову, і виведи одне з двох слів."
+        }
+      ],
+      "reference_solution": "h = int(input())\nif h >= 120:\n    print(\"можна\")\nelse:\n    print(\"не можна\")\n",
+      "misconceptions": [
+        "M-BOUND-01",
+        "M-ASSIGN-01"
+      ]
+    },
+    {
+      "id": "if-else-03",
+      "concept": "if-else",
+      "position": 3,
+      "title": "Більше з двох",
+      "statement": "Програма отримує два цілі числа в окремих рядках і виводить більше з них (якщо числа рівні — будь-яке з них). Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = int(input())\nb = int(input())\n",
+      "tests": [
+        {
+          "stdin": "3\n9",
+          "expected": "9",
+          "visible": true
+        },
+        {
+          "stdin": "10\n2",
+          "expected": "10",
+          "visible": false
+        },
+        {
+          "stdin": "5\n5",
+          "expected": "5",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки можливих результатів має порівняння двох чисел?"
+        },
+        {
+          "level": 2,
+          "text": "Порівняй числа в умові if і виведи в кожній гілці відповідне число."
+        },
+        {
+          "level": 3,
+          "text": "Наприклад, if x < y: print(x) виводить менше, коли x справді менше."
+        },
+        {
+          "level": 4,
+          "text": "Якщо a більше за b, виведи a, інакше виведи b."
+        }
+      ],
+      "reference_solution": "a = int(input())\nb = int(input())\nif a > b:\n    print(a)\nelse:\n    print(b)\n",
+      "misconceptions": [
+        "M-IND-01",
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "if-else-04",
+      "concept": "if-else",
+      "position": 4,
+      "title": "Чи додатне число",
+      "statement": "Програма отримує ціле число і виводить «додатне», якщо воно більше за нуль, інакше — «не додатне». Нуль не є додатним. Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "5",
+          "expected": "додатне",
+          "visible": true
+        },
+        {
+          "stdin": "0",
+          "expected": "не додатне",
+          "visible": false
+        },
+        {
+          "stdin": "-3",
+          "expected": "не додатне",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "До якої групи належить нуль?"
+        },
+        {
+          "level": 2,
+          "text": "Нуль не додатний, тож для нуля умова має бути хибною."
+        },
+        {
+          "level": 3,
+          "text": "Знак >= пропускає межове число, а знак > — ні."
+        },
+        {
+          "level": 4,
+          "text": "Порівняй n з нулем строгим знаком і виведи потрібне слово в кожній гілці."
+        }
+      ],
+      "reference_solution": "n = int(input())\nif n > 0:\n    print(\"додатне\")\nelse:\n    print(\"не додатне\")\n",
+      "misconceptions": [
+        "M-BOUND-01",
+        "M-ASSIGN-01"
+      ]
+    },
+    {
+      "id": "if-else-05",
+      "concept": "if-else",
+      "position": 5,
+      "title": "Знижка в магазині",
+      "statement": "Якщо сума покупки 500 грн або більше, магазин дає знижку 50 грн. Програма отримує суму покупки і виводить, скільки треба заплатити. Читай дані через input() без тексту в дужках.",
+      "starter_code": "s = int(input())\n",
+      "tests": [
+        {
+          "stdin": "600",
+          "expected": "550",
+          "visible": true
+        },
+        {
+          "stdin": "500",
+          "expected": "450",
+          "visible": false
+        },
+        {
+          "stdin": "499",
+          "expected": "499",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що має вивести програма для суми рівно 500 грн?"
+        },
+        {
+          "level": 2,
+          "text": "Слова «500 або більше» означають, що межа входить в умову."
+        },
+        {
+          "level": 3,
+          "text": "У гілці зі знижкою виводиться сума мінус знижка, в іншій — сама сума."
+        },
+        {
+          "level": 4,
+          "text": "Перевір у if, чи сума не менша за межу, і виведи результат у кожній гілці."
+        }
+      ],
+      "reference_solution": "s = int(input())\nif s >= 500:\n    print(s - 50)\nelse:\n    print(s)\n",
+      "misconceptions": [
+        "M-BOUND-01",
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "elif-chains-01",
+      "concept": "elif-chains",
+      "position": 1,
+      "title": "Рівень навчальних досягнень",
+      "statement": "Програма отримує оцінку від 1 до 12 і виводить рівень: 10–12 — «високий», 7–9 — «достатній», 4–6 — «середній», 1–3 — «початковий». Читай дані через input() без тексту в дужках.",
+      "starter_code": "b = int(input())\n",
+      "tests": [
+        {
+          "stdin": "11",
+          "expected": "високий",
+          "visible": true
+        },
+        {
+          "stdin": "10",
+          "expected": "високий",
+          "visible": false
+        },
+        {
+          "stdin": "9",
+          "expected": "достатній",
+          "visible": false
+        },
+        {
+          "stdin": "7",
+          "expected": "достатній",
+          "visible": false
+        },
+        {
+          "stdin": "6",
+          "expected": "середній",
+          "visible": false
+        },
+        {
+          "stdin": "4",
+          "expected": "середній",
+          "visible": false
+        },
+        {
+          "stdin": "3",
+          "expected": "початковий",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки різних відповідей може дати програма?"
+        },
+        {
+          "level": 2,
+          "text": "Для кількох взаємовиключних випадків використовують ланцюжок if, elif, else."
+        },
+        {
+          "level": 3,
+          "text": "Перевіряй від найвищого рівня: тоді кожна наступна умова може бути простою."
+        },
+        {
+          "level": 4,
+          "text": "Спочатку перевір, чи оцінка не менша за десять, далі в elif — за сім і за чотири, а решту віддай else."
+        }
+      ],
+      "reference_solution": "b = int(input())\nif b >= 10:\n    print(\"високий\")\nelif b >= 7:\n    print(\"достатній\")\nelif b >= 4:\n    print(\"середній\")\nelse:\n    print(\"початковий\")\n",
+      "misconceptions": [
+        "M-ELIF-01",
+        "M-BOUND-01"
+      ]
+    },
+    {
+      "id": "elif-chains-02",
+      "concept": "elif-chains",
+      "position": 2,
+      "title": "Погода за температурою",
+      "statement": "Програма отримує температуру повітря (ціле число). Якщо вона вища за 25 — виведи «спека», якщо вища за 15 — «тепло», інакше — «холодно». Має вивестися лише одне слово. Читай дані через input() без тексту в дужках.",
+      "starter_code": "t = int(input())\n",
+      "tests": [
+        {
+          "stdin": "30",
+          "expected": "спека",
+          "visible": true
+        },
+        {
+          "stdin": "25",
+          "expected": "тепло",
+          "visible": false
+        },
+        {
+          "stdin": "16",
+          "expected": "тепло",
+          "visible": false
+        },
+        {
+          "stdin": "15",
+          "expected": "холодно",
+          "visible": false
+        },
+        {
+          "stdin": "-5",
+          "expected": "холодно",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки слів має вивести програма для температури 30?"
+        },
+        {
+          "level": 2,
+          "text": "Два окремі if можуть спрацювати обидва, а elif перевіряється лише тоді, коли попередня умова хибна."
+        },
+        {
+          "level": 3,
+          "text": "Слово «вища» означає строге порівняння: саме межове число не підходить."
+        },
+        {
+          "level": 4,
+          "text": "Перевір спершу спеку, потім через elif тепло, а холод залиш для else."
+        }
+      ],
+      "reference_solution": "t = int(input())\nif t > 25:\n    print(\"спека\")\nelif t > 15:\n    print(\"тепло\")\nelse:\n    print(\"холодно\")\n",
+      "misconceptions": [
+        "M-ELIF-01",
+        "M-BOUND-01"
+      ]
+    },
+    {
+      "id": "elif-chains-03",
+      "concept": "elif-chains",
+      "position": 3,
+      "title": "Знак числа",
+      "statement": "Програма отримує ціле число і виводить «додатне», «від’ємне» або «нуль». Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "-4",
+          "expected": "від’ємне",
+          "visible": true
+        },
+        {
+          "stdin": "0",
+          "expected": "нуль",
+          "visible": false
+        },
+        {
+          "stdin": "8",
+          "expected": "додатне",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки випадків треба розрізнити?"
+        },
+        {
+          "level": 2,
+          "text": "Три випадки зручно записати через if, elif і else."
+        },
+        {
+          "level": 3,
+          "text": "Нуль не більший і не менший за нуль, тому для нього залишається гілка else."
+        },
+        {
+          "level": 4,
+          "text": "Перевір, чи n більше за нуль, потім чи менше, а в else виведи нуль."
+        }
+      ],
+      "reference_solution": "n = int(input())\nif n > 0:\n    print(\"додатне\")\nelif n < 0:\n    print(\"від’ємне\")\nelse:\n    print(\"нуль\")\n",
+      "misconceptions": [
+        "M-ELIF-01",
+        "M-BOUND-01"
+      ]
+    },
+    {
+      "id": "elif-chains-04",
+      "concept": "elif-chains",
+      "position": 4,
+      "title": "Квиток за віком",
+      "statement": "Діти до 7 років їдуть безкоштовно, з 7 до 17 років — за дитячим квитком, а з 18 років — за дорослим. Програма отримує вік і виводить «безкоштовно», «дитячий» або «дорослий». Читай дані через input() без тексту в дужках.",
+      "starter_code": "age = int(input())\n",
+      "tests": [
+        {
+          "stdin": "10",
+          "expected": "дитячий",
+          "visible": true
+        },
+        {
+          "stdin": "6",
+          "expected": "безкоштовно",
+          "visible": false
+        },
+        {
+          "stdin": "7",
+          "expected": "дитячий",
+          "visible": false
+        },
+        {
+          "stdin": "17",
+          "expected": "дитячий",
+          "visible": false
+        },
+        {
+          "stdin": "18",
+          "expected": "дорослий",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Який квиток потрібен дитині, якій рівно сім років?"
+        },
+        {
+          "level": 2,
+          "text": "Слова «до 7 років» означають, що сім уже не підходить для безкоштовного проїзду."
+        },
+        {
+          "level": 3,
+          "text": "Ланцюжок elif перевіряє умови по черзі й зупиняється на першій істинній."
+        },
+        {
+          "level": 4,
+          "text": "Перевір, чи вік менший за сім, далі в elif — чи менший за вісімнадцять, а решта — дорослий."
+        }
+      ],
+      "reference_solution": "age = int(input())\nif age < 7:\n    print(\"безкоштовно\")\nelif age < 18:\n    print(\"дитячий\")\nelse:\n    print(\"дорослий\")\n",
+      "misconceptions": [
+        "M-ELIF-01",
+        "M-BOUND-01"
+      ]
+    },
+    {
+      "id": "elif-chains-05",
+      "concept": "elif-chains",
+      "position": 5,
+      "title": "Назва дня тижня",
+      "statement": "Програма отримує номер дня тижня від 1 до 7 і виводить його назву з малої літери: «понеділок», «вівторок», …, «неділя». Для іншого числа виведи «помилка». Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "3",
+          "expected": "середа",
+          "visible": true
+        },
+        {
+          "stdin": "1",
+          "expected": "понеділок",
+          "visible": false
+        },
+        {
+          "stdin": "7",
+          "expected": "неділя",
+          "visible": false
+        },
+        {
+          "stdin": "8",
+          "expected": "помилка",
+          "visible": false
+        },
+        {
+          "stdin": "0",
+          "expected": "помилка",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки різних назв може вивести програма?"
+        },
+        {
+          "level": 2,
+          "text": "Для кожного номера потрібна своя гілка elif з перевіркою рівності через ==."
+        },
+        {
+          "level": 3,
+          "text": "Гілка else ловить усі числа, для яких жодна умова не справдилася."
+        },
+        {
+          "level": 4,
+          "text": "Запиши сім перевірок номера через if та elif, а в else виведи слово помилка."
+        }
+      ],
+      "reference_solution": "n = int(input())\nif n == 1:\n    print(\"понеділок\")\nelif n == 2:\n    print(\"вівторок\")\nelif n == 3:\n    print(\"середа\")\nelif n == 4:\n    print(\"четвер\")\nelif n == 5:\n    print(\"п’ятниця\")\nelif n == 6:\n    print(\"субота\")\nelif n == 7:\n    print(\"неділя\")\nelse:\n    print(\"помилка\")\n",
+      "misconceptions": [
+        "M-ASSIGN-01",
+        "M-ELIF-01"
+      ]
+    },
+    {
+      "id": "logic-ops-01",
+      "concept": "logic-ops",
+      "position": 1,
+      "title": "Число в проміжку",
+      "statement": "Програма отримує ціле число і виводить «так», якщо воно від 10 до 20 включно, інакше — «ні». Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "15",
+          "expected": "так",
+          "visible": true
+        },
+        {
+          "stdin": "10",
+          "expected": "так",
+          "visible": false
+        },
+        {
+          "stdin": "20",
+          "expected": "так",
+          "visible": false
+        },
+        {
+          "stdin": "21",
+          "expected": "ні",
+          "visible": false
+        },
+        {
+          "stdin": "9",
+          "expected": "ні",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки умов має виконатися одночасно?"
+        },
+        {
+          "level": 2,
+          "text": "Дві умови, що мають бути істинними разом, з’єднують словом and."
+        },
+        {
+          "level": 3,
+          "text": "Слово «включно» означає, що обидві межі теж підходять."
+        },
+        {
+          "level": 4,
+          "text": "Перевір, що n не менше за нижню межу і не більше за верхню, з’єднавши умови через and."
+        }
+      ],
+      "reference_solution": "n = int(input())\nif n >= 10 and n <= 20:\n    print(\"так\")\nelse:\n    print(\"ні\")\n",
+      "misconceptions": [
+        "M-BOUND-01",
+        "M-ASSIGN-01"
+      ]
+    },
+    {
+      "id": "logic-ops-02",
+      "concept": "logic-ops",
+      "position": 2,
+      "title": "Вихідний чи робочий",
+      "statement": "Програма отримує номер дня тижня від 1 до 7 і виводить «вихідний» для суботи (6) і неділі (7), а для інших днів — «робочий». Читай дані через input() без тексту в дужках.",
+      "starter_code": "d = int(input())\n",
+      "tests": [
+        {
+          "stdin": "6",
+          "expected": "вихідний",
+          "visible": true
+        },
+        {
+          "stdin": "7",
+          "expected": "вихідний",
+          "visible": false
+        },
+        {
+          "stdin": "5",
+          "expected": "робочий",
+          "visible": false
+        },
+        {
+          "stdin": "1",
+          "expected": "робочий",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Для яких номерів має бути слово вихідний?"
+        },
+        {
+          "level": 2,
+          "text": "Якщо достатньо, щоб справдилася хоча б одна умова, їх з’єднують словом or."
+        },
+        {
+          "level": 3,
+          "text": "У кожній частині після or потрібне повне порівняння: d == 6 or d == 7."
+        },
+        {
+          "level": 4,
+          "text": "Запиши if з двома перевірками рівності через or, а в else виведи інше слово."
+        }
+      ],
+      "reference_solution": "d = int(input())\nif d == 6 or d == 7:\n    print(\"вихідний\")\nelse:\n    print(\"робочий\")\n",
+      "misconceptions": [
+        "M-ASSIGN-01",
+        "M-ELIF-01"
+      ]
+    },
+    {
+      "id": "logic-ops-03",
+      "concept": "logic-ops",
+      "position": 3,
+      "title": "Чи поїде ліфт",
+      "statement": "Ліфт рушає, якщо загальна вага не більша за 400 кг і людей не більше ніж 5. Програма отримує вагу і кількість людей (два цілі числа в окремих рядках) і виводить «можна» або «перевантаження». Читай дані через input() без тексту в дужках.",
+      "starter_code": "w = int(input())\np = int(input())\n",
+      "tests": [
+        {
+          "stdin": "300\n4",
+          "expected": "можна",
+          "visible": true
+        },
+        {
+          "stdin": "400\n5",
+          "expected": "можна",
+          "visible": false
+        },
+        {
+          "stdin": "401\n2",
+          "expected": "перевантаження",
+          "visible": false
+        },
+        {
+          "stdin": "100\n6",
+          "expected": "перевантаження",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки обмежень має перевірити програма?"
+        },
+        {
+          "level": 2,
+          "text": "Ліфт рушає лише тоді, коли виконано обидва обмеження, тому потрібне and."
+        },
+        {
+          "level": 3,
+          "text": "Слова «не більша за» означають знак <=, тож межове значення підходить."
+        },
+        {
+          "level": 4,
+          "text": "Перевір вагу й кількість людей в одній умові через and і виведи слово в кожній гілці."
+        }
+      ],
+      "reference_solution": "w = int(input())\np = int(input())\nif w <= 400 and p <= 5:\n    print(\"можна\")\nelse:\n    print(\"перевантаження\")\n",
+      "misconceptions": [
+        "M-BOUND-01"
+      ]
+    },
+    {
+      "id": "logic-ops-04",
+      "concept": "logic-ops",
+      "position": 4,
+      "title": "Високосний рік",
+      "statement": "Рік високосний, якщо він ділиться на 4, але не ділиться на 100, або якщо ділиться на 400. Програма отримує рік і виводить «так» або «ні». Читай дані через input() без тексту в дужках.",
+      "starter_code": "y = int(input())\n",
+      "tests": [
+        {
+          "stdin": "2024",
+          "expected": "так",
+          "visible": true
+        },
+        {
+          "stdin": "1900",
+          "expected": "ні",
+          "visible": false
+        },
+        {
+          "stdin": "2000",
+          "expected": "так",
+          "visible": false
+        },
+        {
+          "stdin": "2023",
+          "expected": "ні",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Які дві ситуації роблять рік високосним?"
+        },
+        {
+          "level": 2,
+          "text": "Перша ситуація сама складається з двох умов через and, а дві ситуації з’єднує or."
+        },
+        {
+          "level": 3,
+          "text": "Дужки показують, яка частина умови перевіряється разом, як у математиці."
+        },
+        {
+          "level": 4,
+          "text": "У дужках перевір подільність на чотири і неподільність на сто, а через or додай подільність на чотириста."
+        }
+      ],
+      "reference_solution": "y = int(input())\nif (y % 4 == 0 and y % 100 != 0) or y % 400 == 0:\n    print(\"так\")\nelse:\n    print(\"ні\")\n",
+      "misconceptions": [
+        "M-ASSIGN-01"
+      ]
+    },
+    {
+      "id": "logic-ops-05",
+      "concept": "logic-ops",
+      "position": 5,
+      "title": "Чи існує трикутник",
+      "statement": "Трикутник зі сторонами a, b, c існує, якщо сума будь-яких двох сторін більша за третю. Програма отримує три цілі числа в окремих рядках і виводить «так» або «ні». Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = int(input())\nb = int(input())\nc = int(input())\n",
+      "tests": [
+        {
+          "stdin": "3\n4\n5",
+          "expected": "так",
+          "visible": true
+        },
+        {
+          "stdin": "1\n2\n3",
+          "expected": "ні",
+          "visible": false
+        },
+        {
+          "stdin": "5\n5\n5",
+          "expected": "так",
+          "visible": false
+        },
+        {
+          "stdin": "2\n9\n3",
+          "expected": "ні",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки пар сторін треба порівняти з третьою стороною?"
+        },
+        {
+          "level": 2,
+          "text": "Трикутник існує, лише коли справджуються всі три умови, тож потрібне and."
+        },
+        {
+          "level": 3,
+          "text": "Сторони 1, 2 і 3 не утворюють трикутника: сума двох менших лише дорівнює третій."
+        },
+        {
+          "level": 4,
+          "text": "Склади умову з трьох строгих порівнянь сум через and і виведи слово в кожній гілці."
+        }
+      ],
+      "reference_solution": "a = int(input())\nb = int(input())\nc = int(input())\nif a + b > c and a + c > b and b + c > a:\n    print(\"так\")\nelse:\n    print(\"ні\")\n",
+      "misconceptions": [
+        "M-BOUND-01"
+      ]
+    },
+    {
+      "id": "for-range-01",
+      "concept": "for-range",
+      "position": 1,
+      "title": "Від 1 до n",
+      "statement": "Програма отримує ціле число n і виводить числа від 1 до n, кожне з нового рядка. Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "5",
+          "expected": "1\n2\n3\n4\n5",
+          "visible": true
+        },
+        {
+          "stdin": "1",
+          "expected": "1",
+          "visible": false
+        },
+        {
+          "stdin": "3",
+          "expected": "1\n2\n3",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки разів має повторитися виведення?"
+        },
+        {
+          "level": 2,
+          "text": "range(a, b) дає числа від a до b, але саме b не включає."
+        },
+        {
+          "level": 3,
+          "text": "Наприклад, for k in range(2, 5): print(k) виводить 2, 3 і 4."
+        },
+        {
+          "level": 4,
+          "text": "Запиши цикл for з range від одиниці до числа, на одиницю більшого за n, і виводь змінну циклу."
+        }
+      ],
+      "reference_solution": "n = int(input())\nfor i in range(1, n + 1):\n    print(i)\n",
+      "misconceptions": [
+        "M-RANGE-01",
+        "M-IND-01"
+      ]
+    },
+    {
+      "id": "for-range-02",
+      "concept": "for-range",
+      "position": 2,
+      "title": "Зворотний відлік",
+      "statement": "Програма отримує ціле число n і виводить числа від n до 1 (кожне з нового рядка), а потім слово «Старт!». Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "3",
+          "expected": "3\n2\n1\nСтарт!",
+          "visible": true
+        },
+        {
+          "stdin": "1",
+          "expected": "1\nСтарт!",
+          "visible": false
+        },
+        {
+          "stdin": "5",
+          "expected": "5\n4\n3\n2\n1\nСтарт!",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Як зробити так, щоб числа в range спадали?"
+        },
+        {
+          "level": 2,
+          "text": "Третє число в range — це крок; від’ємний крок рахує назад."
+        },
+        {
+          "level": 3,
+          "text": "Наприклад, range(4, 0, -1) дає 4, 3, 2 і 1."
+        },
+        {
+          "level": 4,
+          "text": "Виводь числа циклом з кроком мінус один, а слово Старт виведи вже після циклу."
+        }
+      ],
+      "reference_solution": "n = int(input())\nfor i in range(n, 0, -1):\n    print(i)\nprint(\"Старт!\")\n",
+      "misconceptions": [
+        "M-RANGE-01",
+        "M-LOOPOUT-01"
+      ]
+    },
+    {
+      "id": "for-range-03",
+      "concept": "for-range",
+      "position": 3,
+      "title": "Таблиця множення",
+      "statement": "Програма отримує ціле число n і виводить таблицю множення на n від 1 до 10 у форматі «n x i = r», наприклад «3 x 4 = 12». Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "3",
+          "expected": "3 x 1 = 3\n3 x 2 = 6\n3 x 3 = 9\n3 x 4 = 12\n3 x 5 = 15\n3 x 6 = 18\n3 x 7 = 21\n3 x 8 = 24\n3 x 9 = 27\n3 x 10 = 30",
+          "visible": true
+        },
+        {
+          "stdin": "7",
+          "expected": "7 x 1 = 7\n7 x 2 = 14\n7 x 3 = 21\n7 x 4 = 28\n7 x 5 = 35\n7 x 6 = 42\n7 x 7 = 49\n7 x 8 = 56\n7 x 9 = 63\n7 x 10 = 70",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що змінюється від рядка до рядка таблиці?"
+        },
+        {
+          "level": 2,
+          "text": "Змінна циклу пробігає множники від одного до десяти."
+        },
+        {
+          "level": 3,
+          "text": "Кілька значень у print через кому виводяться з пробілами між ними."
+        },
+        {
+          "level": 4,
+          "text": "У циклі по множниках виведи n, літеру x, множник, знак рівності та добуток."
+        }
+      ],
+      "reference_solution": "n = int(input())\nfor i in range(1, 11):\n    print(n, \"x\", i, \"=\", n * i)\n",
+      "misconceptions": [
+        "M-RANGE-01",
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "for-range-04",
+      "concept": "for-range",
+      "position": 4,
+      "title": "Парні числа до n",
+      "statement": "Програма отримує ціле число n (не менше за 2) і виводить усі парні числа від 2 до n включно, кожне з нового рядка. Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "10",
+          "expected": "2\n4\n6\n8\n10",
+          "visible": true
+        },
+        {
+          "stdin": "7",
+          "expected": "2\n4\n6",
+          "visible": false
+        },
+        {
+          "stdin": "2",
+          "expected": "2",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "З якого числа починаються парні числа і з яким кроком ідуть?"
+        },
+        {
+          "level": 2,
+          "text": "Третє число в range задає крок, тож можна одразу перестрибувати через одне."
+        },
+        {
+          "level": 3,
+          "text": "Щоб n потрапило до виводу, межа в range має бути більшою за n."
+        },
+        {
+          "level": 4,
+          "text": "Запиши range від двох до n плюс один з кроком два і виводь змінну циклу."
+        }
+      ],
+      "reference_solution": "n = int(input())\nfor i in range(2, n + 1, 2):\n    print(i)\n",
+      "misconceptions": [
+        "M-RANGE-01"
+      ]
+    },
+    {
+      "id": "for-range-05",
+      "concept": "for-range",
+      "position": 5,
+      "title": "Сходинки із зірочок",
+      "statement": "Програма отримує ціле число n і виводить n рядків: у першому одна зірочка *, у другому дві, і так далі до n зірочок. Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "3",
+          "expected": "*\n**\n***",
+          "visible": true
+        },
+        {
+          "stdin": "1",
+          "expected": "*",
+          "visible": false
+        },
+        {
+          "stdin": "4",
+          "expected": "*\n**\n***\n****",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Як пов’язані номер рядка і кількість зірочок у ньому?"
+        },
+        {
+          "level": 2,
+          "text": "Рядок можна повторити множенням: \"ab\" * 3 дає \"ababab\"."
+        },
+        {
+          "level": 3,
+          "text": "Змінна циклу може сама бути номером рядка, якщо range починається з одиниці."
+        },
+        {
+          "level": 4,
+          "text": "У циклі від одного до n виводь зірочку, помножену на змінну циклу."
+        }
+      ],
+      "reference_solution": "n = int(input())\nfor i in range(1, n + 1):\n    print(\"*\" * i)\n",
+      "misconceptions": [
+        "M-RANGE-01"
+      ]
+    },
+    {
+      "id": "accumulators-01",
+      "concept": "accumulators",
+      "position": 1,
+      "title": "Сума від 1 до n",
+      "statement": "Програма отримує ціле число n і виводить суму чисел від 1 до n. Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "5",
+          "expected": "15",
+          "visible": true
+        },
+        {
+          "stdin": "1",
+          "expected": "1",
+          "visible": false
+        },
+        {
+          "stdin": "100",
+          "expected": "5050",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Де зберігати суму, поки цикл додає числа?"
+        },
+        {
+          "level": 2,
+          "text": "Змінну для суми створюють до циклу з нулем, а в циклі збільшують."
+        },
+        {
+          "level": 3,
+          "text": "Наприклад, щоб порахувати кроки, пишуть steps = 0 до циклу і steps += 1 у циклі."
+        },
+        {
+          "level": 4,
+          "text": "Обнули суму до циклу, у циклі від одного до n додавай змінну циклу, а після циклу виведи суму."
+        }
+      ],
+      "reference_solution": "n = int(input())\ns = 0\nfor i in range(1, n + 1):\n    s += i\nprint(s)\n",
+      "misconceptions": [
+        "M-ACC-01",
+        "M-LOOPOUT-01",
+        "M-RANGE-01"
+      ]
+    },
+    {
+      "id": "accumulators-02",
+      "concept": "accumulators",
+      "position": 2,
+      "title": "Сума n чисел",
+      "statement": "Програма отримує ціле число n, а потім ще n цілих чисел, кожне в окремому рядку. Виведи суму цих n чисел. Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "3\n4\n5\n6",
+          "expected": "15",
+          "visible": true
+        },
+        {
+          "stdin": "1\n-7",
+          "expected": "-7",
+          "visible": false
+        },
+        {
+          "stdin": "4\n1\n1\n1\n1",
+          "expected": "4",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки разів треба викликати input усередині циклу?"
+        },
+        {
+          "level": 2,
+          "text": "Кожен прохід циклу читає одне число й одразу додає його до суми."
+        },
+        {
+          "level": 3,
+          "text": "Виклик input у тілі циклу виконується на кожному проході знову."
+        },
+        {
+          "level": 4,
+          "text": "Обнули суму до циклу, повтори n разів читання числа й додавання, а суму виведи після циклу."
+        }
+      ],
+      "reference_solution": "n = int(input())\ns = 0\nfor i in range(n):\n    x = int(input())\n    s += x\nprint(s)\n",
+      "misconceptions": [
+        "M-ACC-01",
+        "M-LOOPOUT-01"
+      ]
+    },
+    {
+      "id": "accumulators-03",
+      "concept": "accumulators",
+      "position": 3,
+      "title": "Скільки додатних",
+      "statement": "Програма отримує ціле число n, а потім n цілих чисел в окремих рядках. Виведи, скільки серед них додатних (більших за нуль). Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "4\n3\n-1\n0\n5",
+          "expected": "2",
+          "visible": true
+        },
+        {
+          "stdin": "3\n-1\n-2\n-3",
+          "expected": "0",
+          "visible": false
+        },
+        {
+          "stdin": "2\n1\n1",
+          "expected": "2",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що робить лічильник, коли трапляється додатне число?"
+        },
+        {
+          "level": 2,
+          "text": "Лічильник створюють до циклу з нулем і збільшують на одиницю лише всередині if."
+        },
+        {
+          "level": 3,
+          "text": "Нуль не є додатним, тому порівняння має бути строгим."
+        },
+        {
+          "level": 4,
+          "text": "У циклі читай число, перевіряй, чи воно більше за нуль, і тоді збільшуй лічильник; виведи його після циклу."
+        }
+      ],
+      "reference_solution": "n = int(input())\ncount = 0\nfor i in range(n):\n    x = int(input())\n    if x > 0:\n        count += 1\nprint(count)\n",
+      "misconceptions": [
+        "M-ACC-01",
+        "M-BOUND-01",
+        "M-LOOPOUT-01"
+      ]
+    },
+    {
+      "id": "accumulators-04",
+      "concept": "accumulators",
+      "position": 4,
+      "title": "Факторіал числа",
+      "statement": "Факторіал n — це добуток усіх чисел від 1 до n. Програма отримує ціле число n і виводить його факторіал. Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "5",
+          "expected": "120",
+          "visible": true
+        },
+        {
+          "stdin": "1",
+          "expected": "1",
+          "visible": false
+        },
+        {
+          "stdin": "10",
+          "expected": "3628800",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Чим добуток відрізняється від суми, коли його накопичують у циклі?"
+        },
+        {
+          "level": 2,
+          "text": "Початкове значення добутку — одиниця, бо множення на нуль усе зіпсує."
+        },
+        {
+          "level": 3,
+          "text": "У циклі добуток множать на кожне чергове число: p *= k."
+        },
+        {
+          "level": 4,
+          "text": "Задай добуток одиницею до циклу, помнож його на кожне число від одного до n і виведи після циклу."
+        }
+      ],
+      "reference_solution": "n = int(input())\np = 1\nfor i in range(1, n + 1):\n    p *= i\nprint(p)\n",
+      "misconceptions": [
+        "M-ACC-01",
+        "M-RANGE-01",
+        "M-LOOPOUT-01"
+      ]
+    },
+    {
+      "id": "accumulators-05",
+      "concept": "accumulators",
+      "position": 5,
+      "title": "Середня оцінка",
+      "statement": "Програма отримує кількість оцінок n, а потім n оцінок (цілі числа в окремих рядках). Виведи середню оцінку, округлену до однієї цифри після крапки: round(x, 1). Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "3\n10\n9\n8",
+          "expected": "9.0",
+          "visible": true
+        },
+        {
+          "stdin": "2\n7\n8",
+          "expected": "7.5",
+          "visible": false
+        },
+        {
+          "stdin": "4\n12\n11\n10\n9",
+          "expected": "10.5",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Які дві величини потрібні для середнього?"
+        },
+        {
+          "level": 2,
+          "text": "Суму накопичуй у циклі, а ділити на кількість треба один раз, уже після циклу."
+        },
+        {
+          "level": 3,
+          "text": "Функція round(x, 1) залишає одну цифру після крапки."
+        },
+        {
+          "level": 4,
+          "text": "Порахуй суму всіх оцінок циклом, після циклу поділи її на n і виведи округлене значення."
+        }
+      ],
+      "reference_solution": "n = int(input())\ns = 0\nfor i in range(n):\n    s += int(input())\nprint(round(s / n, 1))\n",
+      "misconceptions": [
+        "M-ACC-01",
+        "M-LOOPOUT-01"
+      ]
+    },
+    {
+      "id": "while-loop-01",
+      "concept": "while-loop",
+      "position": 1,
+      "title": "Кількість цифр",
+      "statement": "Програма отримує натуральне число і виводить, скільки в ньому цифр. Рахуй цифри циклом while, відкидаючи останню цифру діленням //. Читай дані через input() без тексту в дужках.",
+      "starter_code": "n = int(input())\n",
+      "tests": [
+        {
+          "stdin": "12345",
+          "expected": "5",
+          "visible": true
+        },
+        {
+          "stdin": "7",
+          "expected": "1",
+          "visible": false
+        },
+        {
+          "stdin": "1000",
+          "expected": "4",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що відбувається з числом після ділення // на десять?"
+        },
+        {
+          "level": 2,
+          "text": "Цикл while повторюється, доки його умова істинна, тож число має зменшуватися."
+        },
+        {
+          "level": 3,
+          "text": "Наприклад, 345 // 10 дорівнює 34: остання цифра зникла."
+        },
+        {
+          "level": 4,
+          "text": "Поки число більше за нуль, ділі його цілочисельно на десять і збільшуй лічильник; виведи лічильник."
+        }
+      ],
+      "reference_solution": "n = int(input())\ncount = 0\nwhile n > 0:\n    n //= 10\n    count += 1\nprint(count)\n",
+      "misconceptions": [
+        "M-ACC-01",
+        "M-RUN-01"
+      ]
+    },
+    {
+      "id": "while-loop-02",
+      "concept": "while-loop",
+      "position": 2,
+      "title": "Подвоєння до межі",
+      "statement": "Число починається з 1 і щоразу подвоюється. Програма отримує ціле число L і виводить перше таке число, яке більше за L. Читай дані через input() без тексту в дужках.",
+      "starter_code": "L = int(input())\nx = 1\n",
+      "tests": [
+        {
+          "stdin": "10",
+          "expected": "16",
+          "visible": true
+        },
+        {
+          "stdin": "16",
+          "expected": "32",
+          "visible": false
+        },
+        {
+          "stdin": "1",
+          "expected": "2",
+          "visible": false
+        },
+        {
+          "stdin": "0",
+          "expected": "1",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Коли саме треба припинити подвоєння?"
+        },
+        {
+          "level": 2,
+          "text": "Цикл while подвоює число, доки воно ще не більше за L."
+        },
+        {
+          "level": 3,
+          "text": "Для L, що саме є степенем двійки, відповідь — наступне подвоєння."
+        },
+        {
+          "level": 4,
+          "text": "Поки x не перевищує L, подвоюй x; після циклу виведи x."
+        }
+      ],
+      "reference_solution": "L = int(input())\nx = 1\nwhile x <= L:\n    x *= 2\nprint(x)\n",
+      "misconceptions": [
+        "M-BOUND-01",
+        "M-RUN-01",
+        "M-LOOPOUT-01"
+      ]
+    },
+    {
+      "id": "while-loop-03",
+      "concept": "while-loop",
+      "position": 3,
+      "title": "Сума до нуля",
+      "statement": "Програма читає цілі числа, кожне в окремому рядку, доки не трапиться 0, і виводить суму всіх чисел до нуля. Читай дані через input() без тексту в дужках.",
+      "starter_code": "x = int(input())\n",
+      "tests": [
+        {
+          "stdin": "3\n5\n0",
+          "expected": "8",
+          "visible": true
+        },
+        {
+          "stdin": "0",
+          "expected": "0",
+          "visible": false
+        },
+        {
+          "stdin": "-2\n2\n7\n0",
+          "expected": "7",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки чисел прочитає програма, наперед не відомо: який цикл тут підходить?"
+        },
+        {
+          "level": 2,
+          "text": "Цикл while повторюється, доки останнє прочитане число не нуль."
+        },
+        {
+          "level": 3,
+          "text": "Нове число читають у кінці тіла циклу, інакше умова не зміниться і цикл не зупиниться."
+        },
+        {
+          "level": 4,
+          "text": "Поки x не дорівнює нулю, додавай x до суми й читай наступне число; після циклу виведи суму."
+        }
+      ],
+      "reference_solution": "x = int(input())\ns = 0\nwhile x != 0:\n    s += x\n    x = int(input())\nprint(s)\n",
+      "misconceptions": [
+        "M-ACC-01",
+        "M-RUN-01",
+        "M-LOOPOUT-01"
+      ]
+    },
+    {
+      "id": "while-loop-04",
+      "concept": "while-loop",
+      "position": 4,
+      "title": "Вгадай число",
+      "statement": "Таємне число — 7. Програма читає спроби (цілі числа в окремих рядках), доки не буде вгадано. Після кожної хибної спроби виведи «більше», якщо таємне число більше, або «менше», якщо менше. Наприкінці виведи «Вгадано! Спроб: k», де k — кількість спроб. Читай дані через input() без тексту в дужках.",
+      "starter_code": "secret = 7\n",
+      "tests": [
+        {
+          "stdin": "3\n9\n7",
+          "expected": "більше\nменше\nВгадано! Спроб: 3",
+          "visible": true
+        },
+        {
+          "stdin": "7",
+          "expected": "Вгадано! Спроб: 1",
+          "visible": false
+        },
+        {
+          "stdin": "1\n2\n3\n10\n8\n7",
+          "expected": "більше\nбільше\nбільше\nменше\nменше\nВгадано! Спроб: 6",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що має статися, коли спроба збігається з таємним числом?"
+        },
+        {
+          "level": 2,
+          "text": "Цикл while працює, доки спроба не дорівнює таємному числу, а лічильник рахує всі спроби."
+        },
+        {
+          "level": 3,
+          "text": "Першу спробу читають до циклу, а наступні — в кінці тіла циклу."
+        },
+        {
+          "level": 4,
+          "text": "Прочитай спробу, лічи спроби, у циклі виводь більше або менше й читай нову спробу, а після циклу виведи підсумок."
+        }
+      ],
+      "reference_solution": "secret = 7\ng = int(input())\ntries = 1\nwhile g != secret:\n    if g < secret:\n        print(\"більше\")\n    else:\n        print(\"менше\")\n    g = int(input())\n    tries += 1\nprint(\"Вгадано! Спроб:\", tries)\n",
+      "misconceptions": [
+        "M-RUN-01",
+        "M-ELIF-01",
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "while-loop-05",
+      "concept": "while-loop",
+      "position": 5,
+      "title": "Скарбничка",
+      "statement": "Оксана щотижня кладе до скарбнички 50 грн. Програма отримує суму, яку вона хоче зібрати (ціле число), і виводить, скільки тижнів потрібно, щоб зібрати не менше цієї суми. Читай дані через input() без тексту в дужках.",
+      "starter_code": "goal = int(input())\n",
+      "tests": [
+        {
+          "stdin": "200",
+          "expected": "4",
+          "visible": true
+        },
+        {
+          "stdin": "201",
+          "expected": "5",
+          "visible": false
+        },
+        {
+          "stdin": "0",
+          "expected": "0",
+          "visible": false
+        },
+        {
+          "stdin": "50",
+          "expected": "1",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що змінюється щотижня і коли збирання можна припинити?"
+        },
+        {
+          "level": 2,
+          "text": "Потрібні дві змінні: зібрана сума і кількість тижнів, обидві спершу нульові."
+        },
+        {
+          "level": 3,
+          "text": "Якщо потрібна сума вже зібрана, цикл while не виконається жодного разу."
+        },
+        {
+          "level": 4,
+          "text": "Поки зібране менше за мету, додавай п’ятдесят і збільшуй лічильник тижнів; після циклу виведи тижні."
+        }
+      ],
+      "reference_solution": "goal = int(input())\ntotal = 0\nweeks = 0\nwhile total < goal:\n    total += 50\n    weeks += 1\nprint(weeks)\n",
+      "misconceptions": [
+        "M-ACC-01",
+        "M-LOOPOUT-01",
+        "M-BOUND-01"
+      ]
+    },
+    {
+      "id": "list-iteration-01",
+      "concept": "list-iteration",
+      "position": 1,
+      "title": "Перший і останній",
+      "statement": "Програма отримує список цілих чисел в одному рядку через пробіл і виводить перший і останній елементи, кожен з нового рядка. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\n",
+      "tests": [
+        {
+          "stdin": "4 8 15 16",
+          "expected": "4\n16",
+          "visible": true
+        },
+        {
+          "stdin": "7",
+          "expected": "7\n7",
+          "visible": false
+        },
+        {
+          "stdin": "1 2",
+          "expected": "1\n2",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Який номер має перший елемент списку?"
+        },
+        {
+          "level": 2,
+          "text": "Номери елементів починаються з нуля, а номер -1 означає останній елемент."
+        },
+        {
+          "level": 3,
+          "text": "Наприклад, для списку b вираз b[0] — перший елемент."
+        },
+        {
+          "level": 4,
+          "text": "Виведи елемент з номером нуль, а потім елемент з номером мінус один."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\nprint(a[0])\nprint(a[-1])\n",
+      "misconceptions": [
+        "M-INDEX-01",
+        "M-RUN-01"
+      ]
+    },
+    {
+      "id": "list-iteration-02",
+      "concept": "list-iteration",
+      "position": 2,
+      "title": "Кожен елемент удвічі",
+      "statement": "Програма отримує список цілих чисел в одному рядку і виводить кожен елемент, помножений на 2, кожен з нового рядка. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\n",
+      "tests": [
+        {
+          "stdin": "1 2 3",
+          "expected": "2\n4\n6",
+          "visible": true
+        },
+        {
+          "stdin": "5",
+          "expected": "10",
+          "visible": false
+        },
+        {
+          "stdin": "-1 0 10",
+          "expected": "-2\n0\n20",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Як по черзі взяти кожен елемент списку?"
+        },
+        {
+          "level": 2,
+          "text": "Цикл for x in a дає в змінній x кожен елемент по черзі."
+        },
+        {
+          "level": 3,
+          "text": "Змінна циклу вже містить значення елемента, тож номер тут не потрібен."
+        },
+        {
+          "level": 4,
+          "text": "Пройди циклом for по списку й виводь подвоєну змінну циклу."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\nfor x in a:\n    print(x * 2)\n",
+      "misconceptions": [
+        "M-IDXVAL-01",
+        "M-INDEX-01"
+      ]
+    },
+    {
+      "id": "list-iteration-03",
+      "concept": "list-iteration",
+      "position": 3,
+      "title": "Слова з номерами",
+      "statement": "Програма отримує слова в одному рядку через пробіл і виводить кожне слово з його номером у списку (від нуля) у форматі «номер: слово». Читай дані через input() без тексту в дужках.",
+      "starter_code": "words = input().split()\n",
+      "tests": [
+        {
+          "stdin": "кіт пес",
+          "expected": "0: кіт\n1: пес",
+          "visible": true
+        },
+        {
+          "stdin": "сонце",
+          "expected": "0: сонце",
+          "visible": false
+        },
+        {
+          "stdin": "a b c d",
+          "expected": "0: a\n1: b\n2: c\n3: d",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що потрібно знати про кожне слово, крім нього самого?"
+        },
+        {
+          "level": 2,
+          "text": "Номери від нуля до кінця списку дає range(len(words))."
+        },
+        {
+          "level": 3,
+          "text": "За номером i слово отримують так: words[i]."
+        },
+        {
+          "level": 4,
+          "text": "Пройди циклом по номерах слів і виводь номер, двокрапку й слово з таким номером."
+        }
+      ],
+      "reference_solution": "words = input().split()\nfor i in range(len(words)):\n    print(str(i) + \": \" + words[i])\n",
+      "misconceptions": [
+        "M-INDEX-01",
+        "M-IDXVAL-01",
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "list-iteration-04",
+      "concept": "list-iteration",
+      "position": 4,
+      "title": "Суми сусідів",
+      "statement": "Програма отримує список цілих чисел (щонайменше два) в одному рядку і виводить суми кожної пари сусідніх елементів, кожну з нового рядка. Для 1 2 3 це 3 і 5. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\n",
+      "tests": [
+        {
+          "stdin": "1 2 3 4",
+          "expected": "3\n5\n7",
+          "visible": true
+        },
+        {
+          "stdin": "5 5",
+          "expected": "10",
+          "visible": false
+        },
+        {
+          "stdin": "1 -1 1",
+          "expected": "0\n0",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Скільки пар сусідів у списку з чотирьох елементів?"
+        },
+        {
+          "level": 2,
+          "text": "Пара складається з елемента з номером i та наступного, з номером i + 1."
+        },
+        {
+          "level": 3,
+          "text": "Останній елемент не має правого сусіда, тож номерів пар на один менше, ніж елементів."
+        },
+        {
+          "level": 4,
+          "text": "Пройди циклом по номерах від нуля до довжини мінус один і виводь суму елемента з наступним."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\nfor i in range(len(a) - 1):\n    print(a[i] + a[i + 1])\n",
+      "misconceptions": [
+        "M-INDEX-01",
+        "M-RANGE-01"
+      ]
+    },
+    {
+      "id": "list-iteration-05",
+      "concept": "list-iteration",
+      "position": 5,
+      "title": "Список задом наперед",
+      "statement": "Програма отримує список цілих чисел в одному рядку і виводить його елементи у зворотному порядку, кожен з нового рядка. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\n",
+      "tests": [
+        {
+          "stdin": "1 2 3",
+          "expected": "3\n2\n1",
+          "visible": true
+        },
+        {
+          "stdin": "9",
+          "expected": "9",
+          "visible": false
+        },
+        {
+          "stdin": "4 3 8 1",
+          "expected": "1\n8\n3\n4",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Який номер має останній елемент списку довжини n?"
+        },
+        {
+          "level": 2,
+          "text": "Номери йдуть від нуля до довжини мінус один, тож останній номер — len(a) - 1."
+        },
+        {
+          "level": 3,
+          "text": "range з кроком мінус один перебирає номери від більшого до меншого."
+        },
+        {
+          "level": 4,
+          "text": "Пройди циклом по номерах від останнього до нульового включно й виводь відповідні елементи."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\nfor i in range(len(a) - 1, -1, -1):\n    print(a[i])\n",
+      "misconceptions": [
+        "M-INDEX-01",
+        "M-RANGE-01"
+      ]
+    },
+    {
+      "id": "list-filter-sum-01",
+      "concept": "list-filter-sum",
+      "position": 1,
+      "title": "Сума елементів",
+      "statement": "Програма отримує список цілих чисел в одному рядку і виводить суму його елементів. Порахуй суму циклом. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\n",
+      "tests": [
+        {
+          "stdin": "3 5 7",
+          "expected": "15",
+          "visible": true
+        },
+        {
+          "stdin": "-2 2",
+          "expected": "0",
+          "visible": false
+        },
+        {
+          "stdin": "10",
+          "expected": "10",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Де зберігати суму, поки цикл проходить по списку?"
+        },
+        {
+          "level": 2,
+          "text": "Суму обнуляють до циклу і додають до неї кожен елемент."
+        },
+        {
+          "level": 3,
+          "text": "Змінна циклу for x in a вже є елементом, тому додавай саме x."
+        },
+        {
+          "level": 4,
+          "text": "Обнули суму, пройди циклом по елементах, додаючи кожен, і виведи суму після циклу."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\ns = 0\nfor x in a:\n    s += x\nprint(s)\n",
+      "misconceptions": [
+        "M-ACC-01",
+        "M-LOOPOUT-01",
+        "M-IDXVAL-01"
+      ]
+    },
+    {
+      "id": "list-filter-sum-02",
+      "concept": "list-filter-sum",
+      "position": 2,
+      "title": "Лише парні",
+      "statement": "Програма отримує список цілих чисел в одному рядку і виводить лише парні елементи, кожен з нового рядка. Якщо парних немає, виведи «немає». Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\n",
+      "tests": [
+        {
+          "stdin": "1 2 3 4",
+          "expected": "2\n4",
+          "visible": true
+        },
+        {
+          "stdin": "1 3",
+          "expected": "немає",
+          "visible": false
+        },
+        {
+          "stdin": "0 -2 5",
+          "expected": "0\n-2",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Як перевірити, що елемент парний?"
+        },
+        {
+          "level": 2,
+          "text": "Усередині циклу елемент виводять лише тоді, коли справджується умова."
+        },
+        {
+          "level": 3,
+          "text": "Щоб наприкінці знати, чи були парні, лічи їх окремою змінною."
+        },
+        {
+          "level": 4,
+          "text": "Обходь список, виводь парні й рахуй їх, а після циклу перевір лічильник і за потреби виведи немає."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\ncount = 0\nfor x in a:\n    if x % 2 == 0:\n        print(x)\n        count += 1\nif count == 0:\n    print(\"немає\")\n",
+      "misconceptions": [
+        "M-ACC-01",
+        "M-IDXVAL-01",
+        "M-OUT-01"
+      ]
+    },
+    {
+      "id": "list-filter-sum-03",
+      "concept": "list-filter-sum",
+      "position": 3,
+      "title": "Скільки високих оцінок",
+      "statement": "Програма отримує список оцінок (цілі числа від 1 до 12) в одному рядку і виводить, скільки з них високого рівня, тобто 10 або більше. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\n",
+      "tests": [
+        {
+          "stdin": "12 9 10 7",
+          "expected": "2",
+          "visible": true
+        },
+        {
+          "stdin": "10 10",
+          "expected": "2",
+          "visible": false
+        },
+        {
+          "stdin": "9 8",
+          "expected": "0",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Чи вважається оцінка десять високою?"
+        },
+        {
+          "level": 2,
+          "text": "Слова «10 або більше» означають, що межа входить в умову."
+        },
+        {
+          "level": 3,
+          "text": "Лічильник обнуляють до циклу й збільшують лише для потрібних оцінок."
+        },
+        {
+          "level": 4,
+          "text": "Обходь список, збільшуй лічильник для оцінок, не менших за десять, і виведи його після циклу."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\ncount = 0\nfor x in a:\n    if x >= 10:\n        count += 1\nprint(count)\n",
+      "misconceptions": [
+        "M-BOUND-01",
+        "M-ACC-01",
+        "M-LOOPOUT-01"
+      ]
+    },
+    {
+      "id": "list-filter-sum-04",
+      "concept": "list-filter-sum",
+      "position": 4,
+      "title": "Середня температура",
+      "statement": "Програма отримує температури за кілька днів (цілі числа в одному рядку) і виводить середню температуру, округлену до однієї цифри після крапки: round(x, 1). Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\n",
+      "tests": [
+        {
+          "stdin": "20 22 21",
+          "expected": "21.0",
+          "visible": true
+        },
+        {
+          "stdin": "-3 -1 0 2",
+          "expected": "-0.5",
+          "visible": false
+        },
+        {
+          "stdin": "15",
+          "expected": "15.0",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Які дві величини потрібні для середнього?"
+        },
+        {
+          "level": 2,
+          "text": "Кількість елементів дає len(a), а суму можна накопичити циклом."
+        },
+        {
+          "level": 3,
+          "text": "Ділити на кількість треба один раз, після того як цикл склав усі числа."
+        },
+        {
+          "level": 4,
+          "text": "Порахуй суму циклом, після циклу поділи її на довжину списку й виведи округлений результат."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\ns = 0\nfor x in a:\n    s += x\nprint(round(s / len(a), 1))\n",
+      "misconceptions": [
+        "M-ACC-01",
+        "M-LOOPOUT-01"
+      ]
+    },
+    {
+      "id": "list-filter-sum-05",
+      "concept": "list-filter-sum",
+      "position": 5,
+      "title": "Сума додатних",
+      "statement": "Програма отримує список цілих чисел в одному рядку і виводить суму лише додатних елементів. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\n",
+      "tests": [
+        {
+          "stdin": "3 -1 4 -1 5",
+          "expected": "12",
+          "visible": true
+        },
+        {
+          "stdin": "-5 -6",
+          "expected": "0",
+          "visible": false
+        },
+        {
+          "stdin": "0 1",
+          "expected": "1",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Які елементи треба додавати, а які пропускати?"
+        },
+        {
+          "level": 2,
+          "text": "Додавання виконують лише всередині if, що перевіряє знак елемента."
+        },
+        {
+          "level": 3,
+          "text": "Якщо додатних немає, сума залишається такою, якою її задали до циклу."
+        },
+        {
+          "level": 4,
+          "text": "Обнули суму, у циклі додавай лише елементи, більші за нуль, і виведи суму після циклу."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\ns = 0\nfor x in a:\n    if x > 0:\n        s += x\nprint(s)\n",
+      "misconceptions": [
+        "M-ACC-01",
+        "M-BOUND-01",
+        "M-LOOPOUT-01"
+      ]
+    },
+    {
+      "id": "list-search-01",
+      "concept": "list-search",
+      "position": 1,
+      "title": "Найбільший елемент",
+      "statement": "Програма отримує список цілих чисел в одному рядку і виводить найбільший елемент. Не використовуй функцію max: знайди його циклом. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\n",
+      "tests": [
+        {
+          "stdin": "3 9 2",
+          "expected": "9",
+          "visible": true
+        },
+        {
+          "stdin": "-5 -2 -9",
+          "expected": "-2",
+          "visible": false
+        },
+        {
+          "stdin": "7",
+          "expected": "7",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "З чим порівнювати перший елемент, коли найбільшого ще немає?"
+        },
+        {
+          "level": 2,
+          "text": "Почни з першого елемента списку: тоді відповідь буде правильною навіть для від’ємних чисел."
+        },
+        {
+          "level": 3,
+          "text": "Якщо поточний елемент більший за знайдений, він стає новим найбільшим."
+        },
+        {
+          "level": 4,
+          "text": "Візьми перший елемент як найбільший, порівняй з ним кожен елемент циклом і виведи результат після циклу."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\nbest = a[0]\nfor x in a:\n    if x > best:\n        best = x\nprint(best)\n",
+      "misconceptions": [
+        "M-LOOPOUT-01",
+        "M-IDXVAL-01"
+      ]
+    },
+    {
+      "id": "list-search-02",
+      "concept": "list-search",
+      "position": 2,
+      "title": "Номер найменшого",
+      "statement": "Програма отримує список цілих чисел в одному рядку і виводить номер (від нуля) найменшого елемента. Якщо найменших кілька, виведи номер першого з них. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\n",
+      "tests": [
+        {
+          "stdin": "4 2 8 2",
+          "expected": "1",
+          "visible": true
+        },
+        {
+          "stdin": "-1 5",
+          "expected": "0",
+          "visible": false
+        },
+        {
+          "stdin": "6 7 3",
+          "expected": "2",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що треба запам’ятовувати: значення чи номер найменшого?"
+        },
+        {
+          "level": 2,
+          "text": "Перебирай номери через range(len(a)) і порівнюй a[i] з елементом за запам’ятованим номером."
+        },
+        {
+          "level": 3,
+          "text": "Строге порівняння не замінить перший найменший на такий самий наступний."
+        },
+        {
+          "level": 4,
+          "text": "Почни з номера нуль, у циклі по номерах онови його, якщо елемент менший, а після циклу виведи номер."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\nk = 0\nfor i in range(len(a)):\n    if a[i] < a[k]:\n        k = i\nprint(k)\n",
+      "misconceptions": [
+        "M-IDXVAL-01",
+        "M-INDEX-01",
+        "M-LOOPOUT-01"
+      ]
+    },
+    {
+      "id": "list-search-03",
+      "concept": "list-search",
+      "position": 3,
+      "title": "Чи є число в списку",
+      "statement": "Програма отримує в першому рядку список цілих чисел, а в другому — число x. Виведи «так», якщо x є у списку, інакше — «ні». Шукай циклом. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\nx = int(input())\n",
+      "tests": [
+        {
+          "stdin": "1 5 9\n5",
+          "expected": "так",
+          "visible": true
+        },
+        {
+          "stdin": "1 5 9\n4",
+          "expected": "ні",
+          "visible": false
+        },
+        {
+          "stdin": "2\n2",
+          "expected": "так",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Коли можна сказати «ні»: після першого невдалого порівняння чи після всього списку?"
+        },
+        {
+          "level": 2,
+          "text": "Заведи змінну-прапорець, яка стає істинною, коли знайдено збіг."
+        },
+        {
+          "level": 3,
+          "text": "Відповідь виводять один раз, уже після циклу, за значенням прапорця."
+        },
+        {
+          "level": 4,
+          "text": "Познач, що число не знайдено, обійди список і зміни позначку при збігу, а після циклу виведи так або ні."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\nx = int(input())\nfound = False\nfor y in a:\n    if y == x:\n        found = True\nif found:\n    print(\"так\")\nelse:\n    print(\"ні\")\n",
+      "misconceptions": [
+        "M-LOOPOUT-01",
+        "M-ASSIGN-01"
+      ]
+    },
+    {
+      "id": "list-search-04",
+      "concept": "list-search",
+      "position": 4,
+      "title": "Скільки разів трапляється",
+      "statement": "Програма отримує в першому рядку список цілих чисел, а в другому — число x. Виведи, скільки разів x трапляється у списку. Рахуй циклом. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\nx = int(input())\n",
+      "tests": [
+        {
+          "stdin": "1 2 1 3 1\n1",
+          "expected": "3",
+          "visible": true
+        },
+        {
+          "stdin": "4 4\n5",
+          "expected": "0",
+          "visible": false
+        },
+        {
+          "stdin": "7\n7",
+          "expected": "1",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що робить лічильник, коли елемент дорівнює x?"
+        },
+        {
+          "level": 2,
+          "text": "Лічильник обнуляють до циклу і збільшують усередині if."
+        },
+        {
+          "level": 3,
+          "text": "Порівняння елемента з x записують через ==."
+        },
+        {
+          "level": 4,
+          "text": "Обнули лічильник, обійди список, збільшуй лічильник при кожному збігу й виведи його після циклу."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\nx = int(input())\ncount = 0\nfor y in a:\n    if y == x:\n        count += 1\nprint(count)\n",
+      "misconceptions": [
+        "M-ACC-01",
+        "M-LOOPOUT-01",
+        "M-ASSIGN-01"
+      ]
+    },
+    {
+      "id": "list-search-05",
+      "concept": "list-search",
+      "position": 5,
+      "title": "Упорядкуй за зростанням",
+      "statement": "Програма отримує список цілих чисел в одному рядку і виводить ці числа за зростанням в одному рядку через пробіл. Можна використати sorted або власне сортування. Читай дані через input() без тексту в дужках.",
+      "starter_code": "a = list(map(int, input().split()))   # список чисел з одного рядка\n",
+      "tests": [
+        {
+          "stdin": "5 1 4",
+          "expected": "1 4 5",
+          "visible": true
+        },
+        {
+          "stdin": "3 3 1",
+          "expected": "1 3 3",
+          "visible": false
+        },
+        {
+          "stdin": "-2 10 0 7",
+          "expected": "-2 0 7 10",
+          "visible": false
+        }
+      ],
+      "hints": [
+        {
+          "level": 1,
+          "text": "Що означає «за зростанням» для однакових чисел?"
+        },
+        {
+          "level": 2,
+          "text": "Функція sorted(a) повертає новий список, упорядкований за зростанням."
+        },
+        {
+          "level": 3,
+          "text": "print(*b) виводить елементи списку b в одному рядку через пробіл."
+        },
+        {
+          "level": 4,
+          "text": "Отримай упорядкований список і виведи його елементи через пробіл."
+        }
+      ],
+      "reference_solution": "a = list(map(int, input().split()))   # список чисел з одного рядка\nb = sorted(a)\nprint(*b)\n",
+      "misconceptions": [
+        "M-OUT-01",
+        "M-INDEX-01"
+      ]
+    }
+  ],
+  "misconceptions": [
+    {
+      "id": "M-ASSIGN-01",
+      "title": "Присвоєння в умові",
+      "error_class": "syntax",
+      "priority": 10,
+      "concepts": [],
+      "sources": [
+        "radakovic2024",
+        "altadmri2015",
+        "qian2017"
+      ],
+      "student_hint": "В умові порівняння записують двома знаками рівності.",
+      "teacher_note": "Учень пише «=» замість «==» в умові if/elif/while. Дані: школярі близько 15 років (C#), студенти (Java), огляд."
+    },
+    {
+      "id": "M-IND-01",
+      "title": "Відступи",
+      "error_class": "syntax",
+      "priority": 15,
+      "concepts": [],
+      "sources": [
+        "kohn2019"
+      ],
+      "student_hint": "Перевір відступи: усі рядки тіла блоку мають бути зсунуті однаково.",
+      "teacher_note": "IndentationError або TabError. Дані: гімназисти 9–12 класів, Python."
+    },
+    {
+      "id": "M-SYN-01",
+      "title": "Синтаксична помилка",
+      "error_class": "syntax",
+      "priority": 20,
+      "concepts": [],
+      "sources": [
+        "kohn2019",
+        "altadmri2015",
+        "radakovic2024",
+        "denny2012"
+      ],
+      "student_hint": "Перевір дужки, лапки й двокрапки в рядку з помилкою.",
+      "teacher_note": "Інша синтаксична помилка: двокрапка, дужка, лапки. Коли шаблон повідомлення невідомий, показується загальна підказка, бо хибна конкретна підказка шкодить (kohn2019)."
+    },
+    {
+      "id": "M-NAME-01",
+      "title": "Невідоме ім’я",
+      "error_class": "runtime",
+      "priority": 30,
+      "concepts": [],
+      "sources": [
+        "kohn2019",
+        "denny2012"
+      ],
+      "student_hint": "Перевір, чи змінну створено до її використання і чи правильно записано її ім’я.",
+      "teacher_note": "NameError: описка в імені, текст без лапок або змінна, створена пізніше."
+    },
+    {
+      "id": "M-IDXVAL-01",
+      "title": "Значення замість номера",
+      "error_class": "logic",
+      "priority": 85,
+      "concepts": [
+        "list-iteration",
+        "list-filter-sum",
+        "list-search"
+      ],
+      "sources": [
+        "duboulay1986"
+      ],
+      "student_hint": "У циклі for x in список змінна x уже містить сам елемент, а не його номер.",
+      "teacher_note": "Шаблон: for x in a: … a[x] … — учень плутає номер комірки зі значенням у ній. Джерело описує BASIC і Pascal без кількісних даних."
+    },
+    {
+      "id": "M-INDEX-01",
+      "title": "Вихід за межі списку",
+      "error_class": "runtime",
+      "priority": 34,
+      "concepts": [
+        "list-iteration",
+        "list-filter-sum",
+        "list-search"
+      ],
+      "sources": [
+        "ettles2018"
+      ],
+      "student_hint": "Номери елементів списку починаються з нуля, тому останній номер на одиницю менший за довжину.",
+      "teacher_note": "IndexError разом із межею «на один за довжину»: range(len(a) + 1), <= len(a) або a[len(a)]. Дані: студенти, мова C (≤ замість <)."
+    },
+    {
+      "id": "M-ACC-01",
+      "title": "Накопичувач скидається в циклі",
+      "error_class": "logic",
+      "priority": 36,
+      "concepts": [
+        "for-range",
+        "accumulators",
+        "while-loop",
+        "list-iteration",
+        "list-filter-sum",
+        "list-search"
+      ],
+      "sources": [],
+      "design_assumption": "Прямого джерела немає; найближче — загальне твердження про хибну ініціалізацію сум і лічильників (qian2017). Правило — проєктне припущення автора.",
+      "student_hint": "Початкове значення суми чи лічильника задають один раз, ще до циклу.",
+      "teacher_note": "У тілі циклу змінній присвоюється стала, а далі в тому самому циклі вона накопичується (x += …). Обнулення для вкладеного циклу не вважається помилкою."
+    },
+    {
+      "id": "M-LOOPOUT-01",
+      "title": "Виведення всередині циклу",
+      "error_class": "logic",
+      "priority": 38,
+      "concepts": [
+        "for-range",
+        "accumulators",
+        "while-loop",
+        "list-iteration",
+        "list-filter-sum",
+        "list-search"
+      ],
+      "sources": [
+        "qian2017",
+        "swidan2018"
+      ],
+      "design_assumption": "Джерела описують нерозуміння того, що саме повторюється в циклі, а swidan2018 — суміжне хибне уявлення (Scratch); сам шаблон друку підсумку в циклі — інтерпретація автора.",
+      "student_hint": "Подумай, які рядки мають повторюватися, а які — виконатися один раз після циклу.",
+      "teacher_note": "print накопиченої змінної стоїть у тілі циклу: вивід довший за очікуваний і закінчується ним."
+    },
+    {
+      "id": "M-RANGE-01",
+      "title": "Межі range",
+      "error_class": "logic",
+      "priority": 40,
+      "concepts": [
+        "for-range",
+        "accumulators",
+        "while-loop",
+        "list-iteration",
+        "list-filter-sum",
+        "list-search"
+      ],
+      "sources": [
+        "ettles2018",
+        "radakovic2024",
+        "qian2017"
+      ],
+      "design_assumption": "Джерела описують помилки меж циклу «на одиницю» в C і C#; те, що range(a, b) у Python не містить b, — інтерпретація автора.",
+      "student_hint": "Перевір, з якого числа починається і на якому закінчується range.",
+      "teacher_note": "Цикл виконався на один раз більше чи менше: вивід відрізняється першим або останнім рядком."
+    },
+    {
+      "id": "M-BOUND-01",
+      "title": "Межове значення умови",
+      "error_class": "logic",
+      "priority": 42,
+      "concepts": [
+        "if-else",
+        "elif-chains",
+        "logic-ops",
+        "for-range",
+        "accumulators",
+        "while-loop",
+        "list-iteration",
+        "list-filter-sum",
+        "list-search"
+      ],
+      "sources": [
+        "qian2017",
+        "radakovic2024"
+      ],
+      "design_assumption": "Джерела кажуть, що новачки не перевіряють меж умов і інтервалів; звуження до вибору між «>» і «>=» — проєктне припущення автора.",
+      "student_hint": "Перевір програму саме на межовому числі: чи має воно задовольняти умову?",
+      "teacher_note": "Тест із вхідним числом, що дорівнює сталій у порівнянні (<, <=, >, >=), дає хибний вивід."
+    },
+    {
+      "id": "M-ELIF-01",
+      "title": "Окремі if замість elif",
+      "error_class": "logic",
+      "priority": 44,
+      "concepts": [
+        "if-else",
+        "elif-chains",
+        "logic-ops",
+        "for-range",
+        "accumulators",
+        "while-loop",
+        "list-iteration",
+        "list-filter-sum",
+        "list-search"
+      ],
+      "sources": [
+        "ettles2018"
+      ],
+      "student_hint": "Якщо має виконатися лише одна гілка, поєднуй умови через elif.",
+      "teacher_note": "Шаблон if-if-else замість if-elif-else: дві сусідні умови про ту саму змінну, і вивід має зайві рядки. Дані: студенти, мова C."
+    },
+    {
+      "id": "M-RUN-01",
+      "title": "Помилка виконання",
+      "error_class": "runtime",
+      "priority": 80,
+      "concepts": [],
+      "sources": [
+        "keuning2018",
+        "kohn2019",
+        "ettles2018"
+      ],
+      "design_assumption": "Джерела підтверджують клас помилок виконання, NameError і TypeError (kohn2019) та вихід за межі масиву (ettles2018); підказки для інших винятків і для перевищення часу — проєктне припущення.",
+      "student_hint": "Програма зупинилася з помилкою: прочитай останній рядок повідомлення.",
+      "teacher_note": "Інша помилка виконання або перевищення часу."
+    },
+    {
+      "id": "M-OUT-01",
+      "title": "Вивід не збігається",
+      "error_class": "logic",
+      "priority": 90,
+      "concepts": [],
+      "sources": [
+        "keuning2018",
+        "ettles2018"
+      ],
+      "design_assumption": "Класи відмінностей (регістр, пробіли, формат числа, бракує чи зайві рядки) — проєктні категорії, а не літературні.",
+      "student_hint": "Порівняй свій вивід із прикладом: пробіли, регістр, порядок рядків.",
+      "teacher_note": "Програма відпрацювала, але вивід відрізняється від очікуваного."
+    }
+  ]
+}

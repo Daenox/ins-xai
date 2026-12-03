@@ -1,0 +1,72 @@
+{
+  "key": "mon-letter-2026",
+  "type": "legal",
+  "title": "Про інструктивно-методичні рекомендації щодо викладання навчальних предметів / інтегрованих курсів у закладах загальної середньої освіти у 2026/2027 навчальному році",
+  "authors": [],
+  "year": 2026,
+  "container": "",
+  "volume": "",
+  "issue": "1/17756-26",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://osvita.ua/legislation/Ser_osv/97692/",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "norm-ua",
+  "accessed": "2026-11-29",
+  "how_obtained": "osvita.ua mirror: letter page https://osvita.ua/legislation/Ser_osv/97692/ (osvita-page/, pw_fetch 2026-11-29; number and date taken from this page because the PDF form is blank) and PDF https://osvita.ua/doc/files/news/976/97692/6a832ee44da33412910017.pdf (file.pdf, text.md; copied from materials/curriculum/letter-mon-2026-general, fetched 2026-11-26); informatics excerpt https://osvita.ua/doc/files/news/978/97810/Inform_2026.pdf (excerpt-informatics/, = full PDF pp. 45–50). Not checked against the original on mon.gov.ua (Cloudflare).",
+  "files": [
+    {
+      "name": "excerpt-informatics/file.pdf",
+      "sha256": "69240c57e0b9cd2a7e16c72ae8cb53b49940868c55343611364da7695fcecd73",
+      "size": 261182
+    },
+    {
+      "name": "excerpt-informatics/text.md",
+      "sha256": "b5addd97ff04eb4e554ba146e4563289930bb804e82ba56eadfe754f366bbb43",
+      "size": 30004
+    },
+    {
+      "name": "file.pdf",
+      "sha256": "b328121b47f2d1d75c32f7d8d8594dc686abd6da88eb8882119e9ea0c46f0576",
+      "size": 1249301
+    },
+    {
+      "name": "osvita-page/meta.json",
+      "sha256": "a543bbd07e813d4666d41ca5643e68779ed448f1e7603502cbd533906515c3ea",
+      "size": 1089
+    },
+    {
+      "name": "osvita-page/page.html",
+      "sha256": "1b1d615fa9312330c13f92219a43eb21f6926bf357872ba75927b19788800311",
+      "size": 95121
+    },
+    {
+      "name": "osvita-page/text.txt",
+      "sha256": "5c5d13b99e0b07c213ebf5c5100d683b2bdc591daa7d80372cbac1477874d0f5",
+      "size": 5679
+    },
+    {
+      "name": "text.md",
+      "sha256": "d14c83c6b906f3e43d167dcfd0fb61b73c9b2cc6b47fd336c3ba14b774ca92d9",
+      "size": 439812
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:22+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "legal_type": "Лист Міністерства освіти і науки України",
+  "date": "2026-08-17",
+  "number": "1/17756-26",
+  "status_ua": "рекомендаційний: інструктивно-методичні рекомендації МОН («надсилає для практичного використання в роботі»)",
+  "mirror": "osvita.ua (не звірено з оригіналом на mon.gov.ua: Cloudflare)"
+}

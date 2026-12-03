@@ -1,0 +1,22 @@
+{
+  "url": "https://www.scopus.com/sources",
+  "final_url": "https://www.scopus.com/sources",
+  "title": "Attention Required! | Cloudflare",
+  "accessed": "2026-11-28",
+  "how_obtained": "playwright-headless",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "page.html": {
+      "sha256": "0092c0616de82ff4efc53519d6ac4c2c6e2442f953e0e343e43060558425acab",
+      "bytes": 5664
+    },
+    "screenshot.png": {
+      "sha256": "0ce195054e411cb5ca233954985fc5b24c183900149b52c0b4ab0e46fe05ff76",
+      "bytes": 56168
+    },
+    "text.txt": {
+      "sha256": "e5cc54bb12d06c9ea005e18f5f5a606040e105df1c4c470f487065ab9f89f7d2",
+      "bytes": 701
+    }
+  }
+}

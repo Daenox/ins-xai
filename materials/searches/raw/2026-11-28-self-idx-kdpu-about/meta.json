@@ -1,0 +1,22 @@
+{
+  "url": "https://journal.kdpu.edu.ua/ed/uk/about",
+  "final_url": "https://journal.kdpu.edu.ua/ed/uk/about",
+  "title": "Про журнал | Освітній вимір",
+  "accessed": "2026-11-28",
+  "how_obtained": "playwright-headless",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "page.html": {
+      "sha256": "2e32b457dce776965414c62c5585768e3321ec4a30c1bd54b3970e6a236d38d0",
+      "bytes": 37534
+    },
+    "screenshot.png": {
+      "sha256": "46a19893957f185cacb3241ae0267a7fc5235e30a5280d57e91aaf7a1d86bc74",
+      "bytes": 309615
+    },
+    "text.txt": {
+      "sha256": "28ab04589d4dc614e9a7b69537219cccf8d78a8e930bdb57d33359a705c3dc7e",
+      "bytes": 8102
+    }
+  }
+}

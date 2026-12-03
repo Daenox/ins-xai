@@ -1,0 +1,1 @@
+{"ts": "2026-12-02T19:09:45+00:00", "actor": "cite-locators", "model": "claude-opus-5-5", "effort": "high", "kind": "code", "inputs": "plan T4; author items 2, 3", "outputs": "scripts/lit/cite_locators.py; scripts/tests/test_cite_locators.py; docs/state/cite-locators.csv", "commit": "", "human_review": "pending"}

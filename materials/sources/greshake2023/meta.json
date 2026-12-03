@@ -1,0 +1,76 @@
+{
+  "key": "greshake2023",
+  "type": "inproceedings",
+  "title": "Not what you've signed up for: Compromising Real-World LLM-Integrated Applications with Indirect Prompt Injection",
+  "authors": [
+    {
+      "family": "Greshake",
+      "given": "Kai"
+    },
+    {
+      "family": "Abdelnabi",
+      "given": "Sahar"
+    },
+    {
+      "family": "Mishra",
+      "given": "Shailesh"
+    },
+    {
+      "family": "Endres",
+      "given": "Christoph"
+    },
+    {
+      "family": "Holz",
+      "given": "Thorsten"
+    },
+    {
+      "family": "Fritz",
+      "given": "Mario"
+    }
+  ],
+  "year": 2023,
+  "container": "Proceedings of the 16th ACM Workshop on Artificial Intelligence and Security",
+  "volume": "",
+  "issue": "",
+  "pages": "79-90",
+  "publisher": "ACM",
+  "doi": "10.1145/3605764.3623985",
+  "url": "https://doi.org/10.1145/3605764.3623985",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "llm-cs",
+  "accessed": "2026-11-29",
+  "how_obtained": "копія, надана автором роботи (VoR, PDF видавця); попередній запис: arXiv 2302.12173v2 (online)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "56b01f1fade2c770cd9d859bea4f80cdd050e6414dbd36600c49d63b3447901d",
+      "size": 2779470
+    },
+    {
+      "name": "arxiv-preprint.pdf",
+      "sha256": "428e23e8c7e4f89310e113e38d082b3f65548a8b887188ebc536099061800e81",
+      "size": 7306999
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:53+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'ACM Workshop on Artificial Intelligence and Security (AISec)' (venue/series name, not checked)"
+    ]
+  },
+  "arxiv_preprint": "2302.12173",
+  "arxiv_preprint_version": "v2",
+  "arxiv_preprint_note": "Раніше запис описував препринт arXiv:2302.12173v2 (файл arxiv-preprint.pdf); PDF ВoR — «Corrected Version of Record V.1.1, 10.01.2024».",
+  "version_read": "VoR"
+}

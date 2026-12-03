@@ -1,0 +1,46 @@
+{
+  "key": "pelanek2016",
+  "type": "article",
+  "title": "Applications of the Elo rating system in adaptive educational systems",
+  "authors": [
+    {
+      "family": "Pelánek",
+      "given": "Radek"
+    }
+  ],
+  "year": 2016,
+  "container": "Computers & Education",
+  "volume": "98",
+  "issue": "",
+  "pages": "169-179",
+  "publisher": "Elsevier BV",
+  "doi": "10.1016/j.compedu.2016.03.017",
+  "url": "https://doi.org/10.1016/j.compedu.2016.03.017",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "its-sm",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; local file elo.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "437f7aaa8e41ad9fc65157e7e60ea0fbdd24e52e7f2e796db3edaa4c0238eed2",
+      "size": 1610027
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:29+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

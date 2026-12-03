@@ -1,0 +1,14 @@
+{
+ "PL1": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R0\\prompts\\PL1.txt",
+  "sha256": "2388b2fa93af4e2eba72ffaf67a3accdc77a0118595d2d4b2eadc5adfd0bc279",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\PL1.md",
+  "persona_sha256": "aa06d7ffa80428071b94a36939412d51b5e425d1a349fca2472bb1e762150677"
+ },
+ "PL2": {
+  "file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\R0\\prompts\\PL2.txt",
+  "sha256": "d057acdb54e906fab20675c54c5551453852a027f710ae3d0565f589f48c6f08",
+  "persona_file": "C:\\Users\\Daenox\\Desktop\\Kharchenko_thesis\\materials\\delphi\\personas\\PL2.md",
+  "persona_sha256": "2227f439fefbb0d42acf9a2f5e40daeb144ef291189def23a06125b217a1171d"
+ }
+}

@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "notice": "No API key, so this request shares one free daily budget ($0.10) with everyone on your network's IP address. Get a free key with its own $1/day at https://openalex.org/settings/api and add api_key=YOUR_KEY to your requests. An AI agent can get one for its user in one call: POST https://api.openalex.org/api-keys with {\"email\": \"<your user's email>\"}; we email them a link, and the key works once they click it. Docs for agents: https://help.openalex.org/llms.txt",
+    "count": 0,
+    "db_response_time_ms": 70,
+    "page": 1,
+    "per_page": 25,
+    "groups_count": null,
+    "x_query": {
+      "oql": "get works since 2016-01-01 with (штучний інтелект шкільна інформатика) in the title, abstract, or full text in (S2764551091) or (S4210178283) or (S4210209118) or (S4306540546) or (S4387282930) or (S7407088024)",
+      "x_new_oql": "get works since 2016-01-01 with (штучний інтелект шкільна інформатика) in the title, abstract, or full text in (S2764551091) or (S4210178283) or (S4210209118) or (S4306540546) or (S4387282930) or (S7407088024)",
+      "oqo": {
+        "get_rows": "works",
+        "filter_rows": [
+          {
+            "column_id": "from_publication_date",
+            "value": "2016-01-01"
+          },
+          {
+            "column_id": "fulltext.search",
+            "value": "штучний інтелект шкільна інформатика",
+            "operator": "has"
+          },
+          {
+            "join": "or",
+            "filters": [
+              {
+                "column_id": "primary_location.source.id",
+                "value": "S2764551091"
+              },
+              {
+                "column_id": "primary_location.source.id",
+                "value": "S4210178283"
+              },
+              {
+                "column_id": "primary_location.source.id",
+                "value": "S4210209118"
+              },
+              {
+                "column_id": "primary_location.source.id",
+                "value": "S4306540546"
+              },
+              {
+                "column_id": "primary_location.source.id",
+                "value": "S4387282930"
+              },
+              {
+                "column_id": "primary_location.source.id",
+                "value": "S7407088024"
+              }
+            ]
+          }
+        ]
+      },
+      "url": "/works?filter=from_publication_date:2016-01-01,fulltext.search:%D1%88%D1%82%D1%83%D1%87%D0%BD%D0%B8%D0%B9 %D1%96%D0%BD%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D1%82 %D1%88%D0%BA%D1%96%D0%BB%D1%8C%D0%BD%D0%B0 %D1%96%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%82%D0%B8%D0%BA%D0%B0,primary_location.source.id:S2764551091|S4210178283|S4210209118|S4306540546|S4387282930|S7407088024&per_page=25",
+      "order": "best matches first",
+      "order_default": true
+    },
+    "cost_usd": 0.001
+  },
+  "results": [],
+  "group_by": []
+}

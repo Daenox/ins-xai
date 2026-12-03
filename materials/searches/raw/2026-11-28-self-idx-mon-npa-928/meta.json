@@ -1,0 +1,22 @@
+{
+  "url": "https://mon.gov.ua/npa/pro-vkliuchennia-naukovykh-periodychnykh-vydan-do-pereliku-naukovykh-fakhovykh-vydan-ukrainy",
+  "final_url": "https://mon.gov.ua/npa/pro-vkliuchennia-naukovykh-periodychnykh-vydan-do-pereliku-naukovykh-fakhovykh-vydan-ukrainy",
+  "title": "Трохи зачекайте…",
+  "accessed": "2026-11-28",
+  "how_obtained": "playwright-headless",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36",
+  "files": {
+    "page.html": {
+      "sha256": "031292ef751209b0f9884de163ec3e6c503530a9febb9627a3cdcb7d4b3f2320",
+      "bytes": 45513
+    },
+    "screenshot.png": {
+      "sha256": "1f16375916f3776262b73f681f28278706211c6694ba711ffb5615fd0e470df4",
+      "bytes": 23640
+    },
+    "text.txt": {
+      "sha256": "dba089635f1d32b85f50b94744393fcbbc03aaedc6dd3aa34604be393c67c70a",
+      "bytes": 464
+    }
+  }
+}

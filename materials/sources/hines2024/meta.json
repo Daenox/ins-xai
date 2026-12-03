@@ -1,0 +1,74 @@
+{
+  "key": "hines2024",
+  "type": "inproceedings",
+  "title": "Defending Against Indirect Prompt Injection Attacks With Spotlighting",
+  "authors": [
+    {
+      "family": "Hines",
+      "given": "Keegan"
+    },
+    {
+      "family": "Lopez",
+      "given": "Gary"
+    },
+    {
+      "family": "Hall",
+      "given": "Matthew"
+    },
+    {
+      "family": "Zarfati",
+      "given": "Federico"
+    },
+    {
+      "family": "Zunger",
+      "given": "Yonatan"
+    },
+    {
+      "family": "Kıcıman",
+      "given": "Emre"
+    }
+  ],
+  "year": 2024,
+  "container": "Proceedings of the Conference on Applied Machine Learning in Information Security (CAMLIS 2024), CEUR Workshop Proceedings, vol. 3920",
+  "volume": "",
+  "issue": "",
+  "pages": "48-62",
+  "publisher": "CEUR-WS.org",
+  "doi": "",
+  "url": "https://ceur-ws.org/Vol-3920/paper03.pdf",
+  "arxiv": "",
+  "arxiv_preprint": "2403.14720",
+  "arxiv_preprint_note": "arXiv v1, 20.03.2024 (stored as file.pdf); text of the CEUR paper is the same work; quotes in notes.md come from the CEUR PDF",
+  "language": "en",
+  "cluster": "llm-cs",
+  "accessed": "2026-11-29",
+  "how_obtained": "manual from the CEUR-WS volume index https://ceur-ws.org/Vol-3920/ (stored as ceur/index-vol3920.html: title, authors and pages 48-62 of paper 03; volume title «Proceedings of the Conference on Applied Machine Learning in Information Security (CAMLIS 2024)», Arlington, VA, 24-25 Oct 2024, editors Rachel Allen, Sagar Samtani, Edward Raff, Ethan Rudd, ISSN 1613-0073, urn:nbn:de:0074-3920-X; no DOI) and the paper PDF https://ceur-ws.org/Vol-3920/paper03.pdf (ceur/camlis24-paper03.pdf; the PDF has no printed page numbers and 14 pages while the index gives 48-62); earlier arXiv-based record (arXiv API, 2403.14720v1) replaced 2026-11-29",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "8c57c6da480eb46c0deaec1f34dfd98fc75810bd352d4391c6f423430774877d",
+      "size": 383223
+    },
+    {
+      "name": "ceur/camlis24-paper03.pdf",
+      "sha256": "0e99c2ad0af85eb97fce9f940a8010783641fa91f3aafedc5edf6becc5dc4ce2",
+      "size": 1203024
+    },
+    {
+      "name": "ceur/index-vol3920.html",
+      "sha256": "c79fda09a4a47980c1c7b5e8d7022eeebb03e1e4d773778b5b1ec9284fbbc975",
+      "size": 10393
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:56+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

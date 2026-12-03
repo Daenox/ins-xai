@@ -1,0 +1,56 @@
+{
+  "key": "holstein2019",
+  "type": "article",
+  "title": "Co-Designing a Real-Time Classroom Orchestration Tool to Support Teacher–AI Complementarity",
+  "authors": [
+    {
+      "family": "Holstein",
+      "given": "Kenneth"
+    },
+    {
+      "family": "McLaren",
+      "given": "Bruce M."
+    },
+    {
+      "family": "Aleven",
+      "given": "Vincent"
+    }
+  ],
+  "year": 2019,
+  "container": "Journal of Learning Analytics",
+  "volume": "6",
+  "issue": "2",
+  "pages": "27-52",
+  "publisher": "Society for Learning Analytics Research",
+  "doi": "10.18608/jla.2019.62.3",
+  "url": "https://doi.org/10.18608/jla.2019.62.3",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "xaied",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; oa-pdf https://learning-analytics.info/index.php/JLA/article/download/6336/7175 (publishedVersion, title confirmed on first pages); 2026-12-02 (bib-r1, R1-038): pages 27-52 from the running head of file.pdf «Volume 6(2), 27–52» and printed page numbers 27…52 (Crossref has no page field)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "388106cdad22d982cc875d179e75450cdb6d24e5e50455c6efebd3616a2e66c4",
+      "size": 1158267
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:58+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue"
+    ],
+    "mismatches": [],
+    "flags": [
+      "pages '27-52' not confirmed by crossref"
+    ]
+  }
+}

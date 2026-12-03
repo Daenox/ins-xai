@@ -1,0 +1,28 @@
+# Base env (miniconda, Python 3.14) — pinned 2026-11-26. Install: python -m pip install -r requirements-dev.txt
+# marker-pdf lives in conda env 'paper-mcp' (Python 3.12): needs Pillow<11, no cp314 wheel.
+# mcp must stay <2 (paper-review-system plugin uses mcp.server.fastmcp).
+pytest==9.2.0
+pytest-cov==7.1.0
+jsonschema==4.26.0
+pymupdf==2.2
+pymupdf4llm==2.2
+pikepdf==10.18.2
+bibtexparser==1.4.4
+pybtex==0.26.1
+spylls==0.1.7
+pypdf==7.2.0
+scipy==1.18.1
+pandas==3.1.1
+matplotlib==3.11.2
+requests==2.34.2
+pyyaml==6.0.3
+playwright==1.64.1
+pytesseract==0.3.13
+ocrmypdf==17.14.2
+Pillow==13.0.0
+mcp==1.30.0
+httpx==0.28.1
+pydantic==2.14.4
+flask==3.1.3
+google-genai==3.6.1
+python-dotenv==1.2.2

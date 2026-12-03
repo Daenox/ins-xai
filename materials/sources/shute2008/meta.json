@@ -1,0 +1,47 @@
+{
+  "key": "shute2008",
+  "type": "article",
+  "title": "Focus on Formative Feedback",
+  "authors": [
+    {
+      "family": "Shute",
+      "given": "Valerie J."
+    }
+  ],
+  "year": 2008,
+  "container": "Review of Educational Research",
+  "volume": "78",
+  "issue": "1",
+  "pages": "153-189",
+  "publisher": "American Educational Research Association (AERA)",
+  "doi": "10.3102/0034654307313795",
+  "url": "https://doi.org/10.3102/0034654307313795",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "pedagogy",
+  "accessed": "2026-11-28",
+  "how_obtained": "crossref-api; PDF (VoR) from author's page myweb.fsu.edu/vshute/pdf/shute 2008_b.pdf; title confirmed on first pages",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "9f880292e9155feb073521033bf126b634aa6e8c46be80c92d71876baa1e5639",
+      "size": 2471479
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:39+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "volume",
+      "issue",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": []
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "key": "baker2008",
+  "type": "incollection",
+  "title": "More Accurate Student Modeling through Contextual Estimation of Slip and Guess Probabilities in Bayesian Knowledge Tracing",
+  "authors": [
+    {
+      "family": "Baker",
+      "given": "Ryan S. J. d."
+    },
+    {
+      "family": "Corbett",
+      "given": "Albert T."
+    },
+    {
+      "family": "Aleven",
+      "given": "Vincent"
+    }
+  ],
+  "year": 2008,
+  "container": "Intelligent Tutoring Systems",
+  "volume": "",
+  "issue": "",
+  "pages": "406-415",
+  "publisher": "Springer Berlin Heidelberg",
+  "doi": "10.1007/978-3-540-69132-7_44",
+  "url": "https://doi.org/10.1007/978-3-540-69132-7_44",
+  "arxiv": "",
+  "language": "en",
+  "cluster": "its-sm",
+  "accessed": "2026-11-27",
+  "how_obtained": "crossref-api; local file baker_up.pdf (title confirmed on first pages)",
+  "files": [
+    {
+      "name": "file.pdf",
+      "sha256": "9d1e134953880849ea998daed98e9e1b9a66ca68390b16e9c39116619bf1e236",
+      "size": 108661
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:37:32+00:00",
+    "source": "crossref+openalex",
+    "fields_ok": [
+      "title",
+      "first_author",
+      "year",
+      "container",
+      "pages"
+    ],
+    "mismatches": [],
+    "flags": [
+      "container differs in openalex: 'Lecture notes in computer science' (venue/series name, not checked)"
+    ]
+  },
+  "series": "Lecture Notes in Computer Science"
+}

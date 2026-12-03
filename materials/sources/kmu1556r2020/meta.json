@@ -1,0 +1,78 @@
+{
+  "key": "kmu1556r2020",
+  "type": "legal",
+  "title": "Про схвалення Концепції розвитку штучного інтелекту в Україні",
+  "authors": [],
+  "year": 2020,
+  "container": "",
+  "volume": "",
+  "issue": "1556-р",
+  "pages": "",
+  "publisher": "",
+  "doi": "",
+  "url": "https://zakon.rada.gov.ua/laws/show/1556-2020-%D1%80",
+  "arxiv": "",
+  "language": "uk",
+  "cluster": "norm-ua",
+  "accessed": "2026-11-28",
+  "how_obtained": "zakon.rada.gov.ua: print page /laws/show/1556-2020-р/print (snapshot/) and card /laws/card/1556-2020-р (card/), playwright-headless (scripts/fetch/pw_fetch.py), accessed 2026-11-28; current redaction of 29.12.2021 (card)",
+  "files": [
+    {
+      "name": "card/meta.json",
+      "sha256": "e1b0956fcb2c2108279d72aafe5672f25402eaa19fe9cb15c35b36aa60a9e974",
+      "size": 889
+    },
+    {
+      "name": "card/page.html",
+      "sha256": "117fdcb6caf03e743a4fcc7de6f3354097383d15057c60e444f84ad65012209a",
+      "size": 53018
+    },
+    {
+      "name": "card/screenshot.png",
+      "sha256": "3476dde71e87e04a6695c46ba123e80b11aa1ebe8cc884465b03dbe09969ee84",
+      "size": 277144
+    },
+    {
+      "name": "card/text.txt",
+      "sha256": "bd0f3f0da45d265eda6ab9d281d47e96903012e5ec654c5a5edcaaf32aaf472a",
+      "size": 3946
+    },
+    {
+      "name": "snapshot/meta.json",
+      "sha256": "e136bc0e9c80373e01331a2b167291c27a62f33dbecbe4053dfb03eda97d5389",
+      "size": 918
+    },
+    {
+      "name": "snapshot/page.html",
+      "sha256": "a2a9b7ad74cb5bc345797fd90e8015838ee0e19a65c1b6055ebe61dfb5942e6f",
+      "size": 69908
+    },
+    {
+      "name": "snapshot/screenshot.png",
+      "sha256": "b6381728024568f12bf7bf70b92f664f8327267a45ea9566391a4e9ca3146cc2",
+      "size": 928042
+    },
+    {
+      "name": "snapshot/text.txt",
+      "sha256": "52855f85e78ff449f9cb565a627dce34314100277ad75543a15c18c1802d19e5",
+      "size": 50288
+    }
+  ],
+  "verified": true,
+  "verification": {
+    "checked_at": "2026-12-02T23:38:10+00:00",
+    "source": "local-files",
+    "fields_ok": [
+      "files",
+      "accessed"
+    ],
+    "mismatches": [],
+    "flags": []
+  },
+  "legal_type": "Розпорядження Кабінету Міністрів України",
+  "date": "2020-12-02",
+  "number": "1556-р",
+  "redaction_date": "2021-12-29",
+  "redaction_basis": "1787-2021-р",
+  "status_ua": "Чинний"
+}

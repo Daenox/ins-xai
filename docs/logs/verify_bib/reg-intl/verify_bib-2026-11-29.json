@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-29",
+  "verified": [
+    "ec2026",
+    "euaiact2024",
+    "euomnibus2026",
+    "gdpr2016",
+    "holmes2022",
+    "unesco2023"
+  ],
+  "failed": [],
+  "results": {
+    "ec2026": {
+      "checked_at": "2026-11-29T06:19:54+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "euaiact2024": {
+      "checked_at": "2026-11-29T06:19:54+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "euomnibus2026": {
+      "checked_at": "2026-11-29T06:19:54+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "gdpr2016": {
+      "checked_at": "2026-11-29T06:19:54+00:00",
+      "source": "local-files",
+      "fields_ok": [
+        "files",
+        "accessed"
+      ],
+      "mismatches": [],
+      "flags": []
+    },
+    "holmes2022": {
+      "checked_at": "2026-11-29T06:19:54+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year",
+        "container",
+        "volume",
+        "issue",
+        "pages"
+      ],
+      "mismatches": [],
+      "flags": [
+        "year differs by 1 (openalex: 2021, meta: 2022); online vs print?"
+      ]
+    },
+    "unesco2023": {
+      "checked_at": "2026-11-29T06:19:55+00:00",
+      "source": "crossref+openalex",
+      "fields_ok": [
+        "title",
+        "first_author",
+        "year"
+      ],
+      "mismatches": [],
+      "flags": [
+        "override: first_author (openalex) found 'miao'; The title page (file.pdf p. 1, 4) names no personal author; OpenAlex takes Miao F. and Holmes W. from the acknowledgements («the drafting of the publication was led by Fengchun Miao … Wayne Holmes … who co-drafted»); Crossref lists no authors. Corporate author UNESCO. Checked by the main session on 2026-11-29."
+      ]
+    }
+  }
+}
